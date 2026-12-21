@@ -183,7 +183,9 @@ gh run view <run-id> --repo xiaokesu1/daily-bits --log
 
 - 定稿数据源基线：Actions `50777338197`（head `088e522`）选中 `selectdb_blog / smithsonian / iciba / mw_wotd / newsinlevels`，自动提交 `240d893` 并部署；同日重跑 `50777631059` 无变化、无提交；线上 10/10 校验通过。
 - 多推荐 + 收藏（本地）：`unittest` 21/21；本地正式运行生成 9 条（3 类 × 3 条）、seen 记 3 条；同日重跑日文件/index/seen 哈希不变；`npm run build` 通过；E2E 31/31（推荐切换循环与刷新记忆、按条目已学、收藏/取消、收藏页、历史 9 条只读+收藏、打卡、回退场景、375px 无溢出、无 JS 报错）。
-- 多推荐 + 收藏（Actions）：见下方追加记录（首跑后更新）。
+- 多推荐 + 收藏（Actions 首跑 `50781739798`，head `e54a5b0`）：成功。21 项单测通过；D1 取 3 条、Smithsonian 取 3 条、英语取 1 句 + 3 词 + 3 短文（共 9 条）；自动提交 `33c9a7e chore(data): update daily data 2026-12-21`（含 `state/seen.json` 3 条）并推送；构建部署成功。
+- 多推荐 + 收藏（Actions 同日重跑 `50781984828`，head `33c9a7e`）：成功。日志 `unchanged (skipped)` / `[seen] unchanged` / `No data changes to commit`；远端 `main` 仍为 `33c9a7e`（无空提交）；构建部署成功。
+- 多推荐 + 收藏（线上校验，无头 Chrome 375px）：线上日 JSON 与 `33c9a7e` 一致（9 条）；3 类各显示 `推荐 1/3` + 「换一条」、切换并写入 view、收藏后在收藏页可见、历史展开 9 条、我的页正常；无 JS 错误、无横向溢出。
 
 ## 数据保留策略（默认 KEEP_DAYS=30）
 
