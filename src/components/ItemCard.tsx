@@ -1,61 +1,115 @@
 import { CATEGORY_META } from '../lib/categories'
 import type { Item } from '../types'
 
-function safeHttpUrl(url: string): string | null {
-  return /^https?:\/\//i.test(url) ? url : null
+function safeHttpUrl(url: string | null | undefined): string | null {
+  if (!url || !/^https?:\/\//i.test(url)) return null
+  return url
 }
 
-export function ItemCard({ item }: { item: Item }) {
+interface ItemCardProps {
+  item: Item
+  learned?: boolean
+  readOnly?: boolean
+  onToggleLearned?: () => void
+}
+
+export function ItemCard({ item, learned = false, readOnly = false, onToggleLearned }: ItemCardProps) {
   const meta = CATEGORY_META[item.category]
   const url = safeHttpUrl(item.url)
-  const english = item.category === 'english' ? item.extra : undefined
+  const extra = item.category === 'english' ? item.extra : undefined
+  const sentence = extra?.sentence
+  const word = extra?.word
+  const sentenceAudio = safeHttpUrl(sentence?.tts_url)
+  const wordAudio = safeHttpUrl(word?.audio_url)
+  const wordSource = safeHttpUrl(word?.source_url)
+  const dateLabel = item.published_at ? item.published_at.slice(0, 10) : ''
+  const hideSummary = Boolean(item.category === 'english' && !sentence && word)
 
   return (
     <article className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
       <div className="flex items-center justify-between gap-2">
-        <span className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${meta.badgeClass}`}>
+        <span className={`shrink-0 whitespace-nowrap rounded-full px-2.5 py-1 text-xs font-medium ${meta.badgeClass}`}>
           {meta.label}
         </span>
-        <span className="truncate text-xs text-slate-400">{item.source}</span>
+        <span className="min-w-0 flex-1 truncate text-right text-xs text-slate-400">{item.source}</span>
       </div>
 
       <h2 className="mt-3 text-lg font-semibold leading-snug text-slate-900">{item.title}</h2>
-      <p className="mt-2 text-sm leading-relaxed text-slate-600">{item.summary}</p>
+      {item.summary && !hideSummary ? (
+        <p className="mt-2 text-sm leading-relaxed text-slate-600">{item.summary}</p>
+      ) : null}
 
-      {english?.sentence && (
-        <div className="mt-3 rounded-xl bg-emerald-50/60 p-3 text-sm">
-          <p className="font-medium text-slate-900">{english.sentence.en}</p>
-          <p className="mt-1 text-slate-600">{english.sentence.zh}</p>
+      {sentence ? (
+        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-500">
+          <span>每日一句</span>
+          {sentenceAudio ? (
+            <a href={sentenceAudio} target="_blank" rel="noopener noreferrer" className="font-medium text-blue-600">
+              听句子发音
+            </a>
+          ) : null}
         </div>
-      )}
+      ) : null}
 
-      {english?.word && (
+      {word ? (
         <div className="mt-2 rounded-xl bg-slate-50 p-3 text-sm">
-          <p className="font-semibold text-slate-900">
-            {english.word.word}
-            {english.word.phonetic ? (
-              <span className="ml-2 font-normal text-slate-500">{english.word.phonetic}</span>
-            ) : null}
-          </p>
-          {english.word.definition_zh && <p className="mt-1 text-slate-700">{english.word.definition_zh}</p>}
-          {english.word.definition_en && <p className="mt-1 text-slate-500">{english.word.definition_en}</p>}
-          {english.word.example_en && <p className="mt-2 text-slate-700">{english.word.example_en}</p>}
-          {english.word.example_zh && <p className="text-slate-500">{english.word.example_zh}</p>}
+          <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+            <p className="font-semibold text-slate-900">{word.word}</p>
+            {word.phonetic ? <span className="text-xs text-slate-500">{word.phonetic}</span> : null}
+            {word.part_of_speech ? <span className="text-xs text-slate-400">{word.part_of_speech}</span> : null}
+          </div>
+          {word.definition_zh ? <p className="mt-1.5 text-slate-700">{word.definition_zh}</p> : null}
+          {word.definition_en ? <p className="mt-1 text-slate-600">{word.definition_en}</p> : null}
+          {word.example_en ? <p className="mt-2 text-slate-700">{word.example_en}</p> : null}
+          {word.example_zh ? <p className="mt-0.5 text-xs text-slate-500">{word.example_zh}</p> : null}
+          {wordAudio || wordSource ? (
+            <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
+              {wordAudio ? (
+                <a href={wordAudio} target="_blank" rel="noopener noreferrer" className="font-medium text-blue-600">
+                  听单词发音
+                </a>
+              ) : null}
+              {wordSource ? (
+                <a href={wordSource} target="_blank" rel="noopener noreferrer" className="font-medium text-blue-600">
+                  单词详情 ↗
+                </a>
+              ) : null}
+            </div>
+          ) : null}
         </div>
-      )}
+      ) : null}
 
-      {item.content && (
+      {item.content && !sentence && !word ? (
         <p className="mt-3 whitespace-pre-line text-sm leading-relaxed text-slate-700">{item.content}</p>
-      )}
+      ) : null}
 
-      <div className="mt-4 flex items-center justify-between text-xs text-slate-400">
-        <span>{item.published_at ? item.published_at.slice(0, 10) : '—'}</span>
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-3 text-xs">
+        <div className="flex items-center gap-2">
+          {readOnly ? (
+            learned ? (
+              <span className="rounded-full bg-emerald-50 px-2.5 py-1 font-medium text-emerald-700">已学</span>
+            ) : null
+          ) : (
+            <button
+              type="button"
+              aria-pressed={learned}
+              onClick={onToggleLearned}
+              className={`rounded-full px-2.5 py-1 font-medium transition-colors ${
+                learned
+                  ? 'bg-emerald-600 text-white'
+                  : 'border border-slate-200 bg-white text-slate-600 active:bg-slate-50'
+              }`}
+            >
+              {learned ? '已学' : '标记已学'}
+            </button>
+          )}
+          {dateLabel ? <span className="text-slate-400">{dateLabel}</span> : null}
+        </div>
         {url ? (
           <a href={url} target="_blank" rel="noopener noreferrer" className="font-medium text-blue-600">
             查看原文 ↗
           </a>
         ) : (
-          <span>无原文链接</span>
+          <span className="text-slate-400">无原文链接</span>
         )}
       </div>
     </article>

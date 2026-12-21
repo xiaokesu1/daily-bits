@@ -43,17 +43,22 @@ export default function App() {
 
       <nav className="fixed inset-x-0 bottom-0 z-10 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur">
         <div className="mx-auto grid max-w-2xl grid-cols-3">
-          {TABS.map((tab) => (
-            <a
-              key={tab.route}
-              href={tab.href}
-              className={`flex flex-col items-center py-3 text-sm font-medium ${
-                route === tab.route ? 'text-slate-900' : 'text-slate-400'
-              }`}
-            >
-              {tab.label}
-            </a>
-          ))}
+          {TABS.map((tab) => {
+            const active = route === tab.route
+            return (
+              <a
+                key={tab.route}
+                href={tab.href}
+                aria-current={active ? 'page' : undefined}
+                className={`flex flex-col items-center gap-0.5 py-3 text-sm font-medium ${
+                  active ? 'text-slate-900' : 'text-slate-400'
+                }`}
+              >
+                <span>{tab.label}</span>
+                <span className={`h-1 w-1 rounded-full ${active ? 'bg-slate-900' : 'bg-transparent'}`} />
+              </a>
+            )
+          })}
         </div>
       </nav>
     </div>

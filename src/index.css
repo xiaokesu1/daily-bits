@@ -1,6 +1,14 @@
 @import "tailwindcss";
 
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
 body {
   @apply bg-slate-50 text-slate-900 antialiased;
   font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
 }

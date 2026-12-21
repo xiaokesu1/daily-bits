@@ -10,6 +10,7 @@ export interface EnglishSentence {
 export interface EnglishWord {
   word: string
   phonetic?: string | null
+  part_of_speech?: string | null
   definition_zh?: string | null
   definition_en?: string | null
   example_en?: string | null
