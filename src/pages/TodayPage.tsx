@@ -4,12 +4,18 @@ import { CATEGORY_LABEL, CATEGORY_ORDER } from '../lib/categories'
 import { loadDay, loadIndex } from '../lib/data'
 import { calcStreak, formatDateCn, todayShanghai } from '../lib/date'
 import {
+  activeIndexFor,
   addCheckin,
-  learnedForReadState,
+  itemKey,
+  learnedItemsForDate,
   loadCheckins,
-  loadReadState,
+  loadFavorites,
+  loadLearned,
+  loadViewState,
   removeCheckin,
-  setLearned,
+  setActiveIndex,
+  setItemLearned,
+  toggleFavorite,
 } from '../lib/storage'
 import type { Category, DayData, Item } from '../types'
 
@@ -23,7 +29,9 @@ export function TodayPage() {
   const [state, setState] = useState<State>({ status: 'loading' })
   const [reloadKey, setReloadKey] = useState(0)
   const [checkins, setCheckins] = useState<string[]>(() => loadCheckins())
-  const [readState, setReadState] = useState(() => loadReadState())
+  const [learned, setLearned] = useState(() => loadLearned())
+  const [viewState, setViewState] = useState(() => loadViewState())
+  const [favorites, setFavorites] = useState(() => loadFavorites())
 
   useEffect(() => {
     let cancelled = false
@@ -64,16 +72,51 @@ export function TodayPage() {
   const today = todayShanghai()
   const checkedIn = checkins.includes(today)
   const streak = useMemo(() => calcStreak(checkins, today), [checkins, today])
-  const learnedCategories = learnedForReadState(readState, today)
-  const learnedCount = learnedCategories.length
+  const learnedKeys = useMemo(() => learnedItemsForDate(learned, today), [learned, today])
+  const favoriteKeys = useMemo(() => new Set(favorites.map((entry) => entry.key)), [favorites])
+
+  const groups = useMemo(() => {
+    const map = new Map<Category, Item[]>()
+    for (const category of CATEGORY_ORDER) map.set(category, [])
+    if (state.status === 'ready') {
+      for (const item of state.day.items) {
+        const group = map.get(item.category)
+        if (group) group.push(item)
+      }
+    }
+    return map
+  }, [state])
+
+  const learnedCount = useMemo(() => {
+    const learnedSet = new Set(learnedKeys)
+    let count = 0
+    for (const group of groups.values()) {
+      for (const item of group) {
+        if (learnedSet.has(itemKey(item))) count += 1
+      }
+    }
+    return count
+  }, [groups, learnedKeys])
 
   function handleCheckin() {
     setCheckins(checkedIn ? removeCheckin(today) : addCheckin(today))
   }
 
-  function handleToggleLearned(category: Category) {
-    const isLearned = learnedCategories.includes(category)
-    setReadState(setLearned(today, category, !isLearned))
+  function handleToggleLearned(item: Item) {
+    const key = itemKey(item)
+    const isLearned = learnedKeys.includes(key)
+    setLearned(setItemLearned(today, key, !isLearned))
+  }
+
+  function handleToggleFavorite(item: Item) {
+    setFavorites(toggleFavorite(item))
+  }
+
+  function handleNextRecommendation(category: Category, length: number) {
+    if (length <= 1) return
+    const current = activeIndexFor(viewState, today, category)
+    const clamped = Math.min(Math.max(current, 0), length - 1)
+    setViewState(setActiveIndex(today, category, (clamped + 1) % length))
   }
 
   if (state.status === 'loading') {
@@ -118,7 +161,6 @@ export function TodayPage() {
   }
 
   const shownDate = state.day.date
-  const byCategory = new Map<Category, Item>(state.day.items.map((item) => [item.category, item]))
 
   return (
     <div className="space-y-3">
@@ -130,27 +172,46 @@ export function TodayPage() {
 
       <div className="flex items-center justify-between px-1">
         <p className="text-xs text-slate-400">{formatDateCn(shownDate)}</p>
-        <p className="text-xs text-slate-400">已学 {learnedCount}/3</p>
+        <p className="text-xs text-slate-400">已学 {learnedCount} 条</p>
       </div>
 
       {CATEGORY_ORDER.map((category) => {
-        const item = byCategory.get(category)
-        if (item) {
+        const group = groups.get(category) ?? []
+        if (group.length === 0) {
           return (
-            <ItemCard
+            <div
               key={category}
-              item={item}
-              learned={learnedCategories.includes(category)}
-              onToggleLearned={() => handleToggleLearned(category)}
-            />
+              className="rounded-2xl border border-dashed border-slate-200 p-4 text-sm text-slate-400"
+            >
+              {CATEGORY_LABEL[category]} 暂无内容
+            </div>
           )
         }
+        const rawIndex = activeIndexFor(viewState, today, category)
+        const activeIndex = Math.min(Math.max(rawIndex, 0), group.length - 1)
+        const item = group[activeIndex]
+        const key = itemKey(item)
         return (
-          <div
-            key={category}
-            className="rounded-2xl border border-dashed border-slate-200 p-4 text-sm text-slate-400"
-          >
-            {CATEGORY_LABEL[category]} 暂无内容
+          <div key={category} className="space-y-1.5">
+            {group.length > 1 ? (
+              <div className="flex items-center justify-between px-1 text-xs text-slate-500">
+                <span>推荐 {activeIndex + 1}/{group.length}</span>
+                <button
+                  type="button"
+                  onClick={() => handleNextRecommendation(category, group.length)}
+                  className="rounded-full border border-slate-200 bg-white px-3 py-1 font-medium text-slate-600 active:bg-slate-50"
+                >
+                  换一条
+                </button>
+              </div>
+            ) : null}
+            <ItemCard
+              item={item}
+              learned={learnedKeys.includes(key)}
+              onToggleLearned={() => handleToggleLearned(item)}
+              favorite={favoriteKeys.has(key)}
+              onToggleFavorite={() => handleToggleFavorite(item)}
+            />
           </div>
         )
       })}
@@ -166,7 +227,7 @@ export function TodayPage() {
                 ? `已连续打卡 ${streak} 天（记录仅保存在本浏览器）`
                 : streak > 0
                   ? `当前连续 ${streak} 天，今天打卡别断`
-                  : '打卡与已学状态仅保存在本浏览器'}
+                  : '打卡与已学/收藏状态仅保存在本浏览器'}
             </p>
           </div>
           {checkedIn ? (

@@ -11,9 +11,18 @@ interface ItemCardProps {
   learned?: boolean
   readOnly?: boolean
   onToggleLearned?: () => void
+  favorite?: boolean
+  onToggleFavorite?: () => void
 }
 
-export function ItemCard({ item, learned = false, readOnly = false, onToggleLearned }: ItemCardProps) {
+export function ItemCard({
+  item,
+  learned = false,
+  readOnly = false,
+  onToggleLearned,
+  favorite = false,
+  onToggleFavorite,
+}: ItemCardProps) {
   const meta = CATEGORY_META[item.category]
   const url = safeHttpUrl(item.url)
   const extra = item.category === 'english' ? item.extra : undefined
@@ -109,7 +118,7 @@ export function ItemCard({ item, learned = false, readOnly = false, onToggleLear
       ) : null}
 
       <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-3 text-xs">
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           {readOnly ? (
             learned ? (
               <span className="rounded-full bg-emerald-50 px-2.5 py-1 font-medium text-emerald-700">已学</span>
@@ -128,6 +137,20 @@ export function ItemCard({ item, learned = false, readOnly = false, onToggleLear
               {learned ? '已学' : '标记已学'}
             </button>
           )}
+          {onToggleFavorite ? (
+            <button
+              type="button"
+              aria-pressed={favorite}
+              onClick={onToggleFavorite}
+              className={`rounded-full px-2.5 py-1 font-medium transition-colors ${
+                favorite
+                  ? 'bg-amber-500 text-white'
+                  : 'border border-slate-200 bg-white text-slate-600 active:bg-slate-50'
+              }`}
+            >
+              {favorite ? '已收藏' : '收藏'}
+            </button>
+          ) : null}
           {dateLabel ? <span className="text-slate-400">{dateLabel}</span> : null}
         </div>
         {url ? (

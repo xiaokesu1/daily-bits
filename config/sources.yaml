@@ -31,6 +31,7 @@ settings:
   summary_max_chars: 200
   content_max_chars: 300
   article_max_chars: 1200
+  recommendations_per_category: 3
   state_dir: state
   seen_max_items: 300
   seen_max_days: 180

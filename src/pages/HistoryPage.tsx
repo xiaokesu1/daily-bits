@@ -3,8 +3,8 @@ import { ItemCard } from '../components/ItemCard'
 import { CATEGORY_LABEL, CATEGORY_ORDER } from '../lib/categories'
 import { loadDay, loadIndex } from '../lib/data'
 import { formatDateCn, todayShanghai } from '../lib/date'
-import { learnedForReadState, loadCheckins, loadReadState } from '../lib/storage'
-import type { Category, DayData, IndexData } from '../types'
+import { itemKey, learnedItemsForDate, loadCheckins, loadFavorites, loadLearned, toggleFavorite } from '../lib/storage'
+import type { Category, DayData, IndexData, Item } from '../types'
 
 type IndexState =
   | { status: 'loading' }
@@ -25,7 +25,8 @@ export function HistoryPage() {
   const [detail, setDetail] = useState<DetailState>({ status: 'idle' })
   const requestId = useRef(0)
   const [checkins] = useState<string[]>(() => loadCheckins())
-  const [readState] = useState(() => loadReadState())
+  const [learned] = useState(() => loadLearned())
+  const [favorites, setFavorites] = useState(() => loadFavorites())
   const today = todayShanghai()
 
   useEffect(() => {
@@ -67,6 +68,10 @@ export function HistoryPage() {
       return
     }
     void openDay(date)
+  }
+
+  function handleToggleFavorite(item: Item) {
+    setFavorites(toggleFavorite(item))
   }
 
   if (indexState.status === 'loading') {
@@ -111,10 +116,11 @@ export function HistoryPage() {
   }
 
   const checkinSet = new Set(checkins)
+  const favoriteKeys = new Set(favorites.map((entry) => entry.key))
 
   return (
     <div className="space-y-3">
-      <p className="px-1 text-xs text-slate-400">保留最近 30 天，共 {days.length} 天；点开查看当天内容。</p>
+      <p className="px-1 text-xs text-slate-400">保留最近 30 天，共 {days.length} 天；点开查看当天全部推荐内容。</p>
       <ul className="space-y-2">
         {days.map((dayEntry) => {
           const isOpen = detail.status !== 'idle' && detail.date === dayEntry.date
@@ -174,25 +180,51 @@ export function HistoryPage() {
                       </button>
                     </div>
                   ) : null}
-                  {detail.status === 'ready' ? (
-                    <div className="space-y-3">
-                      {CATEGORY_ORDER.map((category) => {
-                        const item = detail.day.items.find((entry) => entry.category === category)
-                        if (!item) {
-                          return (
-                            <div
-                              key={category}
-                              className="rounded-xl border border-dashed border-slate-200 bg-white p-3 text-xs text-slate-400"
-                            >
-                              {CATEGORY_LABEL[category]} 暂无内容
-                            </div>
-                          )
+                  {detail.status === 'ready'
+                    ? (() => {
+                        const groups = new Map<Category, Item[]>()
+                        for (const category of CATEGORY_ORDER) groups.set(category, [])
+                        for (const item of detail.day.items) {
+                          const group = groups.get(item.category)
+                          if (group) group.push(item)
                         }
-                        const learned = learnedForReadState(readState, detail.date).includes(category)
-                        return <ItemCard key={category} item={item} learned={learned} readOnly />
-                      })}
-                    </div>
-                  ) : null}
+                        const learnedKeys = new Set(learnedItemsForDate(learned, detail.date))
+                        return (
+                          <div className="space-y-3">
+                            {CATEGORY_ORDER.map((category) => {
+                              const group = groups.get(category) ?? []
+                              if (group.length === 0) {
+                                return (
+                                  <div
+                                    key={category}
+                                    className="rounded-xl border border-dashed border-slate-200 bg-white p-3 text-xs text-slate-400"
+                                  >
+                                    {CATEGORY_LABEL[category]} 暂无内容
+                                  </div>
+                                )
+                              }
+                              return (
+                                <div key={category} className="space-y-2">
+                                  {group.map((item) => {
+                                    const key = itemKey(item)
+                                    return (
+                                      <ItemCard
+                                        key={item.id}
+                                        item={item}
+                                        learned={learnedKeys.has(key)}
+                                        readOnly
+                                        favorite={favoriteKeys.has(key)}
+                                        onToggleFavorite={() => handleToggleFavorite(item)}
+                                      />
+                                    )
+                                  })}
+                                </div>
+                              )
+                            })}
+                          </div>
+                        )
+                      })()
+                    : null}
                 </div>
               ) : null}
             </li>

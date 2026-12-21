@@ -3,7 +3,8 @@
 
 能力：
   - 单源测试：--source <id> [--date YYYY-MM-DD] [--dry-run]（不写任何文件）
-  - 日常生成：按定稿规则选稿（行业 seen 优先未读、英语三块合成、杂谈隔天轮换+兜底），
+  - 日常生成：按定稿规则选稿（每类最多 recommendations_per_category 条推荐：
+    行业 seen 优先未读、英语三块合成多张、杂谈隔天轮换+兜底），
     写入 public/data/YYYY-MM-DD.json，按 KEEP_DAYS 清理，重建 index.json，并更新 state/seen.json
   - --dry-run：只选稿并打印结果 JSON，不写/不删任何文件（也不写 seen）
   - --date：指定目标日期（补数/测试）；保留清理与 seen 过期按真实上海今天
@@ -75,6 +76,7 @@ def load_config(path: Path) -> tuple[Settings, list[Source]]:
         "summary_max_chars",
         "content_max_chars",
         "article_max_chars",
+        "recommendations_per_category",
         "seen_max_items",
         "seen_max_days",
         "default_timeout",
@@ -206,9 +208,9 @@ def mark_seen(candidate: Candidate, seen: set[tuple[str, str]]) -> None:
     seen.update(candidate_keys(candidate))
 
 
-def _item_from_candidate(candidate: Candidate, date_str: str) -> dict[str, Any]:
+def _item_from_candidate(candidate: Candidate, date_str: str, seq: int) -> dict[str, Any]:
     return {
-        "id": f"{candidate.category}-{date_str}",
+        "id": f"{candidate.category}-{date_str}-{seq}",
         "category": candidate.category,
         "title": candidate.title,
         "summary": candidate.summary,
@@ -222,85 +224,96 @@ def _item_from_candidate(candidate: Candidate, date_str: str) -> dict[str, Any]:
     }
 
 
-def compose_english_item(
+def _compose_english_items(
     sentence: Candidate | None,
-    word: Candidate | None,
-    article: Candidate | None,
+    words: list[Candidate],
+    articles: list[Candidate],
     date_str: str,
-) -> dict[str, Any] | None:
-    present = [candidate for candidate in (sentence, word, article) if candidate is not None]
-    if not present:
-        return None
-    base = sentence or word or article
-    assert base is not None
+    count: int,
+) -> list[dict[str, Any]]:
+    total = max(len(words), len(articles), 1 if sentence is not None else 0)
+    total = min(total, count)
+    items: list[dict[str, Any]] = []
+    for idx in range(total):
+        sentence_part = sentence if idx == 0 else None
+        word_part = words[idx] if idx < len(words) else None
+        article_part = articles[idx] if idx < len(articles) else None
+        present = [candidate for candidate in (sentence_part, word_part, article_part) if candidate is not None]
+        if not present:
+            continue
+        base = sentence_part or word_part or article_part
+        assert base is not None
 
-    extra: dict[str, Any] = {}
-    for candidate in present:
-        extra.update(candidate.extra or {})
+        extra: dict[str, Any] = {}
+        for candidate in present:
+            extra.update(candidate.extra or {})
 
-    tags: list[str] = []
-    for candidate in present:
-        for tag in candidate.tags:
-            if tag not in tags:
-                tags.append(tag)
+        tags: list[str] = []
+        for candidate in present:
+            for tag in candidate.tags:
+                if tag not in tags:
+                    tags.append(tag)
 
-    unique_sources: list[str] = []
-    for candidate in present:
-        if candidate.source not in unique_sources:
-            unique_sources.append(candidate.source)
-    source_name = " + ".join(unique_sources)
+        unique_sources: list[str] = []
+        for candidate in present:
+            if candidate.source not in unique_sources:
+                unique_sources.append(candidate.source)
 
-    parts: list[str] = []
-    if "sentence" in extra:
-        parts.append("每日一句")
-    if "word" in extra:
-        parts.append("每日单词")
-    if "article" in extra:
-        parts.append("分级短文")
-    content = " + ".join(parts)
+        parts: list[str] = []
+        if "sentence" in extra:
+            parts.append("每日一句")
+        if "word" in extra:
+            parts.append("每日单词")
+        if "article" in extra:
+            parts.append("分级短文")
 
-    published = base.published_at
-    if not published:
-        for candidate in (word, article):
-            if candidate is not None and candidate.published_at:
-                published = candidate.published_at
-                break
+        published = base.published_at
+        if not published:
+            for candidate in (word_part, article_part):
+                if candidate is not None and candidate.published_at:
+                    published = candidate.published_at
+                    break
 
-    return {
-        "id": f"english-{date_str}",
-        "category": "english",
-        "title": base.title,
-        "summary": base.summary,
-        "content": content,
-        "url": base.url,
-        "source": source_name,
-        "published_at": published,
-        "language": "en",
-        "tags": tags,
-        "extra": extra,
-    }
+        seq = len(items) + 1
+        items.append(
+            {
+                "id": f"english-{date_str}-{seq}",
+                "category": "english",
+                "title": base.title,
+                "summary": base.summary,
+                "content": " + ".join(parts),
+                "url": base.url,
+                "source": " + ".join(unique_sources),
+                "published_at": published,
+                "language": "en",
+                "tags": tags,
+                "extra": extra,
+            }
+        )
+    return items
 
 
-# ---------------- 选稿：行业（D1→D2→D3 + D1 兜底 + seen 优先未读） ----------------
+# ---------------- 选稿：行业（D1→D2→D3 + D1 兜底 + seen 优先未读，可多选） ----------------
 
 def _has_industry_fallback_tag(candidate: Candidate) -> bool:
     return any(tag in INDUSTRY_FALLBACK_TAGS for tag in candidate.tags)
 
 
-def _select_industry_item(
+def _select_industry_items(
     sources: list[Source],
     ctx: Context,
     seen_keys: set[str],
     seen: set[tuple[str, str]],
+    count: int,
     log: Callable[[str], None],
-) -> tuple[dict[str, Any] | None, Candidate | None]:
+) -> tuple[list[dict[str, Any]], list[Candidate]]:
     industry_sources = sorted(
         (s for s in sources if s.enabled and s.category == "industry" and s.role == "item"),
         key=lambda s: (s.priority, s.id),
     )
     if not industry_sources:
         log("[industry] no enabled sources")
-        return None, None
+        return [], []
 
     cache: dict[str, list[Candidate]] = {}
 
@@ -314,10 +327,35 @@ def _select_industry_item(
         return cache[source.id]
 
     date_str = ctx.target_date.isoformat()
+    items: list[dict[str, Any]] = []
+    chosen: list[Candidate] = []
 
+    def accept(candidate: Candidate, source: Source, stage: str, reuse: bool = False) -> None:
+        mark_seen(candidate, seen)
+        seq = len(items) + 1
+        items.append(_item_from_candidate(candidate, date_str, seq))
+        chosen.append(candidate)
+        if reuse:
+            log(
+                f"[industry] REUSE {source.id} ({source.name}) (all recent items seen): "
+                f"{candidate.title[:60]}"
+            )
+        else:
+            log(
+                f"[industry] PICK {source.id} ({source.name}) [{stage}]: {candidate.title[:60]} "
+                f"| published={candidate.published_at}"
+            )
+
+    # 第一轮：优先未读（preferred 分组全部源 → fallback 分组兜底）
     for stage in ("preferred", "fallback"):
+        if len(items) >= count:
+            break
         for source in industry_sources:
+            if len(items) >= count:
+                break
             for candidate in candidates_for(source):
+                if len(items) >= count:
+                    break
                 fallback_tagged = _has_industry_fallback_tag(candidate)
                 if stage == "preferred" and fallback_tagged:
                     continue
@@ -329,34 +367,42 @@ def _select_industry_item(
                 if is_duplicate(candidate, seen):
                     log(f"[industry] {source.id}: skip duplicate '{candidate.title[:40]}'")
                     continue
-                mark_seen(candidate, seen)
-                log(
-                    f"[industry] PICK {source.id} ({source.name}) [{stage}]: {candidate.title[:60]} "
-                    f"| published={candidate.published_at}"
-                )
-                return _item_from_candidate(candidate, date_str), candidate
+                accept(candidate, source, stage)
 
-    # 全部候选都已 seen：复用最新一条（仍按源优先级/候选时间序），并跳过早间已用 URL/标题
-    for source in industry_sources:
-        for candidate in candidates_for(source):
-            if is_duplicate(candidate, seen):
-                continue
-            mark_seen(candidate, seen)
-            log(f"[industry] REUSE {source.id} ({source.name}) (all recent items seen): {candidate.title[:60]}")
-            return _item_from_candidate(candidate, date_str), candidate
+    # 第二轮：全部候选都已 seen 时复用（仍优先 preferred，且同日不重复同一条）
+    if len(items) < count:
+        for stage in ("preferred", "fallback"):
+            if len(items) >= count:
+                break
+            for source in industry_sources:
+                if len(items) >= count:
+                    break
+                for candidate in candidates_for(source):
+                    if len(items) >= count:
+                        break
+                    fallback_tagged = _has_industry_fallback_tag(candidate)
+                    if stage == "preferred" and fallback_tagged:
+                        continue
+                    if stage == "fallback" and not fallback_tagged:
+                        continue
+                    if is_duplicate(candidate, seen):
+                        continue
+                    accept(candidate, source, stage, reuse=True)
 
-    log("[industry] ALL SOURCES FAILED / no usable candidate")
-    return None, None
+    if not items:
+        log("[industry] ALL SOURCES FAILED / no usable candidate")
+    return items, chosen
 
 
-# ---------------- 选稿：杂谈（M1/M2 隔天轮换，M3/M4 兜底） ----------------
+# ---------------- 选稿：杂谈（M1/M2 隔天轮换，M3/M4 兜底，最多 count 条） ----------------
 
-def _select_other_item(
+def _select_other_items(
     sources: list[Source],
     ctx: Context,
     seen: set[tuple[str, str]],
+    count: int,
     log: Callable[[str], None],
-) -> dict[str, Any] | None:
+) -> list[dict[str, Any]]:
     date_str = ctx.target_date.isoformat()
     others = sorted(
         (s for s in sources if s.enabled and s.category == "other" and s.role == "item"),
@@ -364,7 +410,7 @@ def _select_other_item(
     )
     if not others:
         log("[other] no enabled sources")
-        return None
+        return []
 
     rotate = [s for s in others if s.group == ROTATE_GROUP]
     fallback = [s for s in others if s.group == FALLBACK_GROUP]
@@ -379,78 +425,97 @@ def _select_other_item(
         if not source.group and source not in ordered:
             ordered.append(source)
 
+    items: list[dict[str, Any]] = []
     for source in ordered:
+        if len(items) >= count:
+            break
         try:
             candidates = fetch_source(source, ctx)
         except FetchError as exc:
             log(f"[other] {source.id} ({source.name}) FAIL: {exc}")
             continue
+        picked_from_source = 0
         for candidate in candidates:
+            if len(items) >= count:
+                break
             if is_duplicate(candidate, seen):
                 log(f"[other] {source.id}: skip duplicate '{candidate.title[:40]}'")
                 continue
             mark_seen(candidate, seen)
+            seq = len(items) + 1
+            items.append(_item_from_candidate(candidate, date_str, seq))
+            picked_from_source += 1
             log(
                 f"[other] PICK {source.id} ({source.name}): {candidate.title[:60]} "
                 f"| published={candidate.published_at}"
             )
-            return _item_from_candidate(candidate, date_str)
-        log(f"[other] {source.id} ({source.name}): no non-duplicate candidate; trying next source")
+        if picked_from_source == 0:
+            log(f"[other] {source.id} ({source.name}): no usable candidate; trying next source")
 
-    log("[other] ALL SOURCES FAILED / no usable candidate")
-    return None
+    if not items:
+        log("[other] ALL SOURCES FAILED / no usable candidate")
+    return items
 
 
-# ---------------- 选稿：英语（E2 句 + E3 词 + E1 分级短文，失败逐块降级） ----------------
+# ---------------- 选稿：英语（E2 句 + E3 词 + E1 短文；最多 count 张，逐块降级） ----------------
 
-def _pick_english_role(
+def _collect_english_role(
     role: str,
     sources: list[Source],
     ctx: Context,
+    limit: int,
     seen: set[tuple[str, str]],
     log: Callable[[str], None],
-) -> Candidate | None:
+) -> list[Candidate]:
     role_sources = sorted(
         (s for s in sources if s.enabled and s.category == "english" and s.role == role),
         key=lambda s: (s.priority, s.id),
     )
     if not role_sources:
         log(f"[english:{role}] no enabled sources")
-        return None
+        return []
+    results: list[Candidate] = []
     for source in role_sources:
+        if len(results) >= limit:
+            break
         try:
             candidates = fetch_source(source, ctx)
         except FetchError as exc:
             log(f"[english:{role}] {source.id} ({source.name}) FAIL: {exc}")
             continue
+        picked_from_source = 0
         for candidate in candidates:
+            if len(results) >= limit:
+                break
             if is_duplicate(candidate, seen):
                 log(f"[english:{role}] {source.id}: skip duplicate '{candidate.title[:40]}'")
                 continue
+            mark_seen(candidate, seen)
+            results.append(candidate)
+            picked_from_source += 1
             log(f"[english:{role}] PICK {source.id} ({source.name}): {candidate.title[:60]}")
-            return candidate
-        log(f"[english:{role}] {source.id} ({source.name}): no non-duplicate candidate; trying next source")
-    log(f"[english:{role}] ALL SOURCES FAILED / no usable candidate")
-    return None
+        if picked_from_source == 0:
+            log(f"[english:{role}] {source.id} ({source.name}): no usable candidate; trying next source")
+    if not results:
+        log(f"[english:{role}] ALL SOURCES FAILED / no usable candidate")
+    return results
 
 
-def _select_english_item(
+def _select_english_items(
     sources: list[Source],
     ctx: Context,
     seen: set[tuple[str, str]],
+    count: int,
     log: Callable[[str], None],
-) -> dict[str, Any] | None:
-    sentence = _pick_english_role("sentence", sources, ctx, seen, log)
-    word = _pick_english_role("word", sources, ctx, seen, log)
-    article = _pick_english_role("article", sources, ctx, seen, log)
-    item = compose_english_item(sentence, word, article, ctx.target_date.isoformat())
-    if item is None:
+) -> list[dict[str, Any]]:
+    sentences = _collect_english_role("sentence", sources, ctx, 1, seen, log)
+    words = _collect_english_role("word", sources, ctx, count, seen, log)
+    articles = _collect_english_role("article", sources, ctx, count, seen, log)
+    sentence = sentences[0] if sentences else None
+    items = _compose_english_items(sentence, words, articles, ctx.target_date.isoformat(), count)
+    if not items:
         log("[english] ALL SOURCES FAILED / no usable candidate")
-        return None
-    for candidate in (sentence, word, article):
-        if candidate is not None:
-            mark_seen(candidate, seen)
-    return item
+    return items
 
 
 # ---------------- seen 列表（仅行业） ----------------
@@ -521,20 +586,24 @@ def normalize_seen(
 def update_seen(
     state_dir: Path,
     seen_items: dict[str, dict[str, str]],
-    candidate: Candidate,
+    candidates: list[Candidate],
     date_str: str,
     settings: Settings,
     log: Callable[[str], None],
     today: date | None = None,
 ) -> bool:
+    if not candidates:
+        log("[seen] unchanged (no industry picks)")
+        return False
     entries = {key: dict(info) for key, info in seen_items.items()}
-    key = url_key(candidate.url)
-    entries[key] = {
-        "source_id": candidate.source_id,
-        "category": candidate.category,
-        "date": date_str,
-        "title": candidate.title[:120],
-    }
+    for candidate in candidates:
+        key = url_key(candidate.url)
+        entries[key] = {
+            "source_id": candidate.source_id,
+            "category": candidate.category,
+            "date": date_str,
+            "title": candidate.title[:120],
+        }
     normalized = normalize_seen(
         entries,
         settings.seen_max_items,
@@ -550,7 +619,7 @@ def update_seen(
         "items": normalized,
     }
     atomic_write_text(seen_path(state_dir), dump_json(document))
-    log(f"[seen] updated: {len(normalized)} item(s) (industry: {candidate.title[:40]})")
+    log(f"[seen] updated: {len(normalized)} item(s) (industry picks: {len(candidates)})")
     return True
 
 
@@ -690,20 +759,20 @@ def run_daily(
         state_dir = ROOT / settings.state_dir
 
     date_str = ctx.target_date.isoformat()
+    count = settings.recommendations_per_category
     seen_state = load_seen(state_dir)
     seen_keys = effective_seen_keys(seen_state, date_str)
     intraday_seen: set[tuple[str, str]] = set()
     items: list[dict[str, Any]] = []
 
-    industry_item, industry_candidate = _select_industry_item(sources, ctx, seen_keys, intraday_seen, log)
-    if industry_item is not None:
-        items.append(industry_item)
-    other_item = _select_other_item(sources, ctx, intraday_seen, log)
-    if other_item is not None:
-        items.append(other_item)
-    english_item = _select_english_item(sources, ctx, intraday_seen, log)
-    if english_item is not None:
-        items.append(english_item)
+    industry_items, industry_candidates = _select_industry_items(
+        sources, ctx, seen_keys, intraday_seen, count, log
+    )
+    items.extend(industry_items)
+    other_items = _select_other_items(sources, ctx, intraday_seen, count, log)
+    items.extend(other_items)
+    english_items = _select_english_items(sources, ctx, intraday_seen, count, log)
+    items.extend(english_items)
 
     items.sort(key=lambda item: CATEGORY_ORDER.index(item["category"]))
 
@@ -722,8 +791,8 @@ def run_daily(
     wrote_day = upsert_day_file(day_path, date_str, items, now_shanghai_iso())
     log(f"[day] {day_path.name}: {'written' if wrote_day else 'unchanged (skipped)'} ({len(items)} items)")
 
-    if industry_candidate is not None:
-        update_seen(state_dir, seen_state, industry_candidate, date_str, settings, log)
+    if industry_candidates:
+        update_seen(state_dir, seen_state, industry_candidates, date_str, settings, log)
 
     if cleanup:
         removed = apply_retention(output_dir, settings.keep_days, today_shanghai(), log)

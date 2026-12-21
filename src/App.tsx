@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { FavoritesPage } from './pages/FavoritesPage'
 import { HistoryPage } from './pages/HistoryPage'
 import { MePage } from './pages/MePage'
 import { TodayPage } from './pages/TodayPage'
@@ -7,12 +8,14 @@ import { parseRoute, type Route } from './lib/route'
 const TABS: { route: Route; label: string; href: string }[] = [
   { route: 'today', label: '今日', href: '#/today' },
   { route: 'history', label: '历史', href: '#/history' },
+  { route: 'favorites', label: '收藏', href: '#/favorites' },
   { route: 'me', label: '我的', href: '#/me' },
 ]
 
 const TITLES: Record<Route, string> = {
   today: '今日三件事',
   history: '历史内容',
+  favorites: '我的收藏',
   me: '我的打卡',
 }
 
@@ -38,11 +41,12 @@ export default function App() {
       <main className="flex-1">
         {route === 'today' && <TodayPage />}
         {route === 'history' && <HistoryPage />}
+        {route === 'favorites' && <FavoritesPage />}
         {route === 'me' && <MePage />}
       </main>
 
       <nav className="fixed inset-x-0 bottom-0 z-10 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur">
-        <div className="mx-auto grid max-w-2xl grid-cols-3">
+        <div className="mx-auto grid max-w-2xl grid-cols-4">
           {TABS.map((tab) => {
             const active = route === tab.route
             return (

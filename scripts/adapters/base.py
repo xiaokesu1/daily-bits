@@ -25,6 +25,7 @@ class Settings:
     summary_max_chars: int = 200
     content_max_chars: int = 300
     article_max_chars: int = 1200
+    recommendations_per_category: int = 3
     state_dir: str = "state"
     seen_max_items: int = 300
     seen_max_days: int = 180
