@@ -1,62 +1,68 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T06:00:00+08:00",
+  "generated_at": "2026-12-21T15:48:03+08:00",
   "items": [
     {
       "id": "industry-2026-12-21",
       "category": "industry",
-      "title": "示例：AI 芯片竞争从算力转向能效",
-      "summary": "这是一条用于验证页面与部署链路的行业知识示例摘要：推理规模扩大后，单位功耗下的吞吐能力正成为更受关注的指标。（第 2 步将替换为真实抓取内容。）",
-      "content": "1) 关注点从峰值算力转向能效比\n2) 推理成本成为规模落地的关键约束",
-      "url": "https://example.com/industry-sample",
-      "source": "示例来源",
-      "published_at": "2026-12-20T21:30:00+08:00",
+      "title": "袁记之后，餐饮公司按什么定价？",
+      "summary": "现在资本市场只会根据现金流、供应链的成色来出价。",
+      "content": "",
+      "url": "https://www.tmtpost.com/8245806.html",
+      "source": "钛媒体",
+      "published_at": "2026-12-21T15:10:51+08:00",
       "language": "zh",
-      "tags": ["AI", "芯片"],
+      "tags": [
+        "投稿"
+      ],
       "extra": {}
     },
     {
       "id": "english-2026-12-21",
       "category": "english",
-      "title": "A rolling stone gathers no moss.",
-      "summary": "滚石不生苔。常用来形容人不断流动、什么都不积累，也可指不断前进才不落伍。",
-      "content": "一句 + 一词，适合 3 分钟记忆。",
-      "url": "https://example.com/english-sample",
-      "source": "示例来源（每日一句 + 每日单词）",
-      "published_at": null,
+      "title": "The longest night of the year is already turning.",
+      "summary": "一年中最长的夜，已经开始转向白天。",
+      "content": "每日一句 + 每日单词",
+      "url": "https://www.iciba.com/",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day",
+      "published_at": "2026-12-21T00:00:00+08:00",
       "language": "en",
-      "tags": ["每日一句", "每日单词"],
+      "tags": [
+        "每日一句",
+        "每日单词"
+      ],
       "extra": {
         "sentence": {
-          "en": "A rolling stone gathers no moss.",
-          "zh": "滚石不生苔。",
-          "tts_url": null,
-          "picture": null
+          "en": "The longest night of the year is already turning.",
+          "zh": "一年中最长的夜，已经开始转向白天。",
+          "tts_url": "https://staticedu-wps-cache.iciba.com/audio/7adf3ed2a52bf9955fd72dd0cb486904.mp3",
+          "picture": "https://staticedu-wps-cache.iciba.com/image/16c14c3c729cebcf8a3d79ccd1fca38e.png"
         },
         "word": {
-          "word": "moss",
-          "phonetic": "/mɒs/",
-          "definition_zh": "苔藓",
-          "definition_en": "a very small green plant that grows in soft, damp places",
-          "example_en": "The old stone wall was covered with moss.",
-          "example_zh": "那堵老石墙上长满了苔藓。",
-          "audio_url": null,
-          "source_url": "https://example.com/word-sample"
+          "word": "propitiate",
+          "phonetic": "\\proh-PISH-ee-ayt\\",
+          "part_of_speech": "verb",
+          "definition_zh": null,
+          "definition_en": "To propitiate someone (usually, though not always, a deity or higher power) is to gain or regain their favor or goodwill, or in other words, to appease them by doing or saying something desired.",
+          "example_en": "Fans of the team wondered how to propitiate the football gods after yet another heartbreaking defeat.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/b293c375-5002-4242-94d6-938131c13940.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/propitiate-2026-12-21"
         }
       }
     },
     {
       "id": "other-2026-12-21",
       "category": "other",
-      "title": "示例：为什么我们总在深夜做决定",
-      "summary": "这是一条用于验证页面与部署链路的杂谈示例摘要：疲劳时大脑更倾向于选择当下省力的选项，重要决定不妨推迟到第二天。（第 2 步将替换为真实抓取内容。）",
-      "content": "不要在疲劳峰值时做不可逆决定，先记录问题、第二天再拍板。",
-      "url": "https://example.com/other-sample",
-      "source": "示例来源",
-      "published_at": "2026-12-20T18:00:00+08:00",
+      "title": "一起盘算盘算，2026 到底哪家盘划算？",
+      "summary": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？",
+      "content": "",
+      "url": "https://sspai.com/post/121117",
+      "source": "少数派",
+      "published_at": "2026-12-21T11:30:00+08:00",
       "language": "zh",
-      "tags": ["生活", "决策"],
+      "tags": [],
       "extra": {}
     }
   ]

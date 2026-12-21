@@ -4,11 +4,15 @@
   "days": [
     {
       "date": "2026-12-21",
-      "categories": ["industry", "english", "other"],
+      "categories": [
+        "industry",
+        "english",
+        "other"
+      ],
       "titles": {
-        "industry": "示例：AI 芯片竞争从算力转向能效",
-        "english": "A rolling stone gathers no moss.",
-        "other": "示例：为什么我们总在深夜做决定"
+        "industry": "袁记之后，餐饮公司按什么定价？",
+        "english": "The longest night of the year is already turning.",
+        "other": "一起盘算盘算，2026 到底哪家盘划算？"
       }
     }
   ]
