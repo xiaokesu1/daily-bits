@@ -24,7 +24,11 @@ class Settings:
     keep_days: int = 30
     summary_max_chars: int = 200
     content_max_chars: int = 300
-    user_agent: str = "DailyBits/0.1 (+https://github.com/xiaokesu1/daily-bits)"
+    article_max_chars: int = 1200
+    state_dir: str = "state"
+    seen_max_items: int = 300
+    seen_max_days: int = 180
+    user_agent: str = "DailyBits/0.2 (+https://github.com/xiaokesu1/daily-bits)"
     default_timeout: int = 15
     max_bytes: int = 4_000_000
     output_dir: str = "public/data"
@@ -43,6 +47,7 @@ class Source:
     role: str = "item"
     adapter: str | None = None
     language: str = "zh"
+    group: str = ""
     notes: str = ""
 
     @property
@@ -118,8 +123,10 @@ _BLOCK_TAGS = {
 _BOILERPLATE_RE = re.compile(r"#?欢迎关注[^。！？\n]*?公众号[^。！？\n]*[。！？]?")
 _VIEW_LINK_RE = re.compile(r"(?:点击)?(?:查看原文|查看全文|阅读原文)")
 _PLACEHOLDER_TEXTS = {"查看原文", "查看全文", "点击查看原文", "阅读原文"}
+# 严格 ISO 日期（CLI 入参与文件名校验）
 _DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _COMPACT_DATE_RE = re.compile(r"^\d{8}$")
+_YMD_SEP_RE = re.compile(r"^(\d{4})[-/](\d{1,2})[-/](\d{1,2})$")
 
 
 class _HTMLTextExtractor(HTMLParser):
@@ -251,6 +258,9 @@ def iso_from_date_text(text: Any) -> str | None:
             return iso_from_date(date.fromisoformat(raw))
         if _COMPACT_DATE_RE.match(raw):
             return iso_from_date(date(int(raw[:4]), int(raw[4:6]), int(raw[6:8])))
+        match = _YMD_SEP_RE.match(raw)
+        if match:
+            return iso_from_date(date(int(match.group(1)), int(match.group(2)), int(match.group(3))))
     except ValueError:
         return None
     return None

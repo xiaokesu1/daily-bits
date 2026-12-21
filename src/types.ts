@@ -19,9 +19,17 @@ export interface EnglishWord {
   source_url?: string | null
 }
 
+export interface EnglishArticle {
+  level: number
+  title: string
+  text: string
+  url?: string | null
+}
+
 export interface ItemExtra {
   sentence?: EnglishSentence
   word?: EnglishWord
+  article?: EnglishArticle
   [key: string]: unknown
 }
 

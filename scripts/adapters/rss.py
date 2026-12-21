@@ -21,7 +21,7 @@ from .base import (
 )
 
 MAX_CANDIDATES = 5
-
+# SelectDB 博客单页 20 条，由 json_api 适配器原样返回用于选稿
 
 def _fetch_feed(source: Source, ctx: Context):
     raw = http_get(
@@ -210,4 +210,145 @@ def fetch_mw_wotd(source: Source, ctx: Context) -> list[Candidate]:
             break
     if not candidates:
         raise FetchError("no usable Word of the Day entries")
+    return candidates
+
+
+# ---------------- D3: Apache Doris GitHub Releases（Atom，跳过 rc 预发布） ----------------
+
+_PRERELEASE_RE = re.compile(r"(?i)(?:^|[\s._-])rc\d*(?=$|[\s._-])")
+
+
+def _is_prerelease_title(title: str) -> bool:
+    return bool(_PRERELEASE_RE.search(title))
+
+
+def fetch_doris_releases(source: Source, ctx: Context) -> list[Candidate]:
+    entries = _sorted_entries(_fetch_feed(source, ctx))
+    candidates: list[Candidate] = []
+    for entry in entries:
+        title = strip_html(str(entry.get("title") or ""))
+        url = sanitize_url(entry.get("link"), base=source.url)
+        if not title or not url or _is_prerelease_title(title):
+            continue
+        raw_summary = str(entry.get("summary") or "")
+        if not raw_summary:
+            blocks = entry.get("content") or []
+            if blocks and isinstance(blocks[0], dict):
+                raw_summary = str(blocks[0].get("value") or "")
+        summary = clean_summary(raw_summary, ctx.settings.summary_max_chars)
+        published_at = iso_from_struct(entry.get("updated_parsed") or entry.get("published_parsed"))
+        candidates.append(
+            Candidate(
+                source_id=source.id,
+                category=source.category,
+                role=source.role,
+                title=title,
+                summary=summary,
+                content="",
+                url=url,
+                source=source.name,
+                published_at=published_at,
+                language=source.language,
+                tags=["Release"],
+            )
+        )
+        if len(candidates) >= MAX_CANDIDATES:
+            break
+    if not candidates:
+        raise FetchError("no usable release entries (all filtered as rc pre-release?)")
+    return candidates
+
+
+# ---------------- E1: News in Levels（去重后只取 level 2，去掉 Difficult words） ----------------
+
+_P_BLOCK_RE = re.compile(r"(?is)<p[^>]*>(.*?)</p>")
+_DATE_LINE_RE = re.compile(r"^\d{1,2}-\d{1,2}-\d{4}\s+\d{1,2}:\d{2}$")
+_LEVEL_SUFFIX_RE = re.compile(r"\s*[\u2013\u2014-]\s*level\s*(\d+)\s*$", re.IGNORECASE)
+
+
+def _base_story_title(title: str) -> tuple[str, int | None]:
+    match = _LEVEL_SUFFIX_RE.search(title)
+    if not match:
+        return title.strip(), None
+    return title[: match.start()].strip(), int(match.group(1))
+
+
+def _clean_newsinlevels_text(raw_html: str, limit: int) -> str:
+    blocks: list[str] = []
+    for match in _P_BLOCK_RE.finditer(raw_html or ""):
+        text = strip_html(match.group(1))
+        if not text:
+            continue
+        if _DATE_LINE_RE.match(text):
+            continue
+        if text.startswith("Difficult words:"):
+            continue
+        if text.startswith("You can watch the original video in the Level 3 section"):
+            continue
+        if text.startswith("The post ") and "appeared first on" in text:
+            continue
+        blocks.append(text)
+    joined = "\n\n".join(blocks).strip()
+    if not joined:
+        joined = strip_html(raw_html or "")
+    return truncate(joined, limit)
+
+
+def fetch_newsinlevels(source: Source, ctx: Context) -> list[Candidate]:
+    entries = _sorted_entries(_fetch_feed(source, ctx))
+    seen_stories: set[str] = set()
+    candidates: list[Candidate] = []
+    for entry in entries:
+        raw_title = strip_html(str(entry.get("title") or ""))
+        base_title, level = _base_story_title(raw_title)
+        if level != 2 or not base_title:
+            continue
+        story_key = re.sub(r"\s+", " ", base_title).strip().lower()
+        if story_key in seen_stories:
+            continue
+        seen_stories.add(story_key)
+
+        url = sanitize_url(entry.get("link"), base=source.url)
+        if not url:
+            continue
+        raw_html = ""
+        blocks = entry.get("content") or []
+        if blocks and isinstance(blocks[0], dict):
+            raw_html = str(blocks[0].get("value") or "")
+        if not raw_html:
+            raw_html = str(entry.get("summary") or "")
+
+        article_text = _clean_newsinlevels_text(raw_html, ctx.settings.article_max_chars)
+        if not article_text:
+            continue
+        published_at = iso_from_struct(entry.get("published_parsed") or entry.get("updated_parsed"))
+        feed_tags = [t.get("term") for t in (entry.get("tags") or []) if isinstance(t, dict)]
+        tags = sanitize_tags(["分级短文", *feed_tags])
+        article_info = {
+            "level": 2,
+            "title": base_title,
+            "text": article_text,
+            "url": url,
+        }
+        summary = truncate(re.sub(r"\s+", " ", article_text.replace("\n", " ")).strip(), ctx.settings.summary_max_chars)
+        candidates.append(
+            Candidate(
+                source_id=source.id,
+                category=source.category,
+                role=source.role,
+                title=base_title,
+                summary=summary,
+                content="",
+                url=url,
+                source=source.name,
+                published_at=published_at,
+                language="en",
+                tags=tags,
+                extra={"article": article_info},
+            )
+        )
+        if len(candidates) >= MAX_CANDIDATES:
+            break
+    if not candidates:
+        raise FetchError("no usable Level 2 article in News in Levels feed")
     return candidates

@@ -3,10 +3,11 @@
 
 能力：
   - 单源测试：--source <id> [--date YYYY-MM-DD] [--dry-run]（不写任何文件）
-  - 日常生成：不带 --source，按分类优先级选稿，写入 public/data/YYYY-MM-DD.json，
-    按 KEEP_DAYS 清理超期日文件并确定性重建 index.json
-  - --dry-run：只选稿并打印结果 JSON，不写/不删任何文件
-  - --date：指定目标日期（补数/测试）；保留策略仍以真实上海今天为基准
+  - 日常生成：按定稿规则选稿（行业 seen 优先未读、英语三块合成、杂谈隔天轮换+兜底），
+    写入 public/data/YYYY-MM-DD.json，按 KEEP_DAYS 清理，重建 index.json，并更新 state/seen.json
+  - --dry-run：只选稿并打印结果 JSON，不写/不删任何文件（也不写 seen）
+  - --date：指定目标日期（补数/测试）；保留清理与 seen 过期按真实上海今天
+  - --no-cleanup / --output-dir / --state-dir：本地调试用
 """
 from __future__ import annotations
 
@@ -39,9 +40,16 @@ DEFAULT_CONFIG = ROOT / "config" / "sources.yaml"
 DEFAULT_FALLBACK_WORDS = ROOT / "config" / "fallback_words.txt"
 CATEGORY_ORDER = ["industry", "english", "other"]
 VALID_TYPES = {"rss", "json"}
-VALID_ROLES = {"item", "sentence", "word"}
+VALID_ROLES = {"item", "sentence", "word", "article"}
+VALID_GROUPS = {"", "rotate", "fallback"}
+ROTATE_GROUP = "rotate"
+FALLBACK_GROUP = "fallback"
+INDUSTRY_FALLBACK_TAGS = frozenset({"产品动态", "新闻动态"})
 SCHEMA_VERSION = 1
+SEEN_SCHEMA_VERSION = 1
+SEEN_FILE_NAME = "seen.json"
 DAY_FILE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})\.json$")
+DATE_STR_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
 def load_config(path: Path) -> tuple[Settings, list[Source]]:
@@ -62,10 +70,20 @@ def load_config(path: Path) -> tuple[Settings, list[Source]]:
     if unknown_settings:
         raise SystemExit(f"unknown settings keys: {unknown_settings}")
     settings = Settings(**settings_raw)
-    if not isinstance(settings.keep_days, int) or settings.keep_days < 1:
-        raise SystemExit("settings.keep_days must be an integer >= 1")
-    if not isinstance(settings.summary_max_chars, int) or settings.summary_max_chars < 1:
-        raise SystemExit("settings.summary_max_chars must be an integer >= 1")
+    for name in (
+        "keep_days",
+        "summary_max_chars",
+        "content_max_chars",
+        "article_max_chars",
+        "seen_max_items",
+        "seen_max_days",
+        "default_timeout",
+    ):
+        value = getattr(settings, name)
+        if not isinstance(value, int) or value < 1:
+            raise SystemExit(f"settings.{name} must be an integer >= 1")
+    if not isinstance(settings.state_dir, str) or not settings.state_dir.strip():
+        raise SystemExit("settings.state_dir must be a non-empty string")
 
     sources_raw = raw.get("sources") or []
     if not isinstance(sources_raw, list):
@@ -94,6 +112,8 @@ def load_config(path: Path) -> tuple[Settings, list[Source]]:
             raise SystemExit(f"source {source.id}: invalid type '{source.type}'")
         if source.role not in VALID_ROLES:
             raise SystemExit(f"source {source.id}: invalid role '{source.role}'")
+        if source.group not in VALID_GROUPS:
+            raise SystemExit(f"source {source.id}: invalid group '{source.group}'")
         seen_ids.add(source.id)
         sources.append(source)
     return settings, sources
@@ -139,6 +159,7 @@ def source_to_dict(source: Source) -> dict[str, Any]:
         "role": source.role,
         "type": source.type,
         "adapter": source.adapter_name,
+        "group": source.group,
         "url": source.url,
         "enabled": source.enabled,
         "priority": source.priority,
@@ -204,41 +225,46 @@ def _item_from_candidate(candidate: Candidate, date_str: str) -> dict[str, Any]:
 def compose_english_item(
     sentence: Candidate | None,
     word: Candidate | None,
+    article: Candidate | None,
     date_str: str,
 ) -> dict[str, Any] | None:
-    if sentence is None and word is None:
+    present = [candidate for candidate in (sentence, word, article) if candidate is not None]
+    if not present:
         return None
-    base = sentence or word
+    base = sentence or word or article
     assert base is not None
 
     extra: dict[str, Any] = {}
-    if sentence is not None:
-        extra.update(sentence.extra or {})
-    if word is not None:
-        extra.update(word.extra or {})
+    for candidate in present:
+        extra.update(candidate.extra or {})
 
     tags: list[str] = []
-    for candidate in (sentence, word):
-        if candidate is None:
-            continue
+    for candidate in present:
         for tag in candidate.tags:
             if tag not in tags:
                 tags.append(tag)
 
-    source_name = base.source
-    if sentence is not None and word is not None and sentence.source != word.source:
-        source_name = f"{sentence.source} + {word.source}"
+    unique_sources: list[str] = []
+    for candidate in present:
+        if candidate.source not in unique_sources:
+            unique_sources.append(candidate.source)
+    source_name = " + ".join(unique_sources)
 
     parts: list[str] = []
     if "sentence" in extra:
         parts.append("每日一句")
     if "word" in extra:
         parts.append("每日单词")
+    if "article" in extra:
+        parts.append("分级短文")
     content = " + ".join(parts)
 
     published = base.published_at
-    if not published and word is not None:
-        published = word.published_at
+    if not published:
+        for candidate in (word, article):
+            if candidate is not None and candidate.published_at:
+                published = candidate.published_at
+                break
 
     return {
         "id": f"english-{date_str}",
@@ -255,43 +281,156 @@ def compose_english_item(
     }
 
 
-def _select_single_item(
-    category: str,
+# ---------------- 选稿：行业（D1→D2→D3 + D1 兜底 + seen 优先未读） ----------------
+
+def _has_industry_fallback_tag(candidate: Candidate) -> bool:
+    return any(tag in INDUSTRY_FALLBACK_TAGS for tag in candidate.tags)
+
+
+def _select_industry_item(
+    sources: list[Source],
+    ctx: Context,
+    seen_keys: set[str],
+    seen: set[tuple[str, str]],
+    log: Callable[[str], None],
+) -> tuple[dict[str, Any] | None, Candidate | None]:
+    industry_sources = sorted(
+        (s for s in sources if s.enabled and s.category == "industry" and s.role == "item"),
+        key=lambda s: (s.priority, s.id),
+    )
+    if not industry_sources:
+        log("[industry] no enabled sources")
+        return None, None
+
+    cache: dict[str, list[Candidate]] = {}
+
+    def candidates_for(source: Source) -> list[Candidate]:
+        if source.id not in cache:
+            try:
+                cache[source.id] = fetch_source(source, ctx)
+            except FetchError as exc:
+                log(f"[industry] {source.id} ({source.name}) FAIL: {exc}")
+                cache[source.id] = []
+        return cache[source.id]
+
+    date_str = ctx.target_date.isoformat()
+
+    for stage in ("preferred", "fallback"):
+        for source in industry_sources:
+            for candidate in candidates_for(source):
+                fallback_tagged = _has_industry_fallback_tag(candidate)
+                if stage == "preferred" and fallback_tagged:
+                    continue
+                if stage == "fallback" and not fallback_tagged:
+                    continue
+                if url_key(candidate.url) in seen_keys:
+                    log(f"[industry] {source.id}: skip seen '{candidate.title[:40]}'")
+                    continue
+                if is_duplicate(candidate, seen):
+                    log(f"[industry] {source.id}: skip duplicate '{candidate.title[:40]}'")
+                    continue
+                mark_seen(candidate, seen)
+                log(
+                    f"[industry] PICK {source.id} ({source.name}) [{stage}]: {candidate.title[:60]} "
+                    f"| published={candidate.published_at}"
+                )
+                return _item_from_candidate(candidate, date_str), candidate
+
+    # 全部候选都已 seen：复用最新一条（仍按源优先级/候选时间序），并跳过早间已用 URL/标题
+    for source in industry_sources:
+        for candidate in candidates_for(source):
+            if is_duplicate(candidate, seen):
+                continue
+            mark_seen(candidate, seen)
+            log(f"[industry] REUSE {source.id} ({source.name}) (all recent items seen): {candidate.title[:60]}")
+            return _item_from_candidate(candidate, date_str), candidate
+
+    log("[industry] ALL SOURCES FAILED / no usable candidate")
+    return None, None
+
+
+# ---------------- 选稿：杂谈（M1/M2 隔天轮换，M3/M4 兜底） ----------------
+
+def _select_other_item(
     sources: list[Source],
     ctx: Context,
     seen: set[tuple[str, str]],
     log: Callable[[str], None],
 ) -> dict[str, Any] | None:
-    candidates_sources = sorted(
-        (s for s in sources if s.enabled and s.category == category and s.role == "item"),
+    date_str = ctx.target_date.isoformat()
+    others = sorted(
+        (s for s in sources if s.enabled and s.category == "other" and s.role == "item"),
         key=lambda s: (s.priority, s.id),
     )
-    if not candidates_sources:
-        log(f"[{category}] no enabled sources")
+    if not others:
+        log("[other] no enabled sources")
         return None
-    for source in candidates_sources:
+
+    rotate = [s for s in others if s.group == ROTATE_GROUP]
+    fallback = [s for s in others if s.group == FALLBACK_GROUP]
+    ordered: list[Source] = []
+    if rotate:
+        index = ctx.target_date.toordinal() % len(rotate)
+        chosen = rotate[index]
+        log(f"[other] rotate {date_str}: {chosen.id} ({chosen.name}) [{index}/{len(rotate)}]")
+        ordered.append(chosen)
+    ordered.extend(fallback)
+    for source in others:
+        if not source.group and source not in ordered:
+            ordered.append(source)
+
+    for source in ordered:
         try:
             candidates = fetch_source(source, ctx)
         except FetchError as exc:
-            log(f"[{category}] {source.id} ({source.name}) FAIL: {exc}")
+            log(f"[other] {source.id} ({source.name}) FAIL: {exc}")
             continue
-        picked: Candidate | None = None
         for candidate in candidates:
             if is_duplicate(candidate, seen):
-                log(f"[{category}] {source.id}: skip duplicate '{candidate.title[:40]}'")
+                log(f"[other] {source.id}: skip duplicate '{candidate.title[:40]}'")
                 continue
-            picked = candidate
-            break
-        if picked is None:
-            log(f"[{category}] {source.id} ({source.name}): no non-duplicate candidate; trying next source")
+            mark_seen(candidate, seen)
+            log(
+                f"[other] PICK {source.id} ({source.name}): {candidate.title[:60]} "
+                f"| published={candidate.published_at}"
+            )
+            return _item_from_candidate(candidate, date_str)
+        log(f"[other] {source.id} ({source.name}): no non-duplicate candidate; trying next source")
+
+    log("[other] ALL SOURCES FAILED / no usable candidate")
+    return None
+
+
+# ---------------- 选稿：英语（E2 句 + E3 词 + E1 分级短文，失败逐块降级） ----------------
+
+def _pick_english_role(
+    role: str,
+    sources: list[Source],
+    ctx: Context,
+    seen: set[tuple[str, str]],
+    log: Callable[[str], None],
+) -> Candidate | None:
+    role_sources = sorted(
+        (s for s in sources if s.enabled and s.category == "english" and s.role == role),
+        key=lambda s: (s.priority, s.id),
+    )
+    if not role_sources:
+        log(f"[english:{role}] no enabled sources")
+        return None
+    for source in role_sources:
+        try:
+            candidates = fetch_source(source, ctx)
+        except FetchError as exc:
+            log(f"[english:{role}] {source.id} ({source.name}) FAIL: {exc}")
             continue
-        mark_seen(picked, seen)
-        log(
-            f"[{category}] PICK {source.id} ({source.name}): {picked.title[:60]} "
-            f"| published={picked.published_at}"
-        )
-        return _item_from_candidate(picked, ctx.target_date.isoformat())
-    log(f"[{category}] ALL SOURCES FAILED / no usable candidate")
+        for candidate in candidates:
+            if is_duplicate(candidate, seen):
+                log(f"[english:{role}] {source.id}: skip duplicate '{candidate.title[:40]}'")
+                continue
+            log(f"[english:{role}] PICK {source.id} ({source.name}): {candidate.title[:60]}")
+            return candidate
+        log(f"[english:{role}] {source.id} ({source.name}): no non-duplicate candidate; trying next source")
+    log(f"[english:{role}] ALL SOURCES FAILED / no usable candidate")
     return None
 
 
@@ -301,44 +440,121 @@ def _select_english_item(
     seen: set[tuple[str, str]],
     log: Callable[[str], None],
 ) -> dict[str, Any] | None:
-    date_str = ctx.target_date.isoformat()
-
-    def pick_role(role: str) -> Candidate | None:
-        role_sources = sorted(
-            (s for s in sources if s.enabled and s.category == "english" and s.role == role),
-            key=lambda s: (s.priority, s.id),
-        )
-        if not role_sources:
-            log(f"[english:{role}] no enabled sources")
-            return None
-        for source in role_sources:
-            try:
-                candidates = fetch_source(source, ctx)
-            except FetchError as exc:
-                log(f"[english:{role}] {source.id} ({source.name}) FAIL: {exc}")
-                continue
-            for candidate in candidates:
-                if is_duplicate(candidate, seen):
-                    log(f"[english:{role}] {source.id}: skip duplicate '{candidate.title[:40]}'")
-                    continue
-                log(f"[english:{role}] PICK {source.id} ({source.name}): {candidate.title[:60]}")
-                return candidate
-            log(f"[english:{role}] {source.id} ({source.name}): no non-duplicate candidate; trying next source")
-        log(f"[english:{role}] ALL SOURCES FAILED / no usable candidate")
-        return None
-
-    sentence = pick_role("sentence")
-    word = pick_role("word")
-    item = compose_english_item(sentence, word, date_str)
+    sentence = _pick_english_role("sentence", sources, ctx, seen, log)
+    word = _pick_english_role("word", sources, ctx, seen, log)
+    article = _pick_english_role("article", sources, ctx, seen, log)
+    item = compose_english_item(sentence, word, article, ctx.target_date.isoformat())
     if item is None:
         log("[english] ALL SOURCES FAILED / no usable candidate")
         return None
-    if sentence is not None:
-        mark_seen(sentence, seen)
-    if word is not None:
-        mark_seen(word, seen)
+    for candidate in (sentence, word, article):
+        if candidate is not None:
+            mark_seen(candidate, seen)
     return item
 
+
+# ---------------- seen 列表（仅行业） ----------------
+
+def seen_path(state_dir: Path) -> Path:
+    return state_dir / SEEN_FILE_NAME
+
+
+def _clean_seen_info(value: Any) -> dict[str, str] | None:
+    if not isinstance(value, dict):
+        return None
+    info: dict[str, str] = {}
+    for key in ("source_id", "category", "date", "title"):
+        raw = value.get(key)
+        if isinstance(raw, str):
+            info[key] = raw
+    if "date" not in info or not DATE_STR_RE.match(info["date"]):
+        return None
+    return info
+
+
+def load_seen(state_dir: Path) -> dict[str, dict[str, str]]:
+    path = seen_path(state_dir)
+    if not path.exists():
+        return {}
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    if not isinstance(raw, dict) or not isinstance(raw.get("items"), dict):
+        return {}
+    items: dict[str, dict[str, str]] = {}
+    for key, value in raw["items"].items():
+        if not isinstance(key, str):
+            continue
+        info = _clean_seen_info(value)
+        if info is not None:
+            items[key] = info
+    return items
+
+
+def effective_seen_keys(seen_items: dict[str, dict[str, str]], target_date_str: str) -> set[str]:
+    # 同一天已选过的条目仍可再次命中，保证同日重跑幂等；其它日期已选过的才算已读
+    return {
+        key
+        for key, info in seen_items.items()
+        if info.get("date") != target_date_str
+    }
+
+
+def normalize_seen(
+    entries: dict[str, dict[str, str]],
+    max_items: int,
+    max_days: int,
+    today: date,
+) -> dict[str, dict[str, str]]:
+    cutoff = (today - timedelta(days=max_days - 1)).isoformat()
+    kept = [
+        (key, info)
+        for key, info in entries.items()
+        if info.get("date", "") >= cutoff
+    ]
+    kept.sort(key=lambda pair: (pair[1].get("date", ""), pair[0]), reverse=True)
+    kept = kept[:max_items]
+    return {key: info for key, info in sorted(kept, key=lambda pair: pair[0])}
+
+
+def update_seen(
+    state_dir: Path,
+    seen_items: dict[str, dict[str, str]],
+    candidate: Candidate,
+    date_str: str,
+    settings: Settings,
+    log: Callable[[str], None],
+    today: date | None = None,
+) -> bool:
+    entries = {key: dict(info) for key, info in seen_items.items()}
+    key = url_key(candidate.url)
+    entries[key] = {
+        "source_id": candidate.source_id,
+        "category": candidate.category,
+        "date": date_str,
+        "title": candidate.title[:120],
+    }
+    normalized = normalize_seen(
+        entries,
+        settings.seen_max_items,
+        settings.seen_max_days,
+        today or today_shanghai(),
+    )
+    if normalized == seen_items:
+        log(f"[seen] unchanged ({len(normalized)} item(s))")
+        return False
+    document = {
+        "schema_version": SEEN_SCHEMA_VERSION,
+        "updated_at": now_shanghai_iso(),
+        "items": normalized,
+    }
+    atomic_write_text(seen_path(state_dir), dump_json(document))
+    log(f"[seen] updated: {len(normalized)} item(s) (industry: {candidate.title[:40]})")
+    return True
+
+
+# ---------------- 写入 / 清理 / index ----------------
 
 def build_day_document(date_str: str, items: list[dict[str, Any]], generated_at: str) -> dict[str, Any]:
     return {
@@ -463,26 +679,31 @@ def run_daily(
     ctx: Context,
     output_dir: Path,
     *,
+    state_dir: Path | None = None,
     dry_run: bool = False,
     cleanup: bool = True,
     log: Callable[[str], None] | None = None,
 ) -> int:
     if log is None:
         log = lambda message: print(message, file=sys.stderr)  # noqa: E731
+    if state_dir is None:
+        state_dir = ROOT / settings.state_dir
 
     date_str = ctx.target_date.isoformat()
-    seen: set[tuple[str, str]] = set()
+    seen_state = load_seen(state_dir)
+    seen_keys = effective_seen_keys(seen_state, date_str)
+    intraday_seen: set[tuple[str, str]] = set()
     items: list[dict[str, Any]] = []
 
-    industry = _select_single_item("industry", sources, ctx, seen, log)
-    if industry is not None:
-        items.append(industry)
-    other = _select_single_item("other", sources, ctx, seen, log)
-    if other is not None:
-        items.append(other)
-    english = _select_english_item(sources, ctx, seen, log)
-    if english is not None:
-        items.append(english)
+    industry_item, industry_candidate = _select_industry_item(sources, ctx, seen_keys, intraday_seen, log)
+    if industry_item is not None:
+        items.append(industry_item)
+    other_item = _select_other_item(sources, ctx, intraday_seen, log)
+    if other_item is not None:
+        items.append(other_item)
+    english_item = _select_english_item(sources, ctx, intraday_seen, log)
+    if english_item is not None:
+        items.append(english_item)
 
     items.sort(key=lambda item: CATEGORY_ORDER.index(item["category"]))
 
@@ -500,6 +721,9 @@ def run_daily(
     day_path = output_dir / f"{date_str}.json"
     wrote_day = upsert_day_file(day_path, date_str, items, now_shanghai_iso())
     log(f"[day] {day_path.name}: {'written' if wrote_day else 'unchanged (skipped)'} ({len(items)} items)")
+
+    if industry_candidate is not None:
+        update_seen(state_dir, seen_state, industry_candidate, date_str, settings, log)
 
     if cleanup:
         removed = apply_retention(output_dir, settings.keep_days, today_shanghai(), log)
@@ -526,6 +750,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--dry-run", action="store_true", help="只选稿/打印，不写不删任何文件")
     parser.add_argument("--no-cleanup", action="store_true", help="跳过 KEEP_DAYS 清理")
     parser.add_argument("--output-dir", help="覆盖 settings.output_dir（默认 仓库根/public/data）")
+    parser.add_argument("--state-dir", help="覆盖 settings.state_dir（默认 仓库根/state）")
     args = parser.parse_args(argv)
 
     settings, sources = load_config(Path(args.config))
@@ -557,15 +782,14 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(payload, ensure_ascii=False, indent=2))
         return 0
 
-    if args.output_dir:
-        output_dir = Path(args.output_dir).expanduser().resolve()
-    else:
-        output_dir = ROOT / settings.output_dir
+    output_dir = Path(args.output_dir).expanduser().resolve() if args.output_dir else ROOT / settings.output_dir
+    state_dir = Path(args.state_dir).expanduser().resolve() if args.state_dir else ROOT / settings.state_dir
     return run_daily(
         settings,
         sources,
         ctx,
         output_dir,
+        state_dir=state_dir,
         dry_run=args.dry_run,
         cleanup=not args.no_cleanup,
     )

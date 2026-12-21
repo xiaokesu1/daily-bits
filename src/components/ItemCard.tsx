@@ -19,11 +19,13 @@ export function ItemCard({ item, learned = false, readOnly = false, onToggleLear
   const extra = item.category === 'english' ? item.extra : undefined
   const sentence = extra?.sentence
   const word = extra?.word
+  const article = extra?.article
   const sentenceAudio = safeHttpUrl(sentence?.tts_url)
   const wordAudio = safeHttpUrl(word?.audio_url)
   const wordSource = safeHttpUrl(word?.source_url)
+  const articleUrl = safeHttpUrl(article?.url)
   const dateLabel = item.published_at ? item.published_at.slice(0, 10) : ''
-  const hideSummary = Boolean(item.category === 'english' && !sentence && word)
+  const hideSummary = Boolean(item.category === 'english' && !sentence && (word || article))
 
   return (
     <article className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
@@ -78,7 +80,31 @@ export function ItemCard({ item, learned = false, readOnly = false, onToggleLear
         </div>
       ) : null}
 
-      {item.content && !sentence && !word ? (
+      {article ? (
+        <div className="mt-2 rounded-xl border border-sky-100 bg-sky-50/50 p-3 text-sm">
+          <div className="flex items-center justify-between gap-2">
+            <p className="text-xs font-medium text-sky-700">分级短文 · Level {article.level}</p>
+            {articleUrl ? (
+              <a
+                href={articleUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="shrink-0 text-xs font-medium text-blue-600"
+              >
+                查看原文 ↗
+              </a>
+            ) : null}
+          </div>
+          <p className="mt-1 text-sm font-semibold text-slate-900" lang="en">
+            {article.title}
+          </p>
+          <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-slate-700" lang="en">
+            {article.text}
+          </p>
+        </div>
+      ) : null}
+
+      {item.content && !sentence && !word && !article ? (
         <p className="mt-3 whitespace-pre-line text-sm leading-relaxed text-slate-700">{item.content}</p>
       ) : null}
 

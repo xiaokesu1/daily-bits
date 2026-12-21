@@ -12,6 +12,7 @@ from .base import (
     clean_summary,
     http_get,
     iso_from_date_text,
+    sanitize_tags,
     sanitize_url,
     strip_html,
     truncate,
@@ -148,6 +149,49 @@ def fetch_dictionaryapi(source: Source, ctx: Context) -> list[Candidate]:
             extra={"word": word_info},
         )
     ]
+
+
+SELECTDB_BLOG_BASE = "https://www.selectdb.com/blog/"
+
+
+def fetch_selectdb_blog(source: Source, ctx: Context) -> list[Candidate]:
+    data = _get_json(source.url, source, ctx)
+    if not isinstance(data, dict) or not isinstance(data.get("blogs"), list):
+        raise FetchError("unexpected JSON shape (expected object with 'blogs' list)")
+    candidates: list[Candidate] = []
+    for item in data["blogs"]:
+        if not isinstance(item, dict):
+            continue
+        title = strip_html(str(item.get("title") or ""))
+        url_path = str(item.get("url_path") or "").strip().lstrip("/")
+        if not title or not url_path:
+            continue
+        url = sanitize_url(url_path, base=SELECTDB_BLOG_BASE)
+        if not url:
+            continue
+        summary = clean_summary(str(item.get("summary") or ""), ctx.settings.summary_max_chars)
+        categories = item.get("categories")
+        tags = sanitize_tags(categories if isinstance(categories, list) else [])
+        published_at = iso_from_date_text(str(item.get("date") or "").strip())
+        candidates.append(
+            Candidate(
+                source_id=source.id,
+                category=source.category,
+                role=source.role,
+                title=title,
+                summary=summary,
+                content="",
+                url=url,
+                source=source.name,
+                published_at=published_at,
+                language=source.language,
+                tags=tags,
+            )
+        )
+    if not candidates:
+        raise FetchError("no usable blogs in SelectDB response")
+    candidates.sort(key=lambda candidate: candidate.published_at or "", reverse=True)
+    return candidates
 
 
 def fetch_zhihu_daily(source: Source, ctx: Context) -> list[Candidate]:
