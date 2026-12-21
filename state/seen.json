@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-21T18:10:31+08:00",
+  "items": {
+    "https://www.selectdb.com/blog/zto-express-lakehouse-acceleration-real-time-analytics": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-21",
+      "title": "日峰值近 500 万次查询：中通快递基于 SelectDB 的湖仓加速与实时分析实践"
+    }
+  }
+}

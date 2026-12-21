@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T18:08:52+08:00",
+  "generated_at": "2026-12-21T18:10:31+08:00",
   "items": [
     {
       "id": "industry-2026-12-21",
       "category": "industry",
-      "title": "考研之外，他们选择了“本升专”",
-      "summary": "他们也想靠读书，给自己多找一条出路。",
+      "title": "日峰值近 500 万次查询：中通快递基于 SelectDB 的湖仓加速与实时分析实践",
+      "summary": "中通快递基于 SelectDB 优化湖仓查询与实时分析架构，通过 Hive 外表查询、文件缓存、主动预热及主键表等技术，实现高频查询超 2000 QPS、90% 以上大宽表分析任务在 1 分钟内完成，并降低集群资源投入。",
       "content": "",
-      "url": "https://www.tmtpost.com/8248043.html",
-      "source": "钛媒体",
-      "published_at": "2026-12-21T17:49:06+08:00",
+      "url": "https://www.selectdb.com/blog/zto-express-lakehouse-acceleration-real-time-analytics",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-17T00:00:00+08:00",
       "language": "zh",
       "tags": [
-        "投稿"
+        "用户案例"
       ],
       "extra": {}
     },
@@ -23,14 +23,16 @@
       "category": "english",
       "title": "The longest night of the year is already turning.",
       "summary": "一年中最长的夜，已经开始转向白天。",
-      "content": "每日一句 + 每日单词",
+      "content": "每日一句 + 每日单词 + 分级短文",
       "url": "https://www.iciba.com/",
-      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day + News in Levels",
       "published_at": "2026-12-21T00:00:00+08:00",
       "language": "en",
       "tags": [
         "每日一句",
-        "每日单词"
+        "每日单词",
+        "分级短文",
+        "Interesting"
       ],
       "extra": {
         "sentence": {
@@ -49,19 +51,25 @@
           "example_zh": null,
           "audio_url": "https://rss.art19.com/episodes/b293c375-5002-4242-94d6-938131c13940.mp3",
           "source_url": "https://www.merriam-webster.com/word-of-the-day/propitiate-2026-12-21"
+        },
+        "article": {
+          "level": 2,
+          "title": "Diana’s black dress sells for millions of dollars",
+          "text": "2026 was a record year for luxury sales. Rich collectors spent 2.13 billion dollars on luxury clothes, jewelry, wine, and sports items this year.\n\nPrincess Diana’s famous black dress worn in 1994 was sold at an auction for 7.2 million dollars. Experts expected it to sell for up to 300,000 dollars, so the final price was much higher. A museum founder from Chile bought the dress and plans to show it in Paris next year. Other famous items sold for millions too, including Michael Jordan’s basketball shirt and Michael Jackson’s Thriller jacket, which sold for 13.3 million.\n\nAuction experts say very rich people are buying rare fashion and sports objects to protect their money. Also, because of AI, people now value things made by real humans even more.",
+          "url": "https://www.newsinlevels.com/products/dianas-black-dress-sells-for-millions-of-dollars-level-2/"
         }
       }
     },
     {
       "id": "other-2026-12-21",
       "category": "other",
-      "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...",
+      "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
+      "summary": "Set to open its first gallery in late 2027, the Yuge Yugeen Bharat National Museum will surpass the Louvre and the British Museum in display space, drawing its collection of roughly 1.8 million artif…",
       "content": "",
-      "url": "https://sspai.com/post/120733",
-      "source": "少数派",
-      "published_at": "2026-12-21T14:57:33+08:00",
-      "language": "zh",
+      "url": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-19T05:53:20+08:00",
+      "language": "en",
       "tags": [],
       "extra": {}
     }
