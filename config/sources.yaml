@@ -1,0 +1,204 @@
+# 每天学一点（Daily Bits）数据源配置
+# 插件化：新增/更换数据源通常只改本文件；特殊字段映射在 scripts/adapters/ 中实现。
+#
+# 字段说明：
+#   id        唯一 id（--source 用）
+#   name      展示用来源名
+#   category  industry | english | other
+#   role      item（默认，行业/杂谈）| sentence（英语每日一句）| word（英语每日单词）
+#   type      rss | json
+#   adapter   可选，指定适配器名（默认取 type）；特殊源：mw_wotd / iciba / dictionaryapi / zhihu_daily / wikimedia_ontoday
+#   url       抓取地址；支持占位符：{word}（英语单词）、{mm}/{dd}（维基历史上的今天）
+#   enabled   是否启用（false 的源不会参与日常抓取，仍可用 --source 单独测试）
+#   priority  同分类/同 role 内越小越优先；按顺序尝试，第一个成功即选用
+#   timeout   单源超时（秒）
+#   language  默认语言 zh / en
+#   notes     备注（不参与逻辑）
+#
+# 2026-12-21 本机经代理 127.0.0.1:7897 逐源实测：15/15 HTTP 200 可解析。
+# 实测备注：
+#   - InfoQ RSS 摘要仅“点击查看原文”链接（清洗后为空，仅标题+原文链接），放行业末位备用；
+#   - VOA Learning English 条目均为同名播客、标题重复，保留可选未启用；
+#   - BBC 6 Minute English 可用但 RSS 约 886KB，保留可选未启用；
+#   - 知乎日报 / 维基 On This Day 可用（非官方接口可能限流），保留可选备用未启用。
+# GitHub Actions 海外网络可达性将在第 5 步复核。
+
+settings:
+  timezone: Asia/Shanghai
+  keep_days: 30
+  summary_max_chars: 200
+  content_max_chars: 300
+  user_agent: "DailyBits/0.1 (+https://github.com/xiaokesu1/daily-bits)"
+  default_timeout: 15
+  max_bytes: 4000000
+  output_dir: public/data
+
+sources:
+  # ---------------- 行业知识 ----------------
+  - id: tmtpost
+    name: 钛媒体
+    category: industry
+    type: rss
+    url: https://www.tmtpost.com/feed
+    enabled: true
+    priority: 10
+    timeout: 15
+    language: zh
+
+  - id: qbitai
+    name: 量子位
+    category: industry
+    type: rss
+    url: https://www.qbitai.com/feed
+    enabled: true
+    priority: 20
+    timeout: 15
+    language: zh
+
+  - id: 199it
+    name: 199IT
+    category: industry
+    type: rss
+    url: http://www.199it.com/feed
+    enabled: true
+    priority: 30
+    timeout: 15
+    language: zh
+
+  - id: mittr
+    name: MIT Technology Review
+    category: industry
+    type: rss
+    url: https://www.technologyreview.com/feed/
+    enabled: true
+    priority: 40
+    timeout: 20
+    language: en
+
+  - id: infoq
+    name: InfoQ 中文
+    category: industry
+    type: rss
+    url: https://www.infoq.cn/feed
+    enabled: true
+    priority: 50
+    timeout: 15
+    language: zh
+    notes: "RSS 摘要仅含“点击查看原文”，清洗后为空；作为末位备用"
+
+  # ---------------- 英语知识 ----------------
+  - id: iciba
+    name: 金山词霸每日一句
+    category: english
+    role: sentence
+    type: json
+    adapter: iciba
+    url: https://open.iciba.com/dsapi/
+    enabled: true
+    priority: 10
+    timeout: 15
+    language: en
+
+  - id: mw_wotd
+    name: Merriam-Webster Word of the Day
+    category: english
+    role: word
+    type: rss
+    adapter: mw_wotd
+    url: https://www.merriam-webster.com/wotd/feed/rss2
+    enabled: true
+    priority: 10
+    timeout: 20
+    language: en
+
+  - id: dictionaryapi
+    name: Free Dictionary API
+    category: english
+    role: word
+    type: json
+    adapter: dictionaryapi
+    url: https://api.dictionaryapi.dev/api/v2/entries/en/{word}
+    enabled: true
+    priority: 20
+    timeout: 15
+    language: en
+    notes: "每日单词兜底；按日期从 config/fallback_words.txt 选词；本机经代理访问会被 Cloudflare 403，需直连或 NO_PROXY=api.dictionaryapi.dev"
+
+  - id: voa_learning_english
+    name: VOA Learning English
+    category: english
+    role: sentence
+    type: rss
+    url: https://learningenglish.voanews.com/rss/
+    enabled: false
+    priority: 50
+    timeout: 20
+    language: en
+    notes: "可选备份：实测可用，但条目均为同名播客、标题重复，默认不启用"
+
+  - id: bbc_6min_english
+    name: BBC 6 Minute English
+    category: english
+    role: sentence
+    type: rss
+    url: https://podcasts.files.bbci.co.uk/p02pc9tn.rss
+    enabled: false
+    priority: 60
+    timeout: 25
+    language: en
+    notes: "可选备份：实测可用，RSS 约 886KB；默认不启用"
+
+  # ---------------- 杂谈 ----------------
+  - id: sspai
+    name: 少数派
+    category: other
+    type: rss
+    url: https://sspai.com/feed
+    enabled: true
+    priority: 10
+    timeout: 15
+    language: zh
+
+  - id: ifanr
+    name: 爱范儿
+    category: other
+    type: rss
+    url: https://www.ifanr.com/feed
+    enabled: true
+    priority: 20
+    timeout: 15
+    language: zh
+
+  - id: theconversation
+    name: The Conversation
+    category: other
+    type: rss
+    url: https://theconversation.com/us/technology/articles.atom
+    enabled: true
+    priority: 30
+    timeout: 25
+    language: en
+
+  - id: zhihu_daily
+    name: 知乎日报
+    category: other
+    type: json
+    adapter: zhihu_daily
+    url: https://news-at.zhihu.com/api/4/news/latest
+    enabled: false
+    priority: 40
+    timeout: 15
+    language: zh
+    notes: "可选备用：实测可用，非官方接口可能限流，默认不启用"
+
+  - id: wikimedia_ontoday
+    name: 维基百科·历史上的今天
+    category: other
+    type: json
+    adapter: wikimedia_ontoday
+    url: https://api.wikimedia.org/feed/v1/wikipedia/zh/onthisday/events/{mm}/{dd}
+    enabled: false
+    priority: 50
+    timeout: 20
+    language: zh
+    notes: "可选备用：实测可用（需规范 User-Agent，可能 429），默认不启用"

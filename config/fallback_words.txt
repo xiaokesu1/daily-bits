@@ -1,0 +1,32 @@
+# Free Dictionary API 的兜底词表（当 Word of the Day 不可用时按日期轮换取词）
+# 每行一个单词；# 开头为注释
+meticulous
+resilient
+pragmatic
+ubiquitous
+ephemeral
+nuance
+articulate
+candid
+diligent
+empirical
+plausible
+ambiguous
+coherent
+compelling
+concise
+deliberate
+feasible
+inevitable
+intricate
+lucid
+mitigate
+obsolete
+perceive
+prevalent
+robust
+subtle
+tangible
+versatile
+viable
+withstand
