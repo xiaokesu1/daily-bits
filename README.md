@@ -104,6 +104,8 @@ python -m venv .venv
 
 本机逐源实测（2026-12-21，直连）：10/10 通过——D1 返回 20 条；D2/D3 正常（D3 rc 过滤后 2 条正式版）；E1 归并后 3 个 level 2 故事（短文 755 字，Difficult words/推广尾已去）；E2/E3/M1–M4 字段完整；摘要均 ≤200 字、已去 HTML。
 
+GitHub Actions 实跑（2026-12-21，run `50777338197`）：Actions 海外直连选中 `selectdb_blog / smithsonian / iciba / mw_wotd / newsinlevels` 全部成功；D2/D3、ifanr、zhihu_daily 按优先级/轮换未触发，作为备用保留。
+
 ## 选稿与写入规则
 
 - **行业（D1 → D2 → D3，seen 优先未读）**：
@@ -175,7 +177,9 @@ gh run view <run-id> --repo xiaokesu1/daily-bits --log
 ### 验收记录（2026-12-21）
 
 - 本地：`unittest` 21/21；10 源 `--source` 逐源 PASS；本地正式运行选中 `selectdb_blog(用户案例) / smithsonian(轮换) / iciba + mw_wotd + newsinlevels`，同日重跑日文件/index/seen 三文件哈希均不变；前端构建通过；E2E 16/16（短文区块、去 Difficult words、已学/打卡持久化、历史、我的、外链、375px 无溢出、回退场景、无 JS 错误）。
-- Actions 复核：见下方追加记录（待首跑后更新）。
+- Actions 新代码首跑 `50777338197`（head `088e522`）：成功。21 项单测通过；选源 `selectdb_blog [preferred] / smithsonian (rotate 1/2) / iciba + mw_wotd + newsinlevels` 全部成功；日数据与 `state/seen.json` 有变化 → 自动提交 `240d893 chore(data): update daily data 2026-12-21` 并推送；构建部署成功。
+- Actions 同日重跑 `50777631059`（head `240d893`）：成功。同日 seen 不视为已读，仍选同一 SelectDB 文章；日志 `unchanged (skipped)` / `[seen] unchanged` / `No data changes to commit`；远端 `main` 仍为 `240d893`（无空提交、无死循环）；构建部署成功。
+- 线上校验（无头 Chrome，375px）：`https://xiaokesu1.github.io/daily-bits/` 返回 200；线上日 JSON 与远端 `240d893` 完全一致；3 卡正常（SelectDB 用户案例 / 英语句+词+分级短文 / Smithsonian），短文区显示 `分级短文 · Level 2` 且无 Difficult words；历史展开、我的统计与日历正常；无 JS 报错、无横向溢出。
 
 ## 数据保留策略（默认 KEEP_DAYS=30）
 
