@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T18:10:31+08:00",
+  "generated_at": "2026-12-21T18:36:26+08:00",
   "items": [
     {
-      "id": "industry-2026-12-21",
+      "id": "industry-2026-12-21-1",
       "category": "industry",
       "title": "日峰值近 500 万次查询：中通快递基于 SelectDB 的湖仓加速与实时分析实践",
       "summary": "中通快递基于 SelectDB 优化湖仓查询与实时分析架构，通过 Hive 外表查询、文件缓存、主动预热及主键表等技术，实现高频查询超 2000 QPS、90% 以上大宽表分析任务在 1 分钟内完成，并降低集群资源投入。",
@@ -19,7 +19,37 @@
       "extra": {}
     },
     {
-      "id": "english-2026-12-21",
+      "id": "industry-2026-12-21-2",
+      "category": "industry",
+      "title": "Apache Doris 百万级 Hive 分区元数据优化实践｜网易云音乐",
+      "summary": "网易云音乐在百万级 Hive 分区场景下，结合热点元数据预热与 Apache Doris 的 HMS 分区过滤下推，优化后典型查询由超时或超 10 分钟缩短至约 10 秒，周五成功查询平均耗时降约 31.5%、P95 降约 37.4%。本文解析实现逻辑、结果完整性校验与 4.2 开发分支适配。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/apache-doris-hive-partition-metadata-optimization",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-15T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "技术分享"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-21-3",
+      "category": "industry",
+      "title": "欣旺达动力基于 Apache Doris 与 SelectDB 构建多基地智能制造实时数仓",
+      "summary": "欣旺达动力如何基于 Apache Doris / SelectDB 建设多基地智能制造实时数仓？解析 300 TB 级 Oracle 数仓升级、基地独立计算、总部数据协同、动力电池质量追溯及生产实时分析实践，部分报表查询从分钟级缩短至秒级。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/sunwoda-apache-doris-selectdb-smart-manufacturing-data-warehouse",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "english-2026-12-21-1",
       "category": "english",
       "title": "The longest night of the year is already turning.",
       "summary": "一年中最长的夜，已经开始转向白天。",
@@ -61,7 +91,77 @@
       }
     },
     {
-      "id": "other-2026-12-21",
+      "id": "english-2026-12-21-2",
+      "category": "english",
+      "title": "repartee",
+      "summary": "an exchange of clever statements and replies",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/repartee-2026-12-20",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-20T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "word": {
+          "word": "repartee",
+          "phonetic": "\\rep-er-TEE\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "Repartee can refer to either a conversation in which clever statements and replies are made quickly or a single quick and witty reply. It can also refer to one’s cleverness and wit in conversation, as in “an aunt widely known for her repartee at family gatherings.”",
+          "example_en": "The twins’ repartee at the back of the class always cracked up their classmates, though their teacher was rarely amused.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/93954e89-88c9-4b58-9913-f2549debe581.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/repartee-2026-12-20"
+        },
+        "article": {
+          "level": 2,
+          "title": "One year since Australia’s social media ban",
+          "text": "One year ago, Australia became the first country in the world to ban under-16s from using social media. But new numbers show that about 85% of young people still use apps like TikTok and Instagram every day.\n\nTeens quickly found ways to trick age checks, for example by asking an older brother or cousin to look at the phone camera. Also, many social media companies didn’t help enough. As a result, TikTok received a big fine for not sharing information with the government.\n\nAustralian leaders say that cyberbullying is lower a little and other countries want similar bans, but some experts believe that strict rules don’t work. Parents need more flexibility, and teenagers must learn how social media algorithms work to stay safe online.",
+          "url": "https://www.newsinlevels.com/products/one-year-since-australias-social-media-ban-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-21-3",
+      "category": "english",
+      "title": "contiguous",
+      "summary": "touching along a boundary",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-19T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "word": {
+          "word": "contiguous",
+          "phonetic": "\\kun-TIG-yuh-wus\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Contiguous is a formal word used to describe things that touch each other or are immediately next to each other in time or sequence.",
+          "example_en": "Studying abroad in France made it much cheaper for us to travel to contiguous countries.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/a0ca986d-6a60-49ae-8e44-dda58ec98b65.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19"
+        },
+        "article": {
+          "level": 2,
+          "title": "Leaders speak to Putin at G20",
+          "text": "Leaders of the world’s biggest economies met at the G20 meeting in Miami, where Russian President Vladimir Putin spoke by video call. US President invited Putin to join, even though Ukrainian President was not invited.\n\nDuring his speech, Putin said Russia’s attack on Ukraine was not an invasion and complained about European sanctions. Leaders from Britain, France, Germany, and Italy strongly disagreed and told Putin to stop the war immediately. Trump also announced a short three-day ceasefire for Christmas and said both Russia and Ukraine must work together to find peace.\n\nBack in Russia, state television called the video call a big success because world leaders had to listen to Putin’s message while Ukraine’s president was not there.",
+          "url": "https://www.newsinlevels.com/products/leaders-speak-to-putin-at-g20-level-2/"
+        }
+      }
+    },
+    {
+      "id": "other-2026-12-21-1",
       "category": "other",
       "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
       "summary": "Set to open its first gallery in late 2027, the Yuge Yugeen Bharat National Museum will surpass the Louvre and the British Museum in display space, drawing its collection of roughly 1.8 million artif…",
@@ -69,6 +169,32 @@
       "url": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
       "source": "Smithsonian Magazine",
       "published_at": "2026-12-19T05:53:20+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-21-2",
+      "category": "other",
+      "title": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
+      "summary": "Hundreds of thousands of Eskimo curlews once flew the skies above North, Central and South America. But the last confirmed one was spotted in 1963 when it was accidentally shot in Barbados",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-19T03:36:48+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-21-3",
+      "category": "other",
+      "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
+      "summary": "The blockbuster game will be preserved among 25,000 other video game-related items, as well as archival works by the likes of Colette, Hugo, Mozart and Proust",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-19T02:52:32+08:00",
       "language": "en",
       "tags": [],
       "extra": {}

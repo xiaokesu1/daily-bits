@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T18:10:31+08:00",
+  "updated_at": "2026-12-21T18:36:26+08:00",
   "items": {
+    "https://www.selectdb.com/blog/apache-doris-hive-partition-metadata-optimization": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-21",
+      "title": "Apache Doris 百万级 Hive 分区元数据优化实践｜网易云音乐"
+    },
+    "https://www.selectdb.com/blog/sunwoda-apache-doris-selectdb-smart-manufacturing-data-warehouse": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-21",
+      "title": "欣旺达动力基于 Apache Doris 与 SelectDB 构建多基地智能制造实时数仓"
+    },
     "https://www.selectdb.com/blog/zto-express-lakehouse-acceleration-real-time-analytics": {
       "source_id": "selectdb_blog",
       "category": "industry",
