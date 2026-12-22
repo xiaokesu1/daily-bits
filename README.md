@@ -186,6 +186,7 @@ gh run view <run-id> --repo xiaokesu1/daily-bits --log
 - 多推荐 + 收藏（Actions 首跑 `50781739798`，head `e54a5b0`）：成功。21 项单测通过；D1 取 3 条、Smithsonian 取 3 条、英语取 1 句 + 3 词 + 3 短文（共 9 条）；自动提交 `33c9a7e chore(data): update daily data 2026-12-21`（含 `state/seen.json` 3 条）并推送；构建部署成功。
 - 多推荐 + 收藏（Actions 同日重跑 `50781984828`，head `33c9a7e`）：成功。日志 `unchanged (skipped)` / `[seen] unchanged` / `No data changes to commit`；远端 `main` 仍为 `33c9a7e`（无空提交）；构建部署成功。
 - 多推荐 + 收藏（线上校验，无头 Chrome 375px）：线上日 JSON 与 `33c9a7e` 一致（9 条）；3 类各显示 `推荐 1/3` + 「换一条」、切换并写入 view、收藏后在收藏页可见、历史展开 9 条、我的页正常；无 JS 错误、无横向溢出。
+- 2026-12-22 定时排障与补跑：原 `cron "0 22 * * *"` 在整点调度高峰未触发（Actions 无 `event=schedule` 运行，线上仍为 12-21）；已将 schedule 改为非整点主时段 `17 22 * * *` + 备用 `43 23 * * *` / `11 1 * * *`（北京 06:17 / 07:43 / 09:11）。手动补跑 `50949237972`（head `f8ba037`）：生成 `2026-12-22.json`（9 条；行业换到网易游戏等 3 条、杂谈轮换到少数派、英语冬至句+3 词+3 短文），`index.json` 2 天、seen 6 条，自动提交 `7848dcd` 并部署；线上验证 `12月22日 周二`、`推荐 1/3`、历史 2 天正常。
 
 ## 数据保留策略（默认 KEEP_DAYS=30）
 
