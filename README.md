@@ -11,7 +11,7 @@
 
 ```text
 GitHub Actions: .github/workflows/daily.yml
-  cron "0 22 * * *" (UTC = 北京次日 06:00) / 手动 workflow_dispatch
+  cron "17 22 * * *" 主 + "43 23 * * *" / "11 1 * * *" 备用 (UTC = 北京次日 06:17 / 07:43 / 09:11) / 手动 workflow_dispatch
     ├─ python -m unittest discover -s tests -v        # 21 项零网络单测
     ├─ python scripts/fetch.py                        # 每类最多 3 条推荐 + 去重 + 写入 + 清理 + index + seen
     │    ├─ config/sources.yaml                       # 定稿 10 源（插件化）+ recommendations_per_category: 3
@@ -157,7 +157,7 @@ GitHub Actions 实跑（2026-12-21，run `50777338197`）：Actions 海外直连
 
 ## 自动化与部署
 
-- 触发：`schedule: cron "0 22 * * *"`（UTC 22:00 = 北京次日 06:00）+ `workflow_dispatch`；无 `push` 触发。
+- 触发：`schedule` 主 `cron "17 22 * * *"`（UTC 22:17 = 北京次日 06:17）+ 备用 `"43 23 * * *"`（07:43）/ `"11 1 * * *"`（09:11），避开整点调度高峰；另 `workflow_dispatch` 手动触发；无 `push` 触发。同日多次运行幂等（无变化不提交，仅重复部署）。
 - 权限：`contents: write`、`pages: write`、`id-token: write`；`concurrency: daily-pages` 不取消进行中。
 - 步骤：Checkout → Setup Python 3.12（pip 缓存）→ 安装依赖 → 21 项单测 → `python scripts/fetch.py` → 仅 `public/data` 或 `state` 有变化才 commit（`chore(data): update daily data YYYY-MM-DD`）并 push → Setup Node 24 → `npm ci` → `npm run build` → Configure Pages → Upload artifact → Deploy Pages。
 - 无空提交/死循环：GITHUB_TOKEN 的提交不触发新运行；数据/seen 不变时跳过提交；全失败则任务失败不部署；无需任何 Secrets。
@@ -216,5 +216,5 @@ gh run view <run-id> --repo xiaokesu1/daily-bits --log
 - 英语第 2/3 条没有每日一句（E2 每天仅 1 句）；词/短文不足时对应卡缺该块；E2/E3 无同类备用源。
 - 英文单词 `definition_zh` 在 MW 下为 `null`（仅英文释义）。
 - 知乎日报非官方接口可能限流（仅杂谈末位兜底）；News in Levels 只取 level 2；D1 只取第 1 页（20 条），候选耗尽会复用并记日志。
-- GitHub Actions 定时触发可能有数分钟延迟；仓库 60 天无提交会暂停 schedule（每日数据提交通常保持活跃）。
+- GitHub Actions 定时调度在整点高峰可能延迟甚至漏触发（2026-12-22 实测 `0 22` 未触发）；已改为非整点主时段 + 两个备用时段，且同日重跑幂等（无变化不提交）。若某天仍未见更新，可在 Actions 页手动 Run workflow 或本机 `gh workflow run daily.yml`。仓库 60 天无提交会暂停 schedule。
 - 仅面向个人/小范围使用，公网可访问且数据公开；不要写入任何私密内容。
