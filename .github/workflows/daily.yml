@@ -2,7 +2,12 @@ name: daily
 
 on:
   schedule:
-    - cron: "0 22 * * *" # UTC 22:00 = Asia/Shanghai 次日 06:00
+    # 主时段：UTC 22:17 = 北京次日 06:17（避开整点调度高峰）
+    - cron: "17 22 * * *"
+    # 备用时段：UTC 23:43 = 北京次日 07:43
+    - cron: "43 23 * * *"
+    # 备用时段：UTC 01:11 = 北京次日 09:11
+    - cron: "11 1 * * *"
   workflow_dispatch:
 
 permissions:
