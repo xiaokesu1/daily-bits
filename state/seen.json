@@ -1,12 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T18:36:26+08:00",
+  "updated_at": "2026-12-22T09:56:54+08:00",
   "items": {
     "https://www.selectdb.com/blog/apache-doris-hive-partition-metadata-optimization": {
       "source_id": "selectdb_blog",
       "category": "industry",
       "date": "2026-12-21",
       "title": "Apache Doris 百万级 Hive 分区元数据优化实践｜网易云音乐"
+    },
+    "https://www.selectdb.com/blog/apache-doris-snii-s3-native-inverted-index": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-22",
+      "title": "Apache Doris 倒排索引格式升级：面向 Agent 数据基础设施，S3 查询性能提升 30 倍"
+    },
+    "https://www.selectdb.com/blog/netease-cloud-music-apache-doris-ai-query-governance": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-22",
+      "title": "网易云音乐基于 Apache Doris 的 AI 数据统一查询与治理实践"
+    },
+    "https://www.selectdb.com/blog/netease-games-apache-doris-agent-dba": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-22",
+      "title": "网易游戏基于 Apache Doris 构建 Agent DBA：从日常答疑到智能告警诊断"
     },
     "https://www.selectdb.com/blog/sunwoda-apache-doris-selectdb-smart-manufacturing-data-warehouse": {
       "source_id": "selectdb_blog",

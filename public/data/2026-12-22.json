@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T09:56:54+08:00",
+  "items": [
+    {
+      "id": "industry-2026-12-22-1",
+      "category": "industry",
+      "title": "网易游戏基于 Apache Doris 构建 Agent DBA：从日常答疑到智能告警诊断",
+      "summary": "网易游戏分享基于 Apache Doris 构建 Agent DBA 的实践：通过 Doris Manager、Skills、源码检索与知识库，实现智能答疑、告警诊断和运维评测。覆盖 30 多个 Doris 集群，告警诊断报告约 5～10 分钟生成，人工答疑量下降约 90%。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/netease-games-apache-doris-agent-dba",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-22-2",
+      "category": "industry",
+      "title": "Apache Doris 倒排索引格式升级：面向 Agent 数据基础设施，S3 查询性能提升 30 倍",
+      "summary": "深入解析 Apache Doris SNII（S3 原生倒排索引）技术：通过词典布局优化、短倒排列表内联、Windowed Postings 与批量并发 Range Read，降低 S3 远程 I/O 开销。结合 700 亿行日志冷查询测试，了解其在 Agent 可观测与海量日志检索中的应用。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/apache-doris-snii-s3-native-inverted-index",
+      "source": "SelectDB 博客",
+      "published_at": "2026-11-27T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "技术分享"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-22-3",
+      "category": "industry",
+      "title": "网易云音乐基于 Apache Doris 的 AI 数据统一查询与治理实践",
+      "summary": "网易云音乐如何基于 Apache Doris、Apache Gravitino 与自研 Omni Proxy 构建 AI 数据应用统一查询平台？解析多引擎路由、逻辑 Catalog、Agent SQL 安全治理、权限控制与全链路审计实践，平台日均处理约 11 万次查询，Doris 承载约 93%。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/netease-cloud-music-apache-doris-ai-query-governance",
+      "source": "SelectDB 博客",
+      "published_at": "2026-11-25T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "english-2026-12-22-1",
+      "category": "english",
+      "title": "Winter solstice: the longest night rolls out the returning light.",
+      "summary": "冬至：最长的夜，铺好了光的归途。",
+      "content": "每日一句 + 每日单词 + 分级短文",
+      "url": "https://www.iciba.com/",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "每日一句",
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "sentence": {
+          "en": "Winter solstice: the longest night rolls out the returning light.",
+          "zh": "冬至：最长的夜，铺好了光的归途。",
+          "tts_url": "https://staticedu-wps-cache.iciba.com/audio/9f538483eb768017f5b840b1de93f01d.mp3",
+          "picture": "https://staticedu-wps-cache.iciba.com/image/dc5aa83624b550902cd1f653bc9e7905.png"
+        },
+        "word": {
+          "word": "propitiate",
+          "phonetic": "\\proh-PISH-ee-ayt\\",
+          "part_of_speech": "verb",
+          "definition_zh": null,
+          "definition_en": "To propitiate someone (usually, though not always, a deity or higher power) is to gain or regain their favor or goodwill, or in other words, to appease them by doing or saying something desired.",
+          "example_en": "Fans of the team wondered how to propitiate the football gods after yet another heartbreaking defeat.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/b293c375-5002-4242-94d6-938131c13940.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/propitiate-2026-12-21"
+        },
+        "article": {
+          "level": 2,
+          "title": "Tofu is popular in Europe",
+          "text": "Tofu is very popular in Germany and across Europe. The European tofu market is expected to double by 2031 as more people look for healthy, plant-based protein. There are empty shelves in many supermarkets and angry videos on TikTok.\n\nTofu is originally from East Asia, and it is good for the heart and the planet. It works well in many recipes, from pasta to sweet desserts. But tofu also started a big social debate. Some people connect eating meat with strength and laugh at men who eat tofu. Scientists explain that meat actually costs society much more because of pollution and health problems, even though government money and advertising keep meat cheap in shops.\n\nFood experts say the best way to help people eat more plants is to share delicious, fun recipes instead of making them feel guilty.",
+          "url": "https://www.newsinlevels.com/products/tofu-is-popular-in-europe-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-22-2",
+      "category": "english",
+      "title": "repartee",
+      "summary": "an exchange of clever statements and replies",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/repartee-2026-12-20",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-20T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "word": {
+          "word": "repartee",
+          "phonetic": "\\rep-er-TEE\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "Repartee can refer to either a conversation in which clever statements and replies are made quickly or a single quick and witty reply. It can also refer to one’s cleverness and wit in conversation, as in “an aunt widely known for her repartee at family gatherings.”",
+          "example_en": "The twins’ repartee at the back of the class always cracked up their classmates, though their teacher was rarely amused.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/93954e89-88c9-4b58-9913-f2549debe581.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/repartee-2026-12-20"
+        },
+        "article": {
+          "level": 2,
+          "title": "Diana’s black dress sells for millions of dollars",
+          "text": "2026 was a record year for luxury sales. Rich collectors spent 2.13 billion dollars on luxury clothes, jewelry, wine, and sports items this year.\n\nPrincess Diana’s famous black dress worn in 1994 was sold at an auction for 7.2 million dollars. Experts expected it to sell for up to 300,000 dollars, so the final price was much higher. A museum founder from Chile bought the dress and plans to show it in Paris next year. Other famous items sold for millions too, including Michael Jordan’s basketball shirt and Michael Jackson’s Thriller jacket, which sold for 13.3 million.\n\nAuction experts say very rich people are buying rare fashion and sports objects to protect their money. Also, because of AI, people now value things made by real humans even more.",
+          "url": "https://www.newsinlevels.com/products/dianas-black-dress-sells-for-millions-of-dollars-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-22-3",
+      "category": "english",
+      "title": "contiguous",
+      "summary": "touching along a boundary",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-19T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "word": {
+          "word": "contiguous",
+          "phonetic": "\\kun-TIG-yuh-wus\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Contiguous is a formal word used to describe things that touch each other or are immediately next to each other in time or sequence.",
+          "example_en": "Studying abroad in France made it much cheaper for us to travel to contiguous countries.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/a0ca986d-6a60-49ae-8e44-dda58ec98b65.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19"
+        },
+        "article": {
+          "level": 2,
+          "title": "One year since Australia’s social media ban",
+          "text": "One year ago, Australia became the first country in the world to ban under-16s from using social media. But new numbers show that about 85% of young people still use apps like TikTok and Instagram every day.\n\nTeens quickly found ways to trick age checks, for example by asking an older brother or cousin to look at the phone camera. Also, many social media companies didn’t help enough. As a result, TikTok received a big fine for not sharing information with the government.\n\nAustralian leaders say that cyberbullying is lower a little and other countries want similar bans, but some experts believe that strict rules don’t work. Parents need more flexibility, and teenagers must learn how social media algorithms work to stay safe online.",
+          "url": "https://www.newsinlevels.com/products/one-year-since-australias-social-media-ban-level-2/"
+        }
+      }
+    },
+    {
+      "id": "other-2026-12-22-1",
+      "category": "other",
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...",
+      "content": "",
+      "url": "https://sspai.com/post/121210",
+      "source": "少数派",
+      "published_at": "2026-12-22T08:17:49+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-22-2",
+      "category": "other",
+      "title": "派评 | 近期值得关注的 App",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀",
+      "content": "",
+      "url": "https://sspai.com/post/121178",
+      "source": "少数派",
+      "published_at": "2026-12-21T17:29:33+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-22-3",
+      "category": "other",
+      "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...",
+      "content": "",
+      "url": "https://sspai.com/post/120733",
+      "source": "少数派",
+      "published_at": "2026-12-21T14:57:33+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    }
+  ]
+}
