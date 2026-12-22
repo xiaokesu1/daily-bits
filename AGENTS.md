@@ -13,7 +13,7 @@
 - 不引入数据库/后端服务；数据只存 `public/data/YYYY-MM-DD.json` + `public/data/index.json`；行业已读状态存 `state/seen.json`。
 - 只存标题、短摘要（≤200 字纯文本）、原文链接、来源、发布时间与短要点；不存全文、不整篇转载。唯一例外：News in Levels Level 2 分级短文（定稿允许，去 Difficult words，正文 ≤`article_max_chars=1200` 存 `extra.article.text`）。
 - 不建账号/登录/云同步；不要用 Cookie/埋点/第三方统计。
-- 时区统一 `Asia/Shanghai`；定时 cron `0 22 * * *`（UTC，即北京次日 06:00）。
+- 时区统一 `Asia/Shanghai`；定时 schedule 主 `cron "17 22 * * *"`（UTC，北京次日 06:17），备用 `"43 23 * * *"`（07:43）/ `"11 1 * * *"`（09:11）；避开整点（GitHub 调度高峰可能延迟/漏跑，2026-12-22 实测 `0 22` 未触发）。
 - 保留策略默认 `KEEP_DAYS=30`；`state/seen.json` 默认上限 300 条 / 180 天。
 - 不提交 `node_modules/`、`dist/`、`.venv/`、`__pycache__/`、本地探针/临时文件；不手改生成的日 JSON / index / seen（用 `scripts/fetch.py`）。
 - 前端运行时零额外依赖；Python 依赖仅 `requests`、`feedparser`、`PyYAML`（版本见 `scripts/requirements.txt`），测试只用标准库 `unittest`；新增依赖需先征得同意。
@@ -78,5 +78,5 @@ gh run list --repo xiaokesu1/daily-bits --workflow daily.yml --limit 3
 - 英语第 2/3 条无每日一句；词/短文不足时对应卡缺块；E2/E3 无备用源。
 - 行业 D1 只取 API 第 1 页（20 条）；全部 seen 复用最新并记 `REUSE` 日志。
 - 英文单词 `definition_zh` 在 MW 下为 null（仅英文释义）。
-- Actions 定时触发可能有数分钟延迟；仓库 60 天无提交会暂停 schedule（每日数据提交通常保持活跃）。
+- Actions 定时调度可能延迟或漏触发（已用非整点主时段 + 两个备用时段缓解）；若线上某天未更新，先查 `gh run list --event schedule`，必要时手动 `gh workflow run daily.yml` 补跑。仓库 60 天无提交会暂停 schedule（每日数据提交通常保持活跃）。
 - 仅个人/小范围使用；线上数据公开，勿写入私密内容。
