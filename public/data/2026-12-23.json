@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T10:16:27+08:00",
+  "generated_at": "2026-12-23T15:10:55+08:00",
   "items": [
     {
       "id": "industry-2026-12-23-1",
@@ -62,7 +62,7 @@
         "每日一句",
         "每日单词",
         "分级短文",
-        "Interesting"
+        "News"
       ],
       "extra": {
         "sentence": {
@@ -71,6 +71,41 @@
           "tts_url": "https://staticedu-wps-cache.iciba.com/audio/647cd75f4effd9a270c315d90ed74056.mp3",
           "picture": "https://staticedu-wps-cache.iciba.com/image/2abb06c99232c107e81406896952c354.png"
         },
+        "word": {
+          "word": "possum",
+          "phonetic": "\\PAH-sum\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "Both possum and opossum correctly refer to a common omnivorous largely nocturnal marsupial of North and Central America typically with a white face and grayish body. In common use, possum is the usual term; in technical or scientific contexts opossum is preferred. Opossum can be pronounced with its first syllable either voiced or silent. Possum and opossum are also used for similar marsupials in Australia and New Guinea.",
+          "example_en": "When threatened, some possums famously feign death by curling up and remaining motionless and unresponsive, hence the expression “play possum” meaning “to pretend to be asleep or dead.”",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/2bf709a5-fb21-44ac-962c-f36ed4d234fc.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23"
+        },
+        "article": {
+          "level": 2,
+          "title": "Are Korean kids still kids?",
+          "text": "This report compares childhood in South Korea to the dark original story of Pinocchio, where adults shape children’s lives early.\n\nIn 2015, a ten-year-old girl wrote a very angry poem about cram school, and the book was pulled. It showed how many hard things Korean children had to face. In Korea, some parents pay for growth shots, makeup, or surgery so children look taller or more attractive. Many young kids also spend hours in English academies. They took hard tests before elementary school, until a new ban started in October 2026.\n\nScreens and YouTube channels take up more time too. A study of 788 kids’ videos found no clear examples of real, free play. Surveys also show more students care about money than friendship. The video ends by remembering a 1923 promise to let children play, and warns Western parents that phones are making choices for kids.",
+          "url": "https://www.newsinlevels.com/products/are-korean-kids-still-kids-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-23-2",
+      "category": "english",
+      "title": "harbinger",
+      "summary": "something indicating that a future event will happen",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-22T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
         "word": {
           "word": "harbinger",
           "phonetic": "\\HAHR-bun-jer\\",
@@ -91,7 +126,7 @@
       }
     },
     {
-      "id": "english-2026-12-23-2",
+      "id": "english-2026-12-23-3",
       "category": "english",
       "title": "propitiate",
       "summary": "to appease",
@@ -122,41 +157,6 @@
           "title": "The best city to live in",
           "text": "Copenhagen was named the best city to live in for the second year in a row.\n\nOne great example of why people love living there is KAI, a new swimming center by the water. It cost over 130 million euros to build and has ten pools and a spa, but tickets start at only 4 euros.\n\nYears ago, the city asked local people what they wanted in that spot, and they chose a public place to swim and meet friends. The city used taxes and money from a private group to make this luxury open to everyone.\n\nOver time, Copenhagen cleaned its dirty harbor and made more room for bikes and walking instead of cars. Experts say other cities can learn from this long-term planning to improve daily life for their people.",
           "url": "https://www.newsinlevels.com/products/the-best-city-to-live-in-level-2/"
-        }
-      }
-    },
-    {
-      "id": "english-2026-12-23-3",
-      "category": "english",
-      "title": "repartee",
-      "summary": "an exchange of clever statements and replies",
-      "content": "每日单词 + 分级短文",
-      "url": "https://www.merriam-webster.com/word-of-the-day/repartee-2026-12-20",
-      "source": "Merriam-Webster Word of the Day + News in Levels",
-      "published_at": "2026-12-20T13:00:01+08:00",
-      "language": "en",
-      "tags": [
-        "每日单词",
-        "分级短文",
-        "Interesting"
-      ],
-      "extra": {
-        "word": {
-          "word": "repartee",
-          "phonetic": "\\rep-er-TEE\\",
-          "part_of_speech": "noun",
-          "definition_zh": null,
-          "definition_en": "Repartee can refer to either a conversation in which clever statements and replies are made quickly or a single quick and witty reply. It can also refer to one’s cleverness and wit in conversation, as in “an aunt widely known for her repartee at family gatherings.”",
-          "example_en": "The twins’ repartee at the back of the class always cracked up their classmates, though their teacher was rarely amused.",
-          "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/93954e89-88c9-4b58-9913-f2549debe581.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/repartee-2026-12-20"
-        },
-        "article": {
-          "level": 2,
-          "title": "Tofu is popular in Europe",
-          "text": "Tofu is very popular in Germany and across Europe. The European tofu market is expected to double by 2031 as more people look for healthy, plant-based protein. There are empty shelves in many supermarkets and angry videos on TikTok.\n\nTofu is originally from East Asia, and it is good for the heart and the planet. It works well in many recipes, from pasta to sweet desserts. But tofu also started a big social debate. Some people connect eating meat with strength and laugh at men who eat tofu. Scientists explain that meat actually costs society much more because of pollution and health problems, even though government money and advertising keep meat cheap in shops.\n\nFood experts say the best way to help people eat more plants is to share delicious, fun recipes instead of making them feel guilty.",
-          "url": "https://www.newsinlevels.com/products/tofu-is-popular-in-europe-level-2/"
         }
       }
     },
