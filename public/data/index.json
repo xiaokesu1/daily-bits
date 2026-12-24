@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "latest_date": "2026-12-23",
+  "latest_date": "2026-12-24",
   "days": [
+    {
+      "date": "2026-12-24",
+      "categories": [
+        "industry",
+        "english",
+        "other"
+      ],
+      "titles": {
+        "industry": "京东基于 Apache Doris 构建统一湖仓分析引擎，支撑日均百万级查询与 PB 级数据扫描",
+        "english": "We read to know we are not alone.",
+        "other": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等"
+      }
+    },
     {
       "date": "2026-12-23",
       "categories": [

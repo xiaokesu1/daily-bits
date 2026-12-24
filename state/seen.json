@@ -1,7 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T10:16:27+08:00",
+  "updated_at": "2026-12-24T10:35:36+08:00",
   "items": {
+    "https://www.selectdb.com/blog/apache-doris-4-2-peer-read-cache-sharing": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-24",
+      "title": "存算分离冷查询提速 7.5 倍！Apache Doris 4.2 Peer Read 实现跨计算组缓存复用"
+    },
     "https://www.selectdb.com/blog/apache-doris-5-0-cdc-changelog-flink-connector": {
       "source_id": "selectdb_blog",
       "category": "industry",
@@ -26,11 +32,23 @@
       "date": "2026-12-22",
       "title": "Apache Doris 倒排索引格式升级：面向 Agent 数据基础设施，S3 查询性能提升 30 倍"
     },
+    "https://www.selectdb.com/blog/apache-doris-vane": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-24",
+      "title": "Apache Doris + Vane：让多模态数据进入业务分析"
+    },
     "https://www.selectdb.com/blog/chint-selectdb-ai-agent-vector-search-practice": {
       "source_id": "selectdb_blog",
       "category": "industry",
       "date": "2026-12-23",
       "title": "让数据更易查、更好用：正泰集团基于 SelectDB 的 AI 应用实践"
+    },
+    "https://www.selectdb.com/blog/jd-apache-doris-lakehouse-query-optimization": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-24",
+      "title": "京东基于 Apache Doris 构建统一湖仓分析引擎，支撑日均百万级查询与 PB 级数据扫描"
     },
     "https://www.selectdb.com/blog/netease-cloud-music-apache-doris-ai-query-governance": {
       "source_id": "selectdb_blog",

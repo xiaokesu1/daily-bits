@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:35:36+08:00",
+  "items": [
+    {
+      "id": "industry-2026-12-24-1",
+      "category": "industry",
+      "title": "京东基于 Apache Doris 构建统一湖仓分析引擎，支撑日均百万级查询与 PB 级数据扫描",
+      "summary": "京东基于 Apache Doris 构建统一湖仓查询引擎，支撑日均百万级查询与 PB 级数据扫描。深入解析 Presto、StarRocks 迁移、分区裁剪、Split 调度、向量化执行及 AI Agent 混合负载优化实践。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/jd-apache-doris-lakehouse-query-optimization",
+      "source": "SelectDB 博客",
+      "published_at": "2026-11-10T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-24-2",
+      "category": "industry",
+      "title": "存算分离冷查询提速 7.5 倍！Apache Doris 4.2 Peer Read 实现跨计算组缓存复用",
+      "summary": "Apache Doris 4.2 引入 Peer Read 机制，实现存算分离架构下跨计算组缓存复用，解决冷查询延迟高、扩缩容后缓存失效等问题。实测主键点查冷查询提速约 7.5 倍，P99 延迟降低约 80%，对象存储请求减少约 98%，全面解析工作原理、性能测试与配置方法。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/apache-doris-4-2-peer-read-cache-sharing",
+      "source": "SelectDB 博客",
+      "published_at": "2026-11-03T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "技术分享"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-24-3",
+      "category": "industry",
+      "title": "Apache Doris + Vane：让多模态数据进入业务分析",
+      "summary": "通过 Vane 将客服录音、图片等非结构化数据加工为文本与向量，并整合进 Doris 数据库，与订单、工单及生产批次实时关联，实现从 AI 语义检索到业务追溯与质量排查的全流程打通。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/apache-doris-vane",
+      "source": "SelectDB 博客",
+      "published_at": "2026-10-29T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "技术分享"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "english-2026-12-24-1",
+      "category": "english",
+      "title": "We read to know we are not alone.",
+      "summary": "我们阅读，是为了知道自己并不孤独。",
+      "content": "每日一句 + 每日单词 + 分级短文",
+      "url": "https://www.iciba.com/",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "每日一句",
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "sentence": {
+          "en": "We read to know we are not alone.",
+          "zh": "我们阅读，是为了知道自己并不孤独。",
+          "tts_url": "https://staticedu-wps-cache.iciba.com/audio/33e83bab8b2754bfa0216bca7353d258.mp3",
+          "picture": "https://staticedu-wps-cache.iciba.com/image/4d9f01524255cfe279cff590bbf2e874.png"
+        },
+        "word": {
+          "word": "possum",
+          "phonetic": "\\PAH-sum\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "Both possum and opossum correctly refer to a common omnivorous largely nocturnal marsupial of North and Central America typically with a white face and grayish body. In common use, possum is the usual term; in technical or scientific contexts opossum is preferred. Opossum can be pronounced with its first syllable either voiced or silent. Possum and opossum are also used for similar marsupials in Australia and New Guinea.",
+          "example_en": "When threatened, some possums famously feign death by curling up and remaining motionless and unresponsive, hence the expression “play possum” meaning “to pretend to be asleep or dead.”",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/2bf709a5-fb21-44ac-962c-f36ed4d234fc.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23"
+        },
+        "article": {
+          "level": 2,
+          "title": "Many weather apps",
+          "text": "People have many choices for weather apps. Some apps tell you the general, short-term, and long-term weather. Interestingly, the apps show different weather because of weather forecasts.\n\nWeather forecasts are careful guesses to find out the weather. Weather scientists look at the areas of space above the earth up to the sky. They get weather data, and then they use math to find the differences in the areas. They use this data to guess the weather, and they also use estimations and historical forecasts to fill in any data that they don’t know. Sometimes they make mistakes.\n\nApps show different weather because they get different weather forecasts, and they show the data differently. For daily weather, you can use a short-term and long-term app to guess your weather.",
+          "url": "https://www.newsinlevels.com/products/many-weather-apps-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-24-2",
+      "category": "english",
+      "title": "harbinger",
+      "summary": "something indicating that a future event will happen",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-22T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "word": {
+          "word": "harbinger",
+          "phonetic": "\\HAHR-bun-jer\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "A harbinger is something that foreshadows, or gives an early indication of, something that will happen in the future.",
+          "example_en": "The perfect end-of-year weather felt like a harbinger of great things to come in the new year.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/3b45427d-9755-403e-8f4d-6d427dc596b1.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22"
+        },
+        "article": {
+          "level": 2,
+          "title": "Are Korean kids still kids?",
+          "text": "This report compares childhood in South Korea to the dark original story of Pinocchio, where adults shape children’s lives early.\n\nIn 2015, a ten-year-old girl wrote a very angry poem about cram school, and the book was pulled. It showed how many hard things Korean children had to face. In Korea, some parents pay for growth shots, makeup, or surgery so children look taller or more attractive. Many young kids also spend hours in English academies. They took hard tests before elementary school, until a new ban started in October 2026.\n\nScreens and YouTube channels take up more time too. A study of 788 kids’ videos found no clear examples of real, free play. Surveys also show more students care about money than friendship. The video ends by remembering a 1923 promise to let children play, and warns Western parents that phones are making choices for kids.",
+          "url": "https://www.newsinlevels.com/products/are-korean-kids-still-kids-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-24-3",
+      "category": "english",
+      "title": "propitiate",
+      "summary": "to appease",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/propitiate-2026-12-21",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-21T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "word": {
+          "word": "propitiate",
+          "phonetic": "\\proh-PISH-ee-ayt\\",
+          "part_of_speech": "verb",
+          "definition_zh": null,
+          "definition_en": "To propitiate someone (usually, though not always, a deity or higher power) is to gain or regain their favor or goodwill, or in other words, to appease them by doing or saying something desired.",
+          "example_en": "Fans of the team wondered how to propitiate the football gods after yet another heartbreaking defeat.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/b293c375-5002-4242-94d6-938131c13940.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/propitiate-2026-12-21"
+        },
+        "article": {
+          "level": 2,
+          "title": "What makes a good hotel",
+          "text": "Joelle Park is the marketing leader at WorldHotels, a company with 4,000 hotels in 100 countries.\n\nShe explains that travelers want two things: a good place to sleep and a real local experience. While computers and AI can find famous places near a hotel, WorldHotels talked directly with staff at 3,600 hotels to collect personal tips about their neighborhoods. The company puts these tips on its website for guests. This idea builds on 80 years of history, which started when hotel workers called the next town to book rooms for drivers on road trips.\n\nWorldHotels also offers a simple rewards program with instant discounts and points that never expire. Park says listening to guests and staying friendly is the best way for hotels to stand out today.",
+          "url": "https://www.newsinlevels.com/products/what-makes-a-good-hotel-level-2/"
+        }
+      }
+    },
+    {
+      "id": "other-2026-12-24-1",
+      "category": "other",
+      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+      "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。",
+      "content": "",
+      "url": "https://sspai.com/post/121384",
+      "source": "少数派",
+      "published_at": "2026-12-24T08:33:12+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-24-2",
+      "category": "other",
+      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+      "summary": "目标就是用来实现的。计划就是用来完成的。",
+      "content": "",
+      "url": "https://sspai.com/post/120381",
+      "source": "少数派",
+      "published_at": "2026-12-23T17:31:30+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-24-3",
+      "category": "other",
+      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+      "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。",
+      "content": "",
+      "url": "https://sspai.com/post/119597",
+      "source": "少数派",
+      "published_at": "2026-12-23T14:49:49+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    }
+  ]
+}
