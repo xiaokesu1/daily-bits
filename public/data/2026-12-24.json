@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T10:35:36+08:00",
+  "generated_at": "2026-12-24T15:21:51+08:00",
   "items": [
     {
       "id": "industry-2026-12-24-1",
@@ -72,6 +72,41 @@
           "picture": "https://staticedu-wps-cache.iciba.com/image/4d9f01524255cfe279cff590bbf2e874.png"
         },
         "word": {
+          "word": "advent",
+          "phonetic": "\\AD-vent\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "When uncapitalized, advent refers to the time when something begins or arrives, or the first appearance of something. When capitalized, Advent refers to the period beginning four Sundays before Christmas and observed by some Christians as a season of prayer and fasting.",
+          "example_en": "The presentation focused on the advent of the smartphone, exploring how the new technology revolutionized the way we access information and stay connected.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/41c0d43c-96e4-4fce-a059-5759b12c19a6.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24"
+        },
+        "article": {
+          "level": 2,
+          "title": "Europe’s best Christmas markets",
+          "text": "Every December, Christmas markets turn European cities into bright winter wonderlands. Now, you can visit ten famous holiday destinations with us.\n\nIn Brussels, people watch a light show and eat hot waffles with chocolate. Dresden has the oldest Christmas market in the world, which started in 1434. Visitors buy sweet bread and wooden toys here. Strasbourg is called the Christmas capital of France, while Vienna sells lovely snow globes in front of its city hall. In Prague, a giant tree stands by the famous astronomical clock, and stalls serve grilled sausages and ham.\n\nVisitors also enjoy Arezzo in Italy and a big ice skating rink in Zagreb, Croatia. In Copenhagen, people enjoy cozy lights and warm spiced wine. Our trip ends in Rovaniemi, Finland, the official home of Santa Claus, where children can meet him and see the green Northern Lights.",
+          "url": "https://www.newsinlevels.com/products/europes-best-christmas-markets-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-24-2",
+      "category": "english",
+      "title": "possum",
+      "summary": "a common omnivorous marsupial of North and Central America",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-23T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "word": {
           "word": "possum",
           "phonetic": "\\PAH-sum\\",
           "part_of_speech": "noun",
@@ -91,7 +126,7 @@
       }
     },
     {
-      "id": "english-2026-12-24-2",
+      "id": "english-2026-12-24-3",
       "category": "english",
       "title": "harbinger",
       "summary": "something indicating that a future event will happen",
@@ -126,42 +161,20 @@
       }
     },
     {
-      "id": "english-2026-12-24-3",
-      "category": "english",
-      "title": "propitiate",
-      "summary": "to appease",
-      "content": "每日单词 + 分级短文",
-      "url": "https://www.merriam-webster.com/word-of-the-day/propitiate-2026-12-21",
-      "source": "Merriam-Webster Word of the Day + News in Levels",
-      "published_at": "2026-12-21T13:00:01+08:00",
-      "language": "en",
-      "tags": [
-        "每日单词",
-        "分级短文",
-        "Interesting"
-      ],
-      "extra": {
-        "word": {
-          "word": "propitiate",
-          "phonetic": "\\proh-PISH-ee-ayt\\",
-          "part_of_speech": "verb",
-          "definition_zh": null,
-          "definition_en": "To propitiate someone (usually, though not always, a deity or higher power) is to gain or regain their favor or goodwill, or in other words, to appease them by doing or saying something desired.",
-          "example_en": "Fans of the team wondered how to propitiate the football gods after yet another heartbreaking defeat.",
-          "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/b293c375-5002-4242-94d6-938131c13940.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/propitiate-2026-12-21"
-        },
-        "article": {
-          "level": 2,
-          "title": "What makes a good hotel",
-          "text": "Joelle Park is the marketing leader at WorldHotels, a company with 4,000 hotels in 100 countries.\n\nShe explains that travelers want two things: a good place to sleep and a real local experience. While computers and AI can find famous places near a hotel, WorldHotels talked directly with staff at 3,600 hotels to collect personal tips about their neighborhoods. The company puts these tips on its website for guests. This idea builds on 80 years of history, which started when hotel workers called the next town to book rooms for drivers on road trips.\n\nWorldHotels also offers a simple rewards program with instant discounts and points that never expire. Park says listening to guests and staying friendly is the best way for hotels to stand out today.",
-          "url": "https://www.newsinlevels.com/products/what-makes-a-good-hotel-level-2/"
-        }
-      }
+      "id": "other-2026-12-24-1",
+      "category": "other",
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+      "summary": "祝你能找到内心当中的平和与安宁。",
+      "content": "",
+      "url": "https://sspai.com/post/121024",
+      "source": "少数派",
+      "published_at": "2026-12-24T11:08:02+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
     },
     {
-      "id": "other-2026-12-24-1",
+      "id": "other-2026-12-24-2",
       "category": "other",
       "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
       "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。",
@@ -174,7 +187,7 @@
       "extra": {}
     },
     {
-      "id": "other-2026-12-24-2",
+      "id": "other-2026-12-24-3",
       "category": "other",
       "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
       "summary": "目标就是用来实现的。计划就是用来完成的。",
@@ -182,19 +195,6 @@
       "url": "https://sspai.com/post/120381",
       "source": "少数派",
       "published_at": "2026-12-23T17:31:30+08:00",
-      "language": "zh",
-      "tags": [],
-      "extra": {}
-    },
-    {
-      "id": "other-2026-12-24-3",
-      "category": "other",
-      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
-      "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。",
-      "content": "",
-      "url": "https://sspai.com/post/119597",
-      "source": "少数派",
-      "published_at": "2026-12-23T14:49:49+08:00",
       "language": "zh",
       "tags": [],
       "extra": {}
