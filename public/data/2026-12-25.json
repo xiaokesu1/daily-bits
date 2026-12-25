@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T10:32:20+08:00",
+  "generated_at": "2026-12-25T15:37:41+08:00",
   "items": [
     {
       "id": "industry-2026-12-25-1",
@@ -62,7 +62,7 @@
         "每日一句",
         "每日单词",
         "分级短文",
-        "Nature"
+        "News"
       ],
       "extra": {
         "sentence": {
@@ -71,6 +71,41 @@
           "tts_url": "https://staticedu-wps-cache.iciba.com/audio/82bcad575fcfe54cfe823d9fa6072c28.mp3",
           "picture": "https://staticedu-wps-cache.iciba.com/image/db994cf5c92542590d9ad9de9b19ebde.jpg"
         },
+        "word": {
+          "word": "genial",
+          "phonetic": "\\JEEN-yul\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Someone or something described as genial is cheerful and pleasant.",
+          "example_en": "Their genial disposition was infectious even on a bad day.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/03e632e1-fce3-42f9-8169-1fde9fc7b590.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25"
+        },
+        "article": {
+          "level": 2,
+          "title": "Clint Eastwood dies",
+          "text": "Famous Hollywood actor and film director Clint Eastwood died at 96. His representative said he died peacefully at his home in Carmel, California.\n\nEastwood was a huge movie star for over 70 years. He became famous in the 1960s for playing tough cowboys in movies like The Good, the Bad and the Ugly, and later played a strong police officer in Dirty Harry. He also became a very successful director and won Oscars for Unforgiven and Million Dollar Baby. Apart from movies, he was a soldier when he was young and even worked as the mayor of his town for two years. He had six wives and eight children.\n\nFamous friends like Steven Spielberg and Arnold Schwarzenegger shared sad messages online to remember him.",
+          "url": "https://www.newsinlevels.com/products/clint-eastwood-dies-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-25-2",
+      "category": "english",
+      "title": "advent",
+      "summary": "the time when something begins or arrives",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-24T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Nature"
+      ],
+      "extra": {
         "word": {
           "word": "advent",
           "phonetic": "\\AD-vent\\",
@@ -91,7 +126,7 @@
       }
     },
     {
-      "id": "english-2026-12-25-2",
+      "id": "english-2026-12-25-3",
       "category": "english",
       "title": "possum",
       "summary": "a common omnivorous marsupial of North and Central America",
@@ -122,41 +157,6 @@
           "title": "Europe’s best Christmas markets",
           "text": "Every December, Christmas markets turn European cities into bright winter wonderlands. Now, you can visit ten famous holiday destinations with us.\n\nIn Brussels, people watch a light show and eat hot waffles with chocolate. Dresden has the oldest Christmas market in the world, which started in 1434. Visitors buy sweet bread and wooden toys here. Strasbourg is called the Christmas capital of France, while Vienna sells lovely snow globes in front of its city hall. In Prague, a giant tree stands by the famous astronomical clock, and stalls serve grilled sausages and ham.\n\nVisitors also enjoy Arezzo in Italy and a big ice skating rink in Zagreb, Croatia. In Copenhagen, people enjoy cozy lights and warm spiced wine. Our trip ends in Rovaniemi, Finland, the official home of Santa Claus, where children can meet him and see the green Northern Lights.",
           "url": "https://www.newsinlevels.com/products/europes-best-christmas-markets-level-2/"
-        }
-      }
-    },
-    {
-      "id": "english-2026-12-25-3",
-      "category": "english",
-      "title": "harbinger",
-      "summary": "something indicating that a future event will happen",
-      "content": "每日单词 + 分级短文",
-      "url": "https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22",
-      "source": "Merriam-Webster Word of the Day + News in Levels",
-      "published_at": "2026-12-22T13:00:01+08:00",
-      "language": "en",
-      "tags": [
-        "每日单词",
-        "分级短文",
-        "Interesting"
-      ],
-      "extra": {
-        "word": {
-          "word": "harbinger",
-          "phonetic": "\\HAHR-bun-jer\\",
-          "part_of_speech": "noun",
-          "definition_zh": null,
-          "definition_en": "A harbinger is something that foreshadows, or gives an early indication of, something that will happen in the future.",
-          "example_en": "The perfect end-of-year weather felt like a harbinger of great things to come in the new year.",
-          "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/3b45427d-9755-403e-8f4d-6d427dc596b1.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22"
-        },
-        "article": {
-          "level": 2,
-          "title": "Many weather apps",
-          "text": "People have many choices for weather apps. Some apps tell you the general, short-term, and long-term weather. Interestingly, the apps show different weather because of weather forecasts.\n\nWeather forecasts are careful guesses to find out the weather. Weather scientists look at the areas of space above the earth up to the sky. They get weather data, and then they use math to find the differences in the areas. They use this data to guess the weather, and they also use estimations and historical forecasts to fill in any data that they don’t know. Sometimes they make mistakes.\n\nApps show different weather because they get different weather forecasts, and they show the data differently. For daily weather, you can use a short-term and long-term app to guess your weather.",
-          "url": "https://www.newsinlevels.com/products/many-weather-apps-level-2/"
         }
       }
     },
