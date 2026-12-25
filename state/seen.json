@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T10:35:36+08:00",
+  "updated_at": "2026-12-25T10:32:20+08:00",
   "items": {
     "https://www.selectdb.com/blog/apache-doris-4-2-peer-read-cache-sharing": {
       "source_id": "selectdb_blog",
@@ -14,6 +14,12 @@
       "date": "2026-12-23",
       "title": "让变更流出 Doris：Apache Doris 5.0 基于增量计算的 CDC 技术解析"
     },
+    "https://www.selectdb.com/blog/apache-doris-5-0-incremental-computation-ivm-use-cases": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-25",
+      "title": "从实时入库到实时可用：Apache Doris 5.0 增量计算场景与实践"
+    },
     "https://www.selectdb.com/blog/apache-doris-5-0-ivm-incremental-view-maintenance": {
       "source_id": "selectdb_blog",
       "category": "industry",
@@ -25,6 +31,12 @@
       "category": "industry",
       "date": "2026-12-21",
       "title": "Apache Doris 百万级 Hive 分区元数据优化实践｜网易云音乐"
+    },
+    "https://www.selectdb.com/blog/apache-doris-lance-6": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-25",
+      "title": "Apache Doris × Lance 性能提升 6 倍秘籍：延迟物化"
     },
     "https://www.selectdb.com/blog/apache-doris-snii-s3-native-inverted-index": {
       "source_id": "selectdb_blog",
@@ -43,6 +55,12 @@
       "category": "industry",
       "date": "2026-12-23",
       "title": "让数据更易查、更好用：正泰集团基于 SelectDB 的 AI 应用实践"
+    },
+    "https://www.selectdb.com/blog/huaan-fund-selectdb-ta-data-warehouse": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-25",
+      "title": "华安基金基于 SelectDB 的 TA 数仓架构升级实践，支撑亿级账户实时稽核与监管报送"
     },
     "https://www.selectdb.com/blog/jd-apache-doris-lakehouse-query-optimization": {
       "source_id": "selectdb_blog",

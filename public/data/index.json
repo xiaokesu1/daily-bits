@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "latest_date": "2026-12-24",
+  "latest_date": "2026-12-25",
   "days": [
+    {
+      "date": "2026-12-25",
+      "categories": [
+        "industry",
+        "english",
+        "other"
+      ],
+      "titles": {
+        "industry": "华安基金基于 SelectDB 的 TA 数仓架构升级实践，支撑亿级账户实时稽核与监管报送",
+        "english": "May you gather the courage to greet the new sun.",
+        "other": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great"
+      }
+    },
     {
       "date": "2026-12-24",
       "categories": [

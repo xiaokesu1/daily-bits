@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:32:20+08:00",
+  "items": [
+    {
+      "id": "industry-2026-12-25-1",
+      "category": "industry",
+      "title": "华安基金基于 SelectDB 的 TA 数仓架构升级实践，支撑亿级账户实时稽核与监管报送",
+      "summary": "华安基金基于 OceanBase 与 SelectDB 构建 TA 实时数仓，支撑亿级账户、百亿级流水分析，实现分钟级稽核、监管报送数据加工耗时缩短 80%、综合 IT 成本下降约 50%，完成核心数据组件 100% 信创替代。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/huaan-fund-selectdb-ta-data-warehouse",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-25-2",
+      "category": "industry",
+      "title": "Apache Doris × Lance 性能提升 6 倍秘籍：延迟物化",
+      "summary": "本文介绍了 Apache Doris 与 Lance 结合实现的关键优化——延迟物化（Lazy Materialization，两阶段读取）。该技术将仅用于最终输出的宽列推迟到 TopN 筛选之后按需读取，大幅减少落选候选的读取、解码与传输开销。实测表明，在亿级向量检索场景下，两阶段读取可带来 6 倍以上的端到端查询加速。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/apache-doris-lance-6",
+      "source": "SelectDB 博客",
+      "published_at": "2026-10-28T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "技术分享"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-25-3",
+      "category": "industry",
+      "title": "从实时入库到实时可用：Apache Doris 5.0 增量计算场景与实践",
+      "summary": "Apache Doris 5.0 引入基于 Changelog 和 Table Stream 的增量计算体系，支持物化视图增量维护（IVM）、实时指标更新、订单宽表同步、数仓分层加工及 Flink CDC 数据流出。本文结合 SQL 示例解析核心能力与四大应用场景。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/apache-doris-5-0-incremental-computation-ivm-use-cases",
+      "source": "SelectDB 博客",
+      "published_at": "2026-10-22T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "技术分享"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "english-2026-12-25-1",
+      "category": "english",
+      "title": "May you gather the courage to greet the new sun.",
+      "summary": "愿你攒足勇气，迎接新的太阳。",
+      "content": "每日一句 + 每日单词 + 分级短文",
+      "url": "https://www.iciba.com/",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-25T00:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "每日一句",
+        "每日单词",
+        "分级短文",
+        "Nature"
+      ],
+      "extra": {
+        "sentence": {
+          "en": "May you gather the courage to greet the new sun.",
+          "zh": "愿你攒足勇气，迎接新的太阳。",
+          "tts_url": "https://staticedu-wps-cache.iciba.com/audio/82bcad575fcfe54cfe823d9fa6072c28.mp3",
+          "picture": "https://staticedu-wps-cache.iciba.com/image/db994cf5c92542590d9ad9de9b19ebde.jpg"
+        },
+        "word": {
+          "word": "advent",
+          "phonetic": "\\AD-vent\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "When uncapitalized, advent refers to the time when something begins or arrives, or the first appearance of something. When capitalized, Advent refers to the period beginning four Sundays before Christmas and observed by some Christians as a season of prayer and fasting.",
+          "example_en": "The presentation focused on the advent of the smartphone, exploring how the new technology revolutionized the way we access information and stay connected.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/41c0d43c-96e4-4fce-a059-5759b12c19a6.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24"
+        },
+        "article": {
+          "level": 2,
+          "title": "Man gives food to dogs",
+          "text": "A man in Jordan spends around 1,400 dollars every month to feed and vaccinate street dogs.\n\nMorshed loves animals, and seven years ago, he decided to help street dogs. He started to give them food every day, and he made videos of them. Recently, he posted the videos on Tik Tok, as he believed that he could change people’s opinion on street dogs. Many street dogs are abandoned and sick, and people believe that the best idea is to get rid of them.\n\nMorshed’s videos show people that dogs are very friendly animals, and they love people. Some dogs eat each other when they are hungry, or they wait for other animals to die before they eat them. Morshed hopes that other people will follow him, and they will help street dogs live better lives.",
+          "url": "https://www.newsinlevels.com/products/man-gives-food-to-dogs-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-25-2",
+      "category": "english",
+      "title": "possum",
+      "summary": "a common omnivorous marsupial of North and Central America",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-23T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "word": {
+          "word": "possum",
+          "phonetic": "\\PAH-sum\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "Both possum and opossum correctly refer to a common omnivorous largely nocturnal marsupial of North and Central America typically with a white face and grayish body. In common use, possum is the usual term; in technical or scientific contexts opossum is preferred. Opossum can be pronounced with its first syllable either voiced or silent. Possum and opossum are also used for similar marsupials in Australia and New Guinea.",
+          "example_en": "When threatened, some possums famously feign death by curling up and remaining motionless and unresponsive, hence the expression “play possum” meaning “to pretend to be asleep or dead.”",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/2bf709a5-fb21-44ac-962c-f36ed4d234fc.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23"
+        },
+        "article": {
+          "level": 2,
+          "title": "Europe’s best Christmas markets",
+          "text": "Every December, Christmas markets turn European cities into bright winter wonderlands. Now, you can visit ten famous holiday destinations with us.\n\nIn Brussels, people watch a light show and eat hot waffles with chocolate. Dresden has the oldest Christmas market in the world, which started in 1434. Visitors buy sweet bread and wooden toys here. Strasbourg is called the Christmas capital of France, while Vienna sells lovely snow globes in front of its city hall. In Prague, a giant tree stands by the famous astronomical clock, and stalls serve grilled sausages and ham.\n\nVisitors also enjoy Arezzo in Italy and a big ice skating rink in Zagreb, Croatia. In Copenhagen, people enjoy cozy lights and warm spiced wine. Our trip ends in Rovaniemi, Finland, the official home of Santa Claus, where children can meet him and see the green Northern Lights.",
+          "url": "https://www.newsinlevels.com/products/europes-best-christmas-markets-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-25-3",
+      "category": "english",
+      "title": "harbinger",
+      "summary": "something indicating that a future event will happen",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-22T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "word": {
+          "word": "harbinger",
+          "phonetic": "\\HAHR-bun-jer\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "A harbinger is something that foreshadows, or gives an early indication of, something that will happen in the future.",
+          "example_en": "The perfect end-of-year weather felt like a harbinger of great things to come in the new year.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/3b45427d-9755-403e-8f4d-6d427dc596b1.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22"
+        },
+        "article": {
+          "level": 2,
+          "title": "Many weather apps",
+          "text": "People have many choices for weather apps. Some apps tell you the general, short-term, and long-term weather. Interestingly, the apps show different weather because of weather forecasts.\n\nWeather forecasts are careful guesses to find out the weather. Weather scientists look at the areas of space above the earth up to the sky. They get weather data, and then they use math to find the differences in the areas. They use this data to guess the weather, and they also use estimations and historical forecasts to fill in any data that they don’t know. Sometimes they make mistakes.\n\nApps show different weather because they get different weather forecasts, and they show the data differently. For daily weather, you can use a short-term and long-term app to guess your weather.",
+          "url": "https://www.newsinlevels.com/products/many-weather-apps-level-2/"
+        }
+      }
+    },
+    {
+      "id": "other-2026-12-25-1",
+      "category": "other",
+      "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+      "summary": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-24T05:24:19+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-25-2",
+      "category": "other",
+      "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+      "summary": "A viral trend encourages children to microwave the gel-filled toys, which can cause them to explode. The U.S. Consumer Product Safety Commission has issued a warning against attempting or imitating t…",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-24T03:34:17+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-25-3",
+      "category": "other",
+      "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+      "summary": "Mucha gifted his series of paintings to the city of Prague on the condition that they be displayed in a purpose-built exhibition hall. After legal disputes, a plan is taking shape, but an opening rem…",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-24T03:00:11+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    }
+  ]
+}
