@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T10:32:20+08:00",
+  "updated_at": "2026-12-26T10:19:06+08:00",
   "items": {
+    "https://doris.apache.org/blog/apache-doris-fluss-native-arrow-reader": {
+      "source_id": "doris_blog",
+      "category": "industry",
+      "date": "2026-12-26",
+      "title": "How Apache Doris optimizes Apache Fluss reads: from JNI conversion to native Arrow batches"
+    },
+    "https://doris.apache.org/blog/hubspot-apache-doris-search-analytics": {
+      "source_id": "doris_blog",
+      "category": "industry",
+      "date": "2026-12-26",
+      "title": "One Engine for Search and Analytical Queries: How HubSpot Runs Apache Doris Across 33 Clusters"
+    },
+    "https://doris.apache.org/blog/silpo-real-time-retail-pricing-apache-doris": {
+      "source_id": "doris_blog",
+      "category": "industry",
+      "date": "2026-12-26",
+      "title": "From 10 Minutes to 75 Seconds: How Silpo Runs Real-Time Retail Pricing on Apache Doris"
+    },
     "https://www.selectdb.com/blog/apache-doris-4-2-peer-read-cache-sharing": {
       "source_id": "selectdb_blog",
       "category": "industry",
