@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T10:19:06+08:00",
+  "generated_at": "2026-12-26T15:13:09+08:00",
   "items": [
     {
       "id": "industry-2026-12-26-1",
@@ -72,15 +72,15 @@
           "picture": "https://staticedu-wps-cache.iciba.com/image/730b04712e6fc0304d404e21b5794e2f.jpg"
         },
         "word": {
-          "word": "genial",
-          "phonetic": "\\JEEN-yul\\",
-          "part_of_speech": "adjective",
+          "word": "corollary",
+          "phonetic": "\\KOR-uh-lair-ee\\",
+          "part_of_speech": "noun",
           "definition_zh": null,
-          "definition_en": "Someone or something described as genial is cheerful and pleasant.",
-          "example_en": "Their genial disposition was infectious even on a bad day.",
+          "definition_en": "Corollary is a formal word that usually refers to something that naturally follows or results from another thing. It can also be applied to a thing that incidentally or naturally accompanies or parallels something else. In logic, corollary refers to a proposition inferred immediately from a proved proposition.",
+          "example_en": "Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities.",
           "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/03e632e1-fce3-42f9-8169-1fde9fc7b590.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25"
+          "audio_url": "https://rss.art19.com/episodes/43ff5cde-9351-4f6a-bc36-1bd29d278da1.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26"
         },
         "article": {
           "level": 2,
@@ -93,6 +93,41 @@
     {
       "id": "english-2026-12-26-2",
       "category": "english",
+      "title": "genial",
+      "summary": "cheerful and pleasant",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-25T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "word": {
+          "word": "genial",
+          "phonetic": "\\JEEN-yul\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Someone or something described as genial is cheerful and pleasant.",
+          "example_en": "Their genial disposition was infectious even on a bad day.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/03e632e1-fce3-42f9-8169-1fde9fc7b590.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25"
+        },
+        "article": {
+          "level": 2,
+          "title": "Clint Eastwood dies",
+          "text": "Famous Hollywood actor and film director Clint Eastwood died at 96. His representative said he died peacefully at his home in Carmel, California.\n\nEastwood was a huge movie star for over 70 years. He became famous in the 1960s for playing tough cowboys in movies like The Good, the Bad and the Ugly, and later played a strong police officer in Dirty Harry. He also became a very successful director and won Oscars for Unforgiven and Million Dollar Baby. Apart from movies, he was a soldier when he was young and even worked as the mayor of his town for two years. He had six wives and eight children.\n\nFamous friends like Steven Spielberg and Arnold Schwarzenegger shared sad messages online to remember him.",
+          "url": "https://www.newsinlevels.com/products/clint-eastwood-dies-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-26-3",
+      "category": "english",
       "title": "advent",
       "summary": "the time when something begins or arrives",
       "content": "每日单词 + 分级短文",
@@ -103,7 +138,7 @@
       "tags": [
         "每日单词",
         "分级短文",
-        "News"
+        "Nature"
       ],
       "extra": {
         "word": {
@@ -119,41 +154,6 @@
         },
         "article": {
           "level": 2,
-          "title": "Clint Eastwood dies",
-          "text": "Famous Hollywood actor and film director Clint Eastwood died at 96. His representative said he died peacefully at his home in Carmel, California.\n\nEastwood was a huge movie star for over 70 years. He became famous in the 1960s for playing tough cowboys in movies like The Good, the Bad and the Ugly, and later played a strong police officer in Dirty Harry. He also became a very successful director and won Oscars for Unforgiven and Million Dollar Baby. Apart from movies, he was a soldier when he was young and even worked as the mayor of his town for two years. He had six wives and eight children.\n\nFamous friends like Steven Spielberg and Arnold Schwarzenegger shared sad messages online to remember him.",
-          "url": "https://www.newsinlevels.com/products/clint-eastwood-dies-level-2/"
-        }
-      }
-    },
-    {
-      "id": "english-2026-12-26-3",
-      "category": "english",
-      "title": "possum",
-      "summary": "a common omnivorous marsupial of North and Central America",
-      "content": "每日单词 + 分级短文",
-      "url": "https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23",
-      "source": "Merriam-Webster Word of the Day + News in Levels",
-      "published_at": "2026-12-23T13:00:01+08:00",
-      "language": "en",
-      "tags": [
-        "每日单词",
-        "分级短文",
-        "Nature"
-      ],
-      "extra": {
-        "word": {
-          "word": "possum",
-          "phonetic": "\\PAH-sum\\",
-          "part_of_speech": "noun",
-          "definition_zh": null,
-          "definition_en": "Both possum and opossum correctly refer to a common omnivorous largely nocturnal marsupial of North and Central America typically with a white face and grayish body. In common use, possum is the usual term; in technical or scientific contexts opossum is preferred. Opossum can be pronounced with its first syllable either voiced or silent. Possum and opossum are also used for similar marsupials in Australia and New Guinea.",
-          "example_en": "When threatened, some possums famously feign death by curling up and remaining motionless and unresponsive, hence the expression “play possum” meaning “to pretend to be asleep or dead.”",
-          "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/2bf709a5-fb21-44ac-962c-f36ed4d234fc.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23"
-        },
-        "article": {
-          "level": 2,
           "title": "Man gives food to dogs",
           "text": "A man in Jordan spends around 1,400 dollars every month to feed and vaccinate street dogs.\n\nMorshed loves animals, and seven years ago, he decided to help street dogs. He started to give them food every day, and he made videos of them. Recently, he posted the videos on Tik Tok, as he believed that he could change people’s opinion on street dogs. Many street dogs are abandoned and sick, and people believe that the best idea is to get rid of them.\n\nMorshed’s videos show people that dogs are very friendly animals, and they love people. Some dogs eat each other when they are hungry, or they wait for other animals to die before they eat them. Morshed hopes that other people will follow him, and they will help street dogs live better lives.",
           "url": "https://www.newsinlevels.com/products/man-gives-food-to-dogs-level-2/"
@@ -162,6 +162,19 @@
     },
     {
       "id": "other-2026-12-26-1",
+      "category": "other",
+      "title": "99 元，给新的一年留一点惊喜",
+      "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。",
+      "content": "",
+      "url": "https://sspai.com/post/121563",
+      "source": "少数派",
+      "published_at": "2026-12-26T12:01:08+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-26-2",
       "category": "other",
       "title": "本周看什么 | 最近值得一看的 10 部作品",
       "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...",
@@ -174,7 +187,7 @@
       "extra": {}
     },
     {
-      "id": "other-2026-12-26-2",
+      "id": "other-2026-12-26-3",
       "category": "other",
       "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
       "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...",
@@ -182,19 +195,6 @@
       "url": "https://sspai.com/post/121353",
       "source": "少数派",
       "published_at": "2026-12-25T15:00:00+08:00",
-      "language": "zh",
-      "tags": [],
-      "extra": {}
-    },
-    {
-      "id": "other-2026-12-26-3",
-      "category": "other",
-      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-      "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。",
-      "content": "",
-      "url": "https://sspai.com/post/119962",
-      "source": "少数派",
-      "published_at": "2026-12-25T10:24:53+08:00",
       "language": "zh",
       "tags": [],
       "extra": {}
