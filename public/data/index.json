@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "latest_date": "2026-12-26",
+  "latest_date": "2026-12-27",
   "days": [
+    {
+      "date": "2026-12-27",
+      "categories": [
+        "industry",
+        "english",
+        "other"
+      ],
+      "titles": {
+        "industry": "Streaming Changes out of Doris: CDC and Incremental Computing in Apache Doris 5.0",
+        "english": "Open the curtains; the winter sun kept its promise.",
+        "other": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great"
+      }
+    },
     {
       "date": "2026-12-26",
       "categories": [

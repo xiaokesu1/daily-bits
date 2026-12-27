@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T09:28:55+08:00",
+  "items": [
+    {
+      "id": "industry-2026-12-27-1",
+      "category": "industry",
+      "title": "Streaming Changes out of Doris: CDC and Incremental Computing in Apache Doris 5.0",
+      "summary": "A technical preview of Apache Doris 5.0 CDC: Changelog read modes, atomic writes, TSO ordering, retention, Flink recovery and delivery semantics, with advertising and product-price examples.",
+      "content": "",
+      "url": "https://doris.apache.org/blog/apache-doris-5-cdc-changelog/",
+      "source": "Apache Doris Blog",
+      "published_at": "2026-11-12T08:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "Tech Sharing"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-27-2",
+      "category": "industry",
+      "title": "Doris Summit 2026 Recap: From Real-Time Analytics to Real-Time Intelligence",
+      "summary": "Doris Summit 2026 recap: Apache Doris 5.0, fresh data, multimodal analytics, AI agents, and production stories from HubSpot, Sony, and Raiffeisen Bank Romania.",
+      "content": "",
+      "url": "https://doris.apache.org/blog/doris-summit-2026-recap/",
+      "source": "Apache Doris Blog",
+      "published_at": "2026-11-11T08:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "Top News"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-27-3",
+      "category": "industry",
+      "title": "Apache Doris 4.1.6 Release",
+      "summary": "Change Log Official Downloads: https://doris.apache.org/download Source: apache-doris-4.1.6-src.tar.gz (asc)(sha512) Binary(x64): apache-doris-4.1.6-bin-x64.tar.gz (asc)(sha512) Binary(x64-noavx2): a…",
+      "content": "",
+      "url": "https://github.com/apache/doris/releases/tag/4.1.6-release",
+      "source": "Apache Doris GitHub Releases",
+      "published_at": "2026-12-21T16:26:05+08:00",
+      "language": "en",
+      "tags": [
+        "Release"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "english-2026-12-27-1",
+      "category": "english",
+      "title": "Open the curtains; the winter sun kept its promise.",
+      "summary": "拉开窗帘，冬日的太阳守约而至。",
+      "content": "每日一句 + 每日单词 + 分级短文",
+      "url": "https://www.iciba.com/",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-27T00:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "每日一句",
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "sentence": {
+          "en": "Open the curtains; the winter sun kept its promise.",
+          "zh": "拉开窗帘，冬日的太阳守约而至。",
+          "tts_url": "https://staticedu-wps-cache.iciba.com/audio/f444ae49357e7a8be129838566b03c08.mp3",
+          "picture": "https://staticedu-wps-cache.iciba.com/image/a65c852e55ddf91d186211014f1a8a11.png"
+        },
+        "word": {
+          "word": "corollary",
+          "phonetic": "\\KOR-uh-lair-ee\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "Corollary is a formal word that usually refers to something that naturally follows or results from another thing. It can also be applied to a thing that incidentally or naturally accompanies or parallels something else. In logic, corollary refers to a proposition inferred immediately from a proved proposition.",
+          "example_en": "Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/43ff5cde-9351-4f6a-bc36-1bd29d278da1.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26"
+        },
+        "article": {
+          "level": 2,
+          "title": "Pianist plays in the mountains",
+          "text": "Chinese pianist Lang Lang played at Jungfraujoch, the highest railway station in Europe.\n\nThe performance happened 4,158 meters above the sea level in the Swiss Alps. The cold weather made out hard for the pianist to play, but Lang said that it was a very special moment for him. He enjoyed the beautiful scenery.\n\nPeople enjoyed Lang’s performance very much. He played three songs to interest people in Asian music. Lang said that he would like to support cultural exchange between China and Europe.",
+          "url": "https://www.newsinlevels.com/products/pianist-plays-in-the-mountains-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-27-2",
+      "category": "english",
+      "title": "genial",
+      "summary": "cheerful and pleasant",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-25T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "word": {
+          "word": "genial",
+          "phonetic": "\\JEEN-yul\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Someone or something described as genial is cheerful and pleasant.",
+          "example_en": "Their genial disposition was infectious even on a bad day.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/03e632e1-fce3-42f9-8169-1fde9fc7b590.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25"
+        },
+        "article": {
+          "level": 2,
+          "title": "Clint Eastwood dies",
+          "text": "Famous Hollywood actor and film director Clint Eastwood died at 96. His representative said he died peacefully at his home in Carmel, California.\n\nEastwood was a huge movie star for over 70 years. He became famous in the 1960s for playing tough cowboys in movies like The Good, the Bad and the Ugly, and later played a strong police officer in Dirty Harry. He also became a very successful director and won Oscars for Unforgiven and Million Dollar Baby. Apart from movies, he was a soldier when he was young and even worked as the mayor of his town for two years. He had six wives and eight children.\n\nFamous friends like Steven Spielberg and Arnold Schwarzenegger shared sad messages online to remember him.",
+          "url": "https://www.newsinlevels.com/products/clint-eastwood-dies-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-27-3",
+      "category": "english",
+      "title": "advent",
+      "summary": "the time when something begins or arrives",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-24T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Nature"
+      ],
+      "extra": {
+        "word": {
+          "word": "advent",
+          "phonetic": "\\AD-vent\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "When uncapitalized, advent refers to the time when something begins or arrives, or the first appearance of something. When capitalized, Advent refers to the period beginning four Sundays before Christmas and observed by some Christians as a season of prayer and fasting.",
+          "example_en": "The presentation focused on the advent of the smartphone, exploring how the new technology revolutionized the way we access information and stay connected.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/41c0d43c-96e4-4fce-a059-5759b12c19a6.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24"
+        },
+        "article": {
+          "level": 2,
+          "title": "Man gives food to dogs",
+          "text": "A man in Jordan spends around 1,400 dollars every month to feed and vaccinate street dogs.\n\nMorshed loves animals, and seven years ago, he decided to help street dogs. He started to give them food every day, and he made videos of them. Recently, he posted the videos on Tik Tok, as he believed that he could change people’s opinion on street dogs. Many street dogs are abandoned and sick, and people believe that the best idea is to get rid of them.\n\nMorshed’s videos show people that dogs are very friendly animals, and they love people. Some dogs eat each other when they are hungry, or they wait for other animals to die before they eat them. Morshed hopes that other people will follow him, and they will help street dogs live better lives.",
+          "url": "https://www.newsinlevels.com/products/man-gives-food-to-dogs-level-2/"
+        }
+      }
+    },
+    {
+      "id": "other-2026-12-27-1",
+      "category": "other",
+      "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+      "summary": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-24T05:24:19+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-27-2",
+      "category": "other",
+      "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+      "summary": "A viral trend encourages children to microwave the gel-filled toys, which can cause them to explode. The U.S. Consumer Product Safety Commission has issued a warning against attempting or imitating t…",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-24T03:34:17+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-27-3",
+      "category": "other",
+      "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+      "summary": "Mucha gifted his series of paintings to the city of Prague on the condition that they be displayed in a purpose-built exhibition hall. After legal disputes, a plan is taking shape, but an opening rem…",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-24T03:00:11+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    }
+  ]
+}

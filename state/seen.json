@@ -1,12 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:19:06+08:00",
+  "updated_at": "2026-12-27T09:28:55+08:00",
   "items": {
+    "https://doris.apache.org/blog/apache-doris-5-cdc-changelog": {
+      "source_id": "doris_blog",
+      "category": "industry",
+      "date": "2026-12-27",
+      "title": "Streaming Changes out of Doris: CDC and Incremental Computing in Apache Doris 5.0"
+    },
     "https://doris.apache.org/blog/apache-doris-fluss-native-arrow-reader": {
       "source_id": "doris_blog",
       "category": "industry",
       "date": "2026-12-26",
       "title": "How Apache Doris optimizes Apache Fluss reads: from JNI conversion to native Arrow batches"
+    },
+    "https://doris.apache.org/blog/doris-summit-2026-recap": {
+      "source_id": "doris_blog",
+      "category": "industry",
+      "date": "2026-12-27",
+      "title": "Doris Summit 2026 Recap: From Real-Time Analytics to Real-Time Intelligence"
     },
     "https://doris.apache.org/blog/hubspot-apache-doris-search-analytics": {
       "source_id": "doris_blog",
@@ -19,6 +31,12 @@
       "category": "industry",
       "date": "2026-12-26",
       "title": "From 10 Minutes to 75 Seconds: How Silpo Runs Real-Time Retail Pricing on Apache Doris"
+    },
+    "https://github.com/apache/doris/releases/tag/4.1.6-release": {
+      "source_id": "doris_releases",
+      "category": "industry",
+      "date": "2026-12-27",
+      "title": "Apache Doris 4.1.6 Release"
     },
     "https://www.selectdb.com/blog/apache-doris-4-2-peer-read-cache-sharing": {
       "source_id": "selectdb_blog",
