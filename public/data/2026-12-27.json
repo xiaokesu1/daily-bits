@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T09:28:55+08:00",
+  "generated_at": "2026-12-27T15:06:15+08:00",
   "items": [
     {
       "id": "industry-2026-12-27-1",
@@ -72,15 +72,15 @@
           "picture": "https://staticedu-wps-cache.iciba.com/image/a65c852e55ddf91d186211014f1a8a11.png"
         },
         "word": {
-          "word": "corollary",
-          "phonetic": "\\KOR-uh-lair-ee\\",
-          "part_of_speech": "noun",
+          "word": "enhance",
+          "phonetic": "\\in-HANSS\\",
+          "part_of_speech": "verb",
           "definition_zh": null,
-          "definition_en": "Corollary is a formal word that usually refers to something that naturally follows or results from another thing. It can also be applied to a thing that incidentally or naturally accompanies or parallels something else. In logic, corollary refers to a proposition inferred immediately from a proved proposition.",
-          "example_en": "Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities.",
+          "definition_en": "To enhance something is to increase or improve it.",
+          "example_en": "You can enhance the flavor of the dish by using fresh herbs.",
           "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/43ff5cde-9351-4f6a-bc36-1bd29d278da1.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26"
+          "audio_url": "https://rss.art19.com/episodes/ecc4e990-3ac1-4228-a88d-eacc1a11dace.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27"
         },
         "article": {
           "level": 2,
@@ -93,12 +93,12 @@
     {
       "id": "english-2026-12-27-2",
       "category": "english",
-      "title": "genial",
-      "summary": "cheerful and pleasant",
+      "title": "corollary",
+      "summary": "something that naturally follows or results from another thing",
       "content": "每日单词 + 分级短文",
-      "url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25",
+      "url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26",
       "source": "Merriam-Webster Word of the Day + News in Levels",
-      "published_at": "2026-12-25T13:00:01+08:00",
+      "published_at": "2026-12-26T13:00:01+08:00",
       "language": "en",
       "tags": [
         "每日单词",
@@ -107,15 +107,15 @@
       ],
       "extra": {
         "word": {
-          "word": "genial",
-          "phonetic": "\\JEEN-yul\\",
-          "part_of_speech": "adjective",
+          "word": "corollary",
+          "phonetic": "\\KOR-uh-lair-ee\\",
+          "part_of_speech": "noun",
           "definition_zh": null,
-          "definition_en": "Someone or something described as genial is cheerful and pleasant.",
-          "example_en": "Their genial disposition was infectious even on a bad day.",
+          "definition_en": "Corollary is a formal word that usually refers to something that naturally follows or results from another thing. It can also be applied to a thing that incidentally or naturally accompanies or parallels something else. In logic, corollary refers to a proposition inferred immediately from a proved proposition.",
+          "example_en": "Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities.",
           "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/03e632e1-fce3-42f9-8169-1fde9fc7b590.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25"
+          "audio_url": "https://rss.art19.com/episodes/43ff5cde-9351-4f6a-bc36-1bd29d278da1.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26"
         },
         "article": {
           "level": 2,
@@ -128,12 +128,12 @@
     {
       "id": "english-2026-12-27-3",
       "category": "english",
-      "title": "advent",
-      "summary": "the time when something begins or arrives",
+      "title": "genial",
+      "summary": "cheerful and pleasant",
       "content": "每日单词 + 分级短文",
-      "url": "https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24",
+      "url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25",
       "source": "Merriam-Webster Word of the Day + News in Levels",
-      "published_at": "2026-12-24T13:00:01+08:00",
+      "published_at": "2026-12-25T13:00:01+08:00",
       "language": "en",
       "tags": [
         "每日单词",
@@ -142,15 +142,15 @@
       ],
       "extra": {
         "word": {
-          "word": "advent",
-          "phonetic": "\\AD-vent\\",
-          "part_of_speech": "noun",
+          "word": "genial",
+          "phonetic": "\\JEEN-yul\\",
+          "part_of_speech": "adjective",
           "definition_zh": null,
-          "definition_en": "When uncapitalized, advent refers to the time when something begins or arrives, or the first appearance of something. When capitalized, Advent refers to the period beginning four Sundays before Christmas and observed by some Christians as a season of prayer and fasting.",
-          "example_en": "The presentation focused on the advent of the smartphone, exploring how the new technology revolutionized the way we access information and stay connected.",
+          "definition_en": "Someone or something described as genial is cheerful and pleasant.",
+          "example_en": "Their genial disposition was infectious even on a bad day.",
           "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/41c0d43c-96e4-4fce-a059-5759b12c19a6.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24"
+          "audio_url": "https://rss.art19.com/episodes/03e632e1-fce3-42f9-8169-1fde9fc7b590.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25"
         },
         "article": {
           "level": 2,
