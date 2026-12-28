@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T10:07:26+08:00",
+  "generated_at": "2026-12-28T15:59:28+08:00",
   "items": [
     {
       "id": "industry-2026-12-28-1",
@@ -62,7 +62,7 @@
         "每日一句",
         "每日单词",
         "分级短文",
-        "Interesting"
+        "News"
       ],
       "extra": {
         "sentence": {
@@ -71,6 +71,41 @@
           "tts_url": "https://staticedu-wps-cache.iciba.com/audio/33610bd3558ff35bc7bbc875f3ff62bb.mp3",
           "picture": "https://staticedu-wps-cache.iciba.com/image/879b48f5a12593cd653cce49094721b4.png"
         },
+        "word": {
+          "word": "umbra",
+          "phonetic": "\\UM-bruh\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "Umbra is used to refer to a conical shadow that excludes light from a given source or more specifically, the conical part of the shadow of a celestial body excluding all light from the primary source. Umbra can also refer to a shaded area.",
+          "example_en": "During a solar eclipse observers located within the umbra experience a complete blocking of the sun by the moon.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/c8b69cfa-537e-43f5-9714-ff47986e21f9.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28"
+        },
+        "article": {
+          "level": 2,
+          "title": "Emily in Paris ends",
+          "text": "The Netflix series Emily in Paris is ending after six seasons, and it is leaving a big mark on France.\n\nSince 2020, many tourists visited the square and bakery shown on TV to take photos and buy pastries. Local workers enjoy more business and visibility, although some neighbors miss the quiet streets. Emily’s bright clothes often make locals laugh because real French style looks more relaxed, yet the show helped smaller fashion brands reach millions of viewers. An American writer who lives in Paris even shared real stories which inspired parts of the plot, though everyday life there involves much more paperwork.\n\nStudies show the series brought millions of euros and helped attract visitors to the city. France’s president and officials praised the creators and actors, and fans will remember the show long after it finishes.",
+          "url": "https://www.newsinlevels.com/products/emily-in-paris-ends-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-28-2",
+      "category": "english",
+      "title": "enhance",
+      "summary": "to increase or improve something",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-27T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
         "word": {
           "word": "enhance",
           "phonetic": "\\in-HANSS\\",
@@ -91,7 +126,7 @@
       }
     },
     {
-      "id": "english-2026-12-28-2",
+      "id": "english-2026-12-28-3",
       "category": "english",
       "title": "corollary",
       "summary": "something that naturally follows or results from another thing",
@@ -126,49 +161,14 @@
       }
     },
     {
-      "id": "english-2026-12-28-3",
-      "category": "english",
-      "title": "genial",
-      "summary": "cheerful and pleasant",
-      "content": "每日单词 + 分级短文",
-      "url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25",
-      "source": "Merriam-Webster Word of the Day + News in Levels",
-      "published_at": "2026-12-25T13:00:01+08:00",
-      "language": "en",
-      "tags": [
-        "每日单词",
-        "分级短文",
-        "Nature"
-      ],
-      "extra": {
-        "word": {
-          "word": "genial",
-          "phonetic": "\\JEEN-yul\\",
-          "part_of_speech": "adjective",
-          "definition_zh": null,
-          "definition_en": "Someone or something described as genial is cheerful and pleasant.",
-          "example_en": "Their genial disposition was infectious even on a bad day.",
-          "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/03e632e1-fce3-42f9-8169-1fde9fc7b590.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25"
-        },
-        "article": {
-          "level": 2,
-          "title": "Man gives food to dogs",
-          "text": "A man in Jordan spends around 1,400 dollars every month to feed and vaccinate street dogs.\n\nMorshed loves animals, and seven years ago, he decided to help street dogs. He started to give them food every day, and he made videos of them. Recently, he posted the videos on Tik Tok, as he believed that he could change people’s opinion on street dogs. Many street dogs are abandoned and sick, and people believe that the best idea is to get rid of them.\n\nMorshed’s videos show people that dogs are very friendly animals, and they love people. Some dogs eat each other when they are hungry, or they wait for other animals to die before they eat them. Morshed hopes that other people will follow him, and they will help street dogs live better lives.",
-          "url": "https://www.newsinlevels.com/products/man-gives-food-to-dogs-level-2/"
-        }
-      }
-    },
-    {
       "id": "other-2026-12-28-1",
       "category": "other",
-      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-      "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章",
+      "title": "教育的新目标，绝不是换套题来做",
+      "summary": "去感受另一种教育，去成就另一种人。",
       "content": "",
-      "url": "https://sspai.com/post/121734",
+      "url": "https://sspai.com/post/121710",
       "source": "少数派",
-      "published_at": "2026-12-28T07:21:09+08:00",
+      "published_at": "2026-12-28T14:14:15+08:00",
       "language": "zh",
       "tags": [],
       "extra": {}
@@ -176,12 +176,12 @@
     {
       "id": "other-2026-12-28-2",
       "category": "other",
-      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-      "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己",
+      "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+      "summary": "突破通用控制限制，让三指手势也能传递。",
       "content": "",
-      "url": "https://sspai.com/post/121442",
+      "url": "https://sspai.com/post/121230",
       "source": "少数派",
-      "published_at": "2026-12-27T15:30:07+08:00",
+      "published_at": "2026-12-28T11:33:59+08:00",
       "language": "zh",
       "tags": [],
       "extra": {}
@@ -189,12 +189,12 @@
     {
       "id": "other-2026-12-28-3",
       "category": "other",
-      "title": "99 元，给新的一年留一点惊喜",
-      "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。",
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章",
       "content": "",
-      "url": "https://sspai.com/post/121563",
+      "url": "https://sspai.com/post/121734",
       "source": "少数派",
-      "published_at": "2026-12-26T12:01:08+08:00",
+      "published_at": "2026-12-28T07:21:09+08:00",
       "language": "zh",
       "tags": [],
       "extra": {}
