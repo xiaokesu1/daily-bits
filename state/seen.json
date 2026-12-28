@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:28:55+08:00",
+  "updated_at": "2026-12-28T10:07:26+08:00",
   "items": {
     "https://doris.apache.org/blog/apache-doris-5-cdc-changelog": {
       "source_id": "doris_blog",
@@ -37,6 +37,12 @@
       "category": "industry",
       "date": "2026-12-27",
       "title": "Apache Doris 4.1.6 Release"
+    },
+    "https://github.com/apache/doris/releases/tag/4.2.0": {
+      "source_id": "doris_releases",
+      "category": "industry",
+      "date": "2026-12-28",
+      "title": "Apache Doris 4.2.0 Release"
     },
     "https://www.selectdb.com/blog/apache-doris-4-2-peer-read-cache-sharing": {
       "source_id": "selectdb_blog",
@@ -86,6 +92,12 @@
       "date": "2026-12-24",
       "title": "Apache Doris + Vane：让多模态数据进入业务分析"
     },
+    "https://www.selectdb.com/blog/cappy-mcp-server-agent-analytics-infrastructure": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-28",
+      "title": "用 Cappy MCP Server 构建智能体分析基础设施"
+    },
     "https://www.selectdb.com/blog/chint-selectdb-ai-agent-vector-search-practice": {
       "source_id": "selectdb_blog",
       "category": "industry",
@@ -115,6 +127,12 @@
       "category": "industry",
       "date": "2026-12-22",
       "title": "网易游戏基于 Apache Doris 构建 Agent DBA：从日常答疑到智能告警诊断"
+    },
+    "https://www.selectdb.com/blog/selectdb-2026-xinghe-ai-agent-database": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2026-12-28",
+      "title": "喜报！飞轮科技携手翼支付入选 2026\"星河”创新实践，SelectDB 赋能安全智能体"
     },
     "https://www.selectdb.com/blog/sunwoda-apache-doris-selectdb-smart-manufacturing-data-warehouse": {
       "source_id": "selectdb_blog",

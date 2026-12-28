@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:07:26+08:00",
+  "items": [
+    {
+      "id": "industry-2026-12-28-1",
+      "category": "industry",
+      "title": "Apache Doris 4.2.0 Release",
+      "summary": "Change Log Official Downloads: https://doris.apache.org/download Source: apache-doris-4.2.0-src.tar.gz (asc)(sha512) Binary(x64): apache-doris-4.2.0-bin-x64.tar.gz (asc)(sha512) Binary(x64-noavx2): a…",
+      "content": "",
+      "url": "https://github.com/apache/doris/releases/tag/4.2.0",
+      "source": "Apache Doris GitHub Releases",
+      "published_at": "2026-12-14T12:41:30+08:00",
+      "language": "en",
+      "tags": [
+        "Release"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-28-2",
+      "category": "industry",
+      "title": "用 Cappy MCP Server 构建智能体分析基础设施",
+      "summary": "Cappy 将 SQL 执行、业务上下文与图表展示封装为 MCP 服务，让 Claude、ChatGPT 和企业自研 Agent 复用同一套分析能力。本文解析 MCP Tools、Skills over MCP、MCP Apps 三项机制，以及子智能体模式与直接调用工具两种用法。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/cappy-mcp-server-agent-analytics-infrastructure",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-25T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "产品动态"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-28-3",
+      "category": "industry",
+      "title": "喜报！飞轮科技携手翼支付入选 2026\"星河”创新实践，SelectDB 赋能安全智能体",
+      "summary": "飞轮科技与翼支付联合申报的多模态检索与安全智能体数据库应用创新实践，入选2026“星河”数据智能应用实践活动数据库及核心系统专项。了解SelectDB基于Apache Doris构建的实时分析、现代湖仓、多模态检索及Agent原生交互能力。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/selectdb-2026-xinghe-ai-agent-database",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "新闻动态"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "english-2026-12-28-1",
+      "category": "english",
+      "title": "The year is packing its bags, slowly and kindly.",
+      "summary": "一年正在收拾行囊，缓慢而温柔。",
+      "content": "每日一句 + 每日单词 + 分级短文",
+      "url": "https://www.iciba.com/",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-28T00:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "每日一句",
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "sentence": {
+          "en": "The year is packing its bags, slowly and kindly.",
+          "zh": "一年正在收拾行囊，缓慢而温柔。",
+          "tts_url": "https://staticedu-wps-cache.iciba.com/audio/33610bd3558ff35bc7bbc875f3ff62bb.mp3",
+          "picture": "https://staticedu-wps-cache.iciba.com/image/879b48f5a12593cd653cce49094721b4.png"
+        },
+        "word": {
+          "word": "enhance",
+          "phonetic": "\\in-HANSS\\",
+          "part_of_speech": "verb",
+          "definition_zh": null,
+          "definition_en": "To enhance something is to increase or improve it.",
+          "example_en": "You can enhance the flavor of the dish by using fresh herbs.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/ecc4e990-3ac1-4228-a88d-eacc1a11dace.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27"
+        },
+        "article": {
+          "level": 2,
+          "title": "Pianist plays in the mountains",
+          "text": "Chinese pianist Lang Lang played at Jungfraujoch, the highest railway station in Europe.\n\nThe performance happened 4,158 meters above the sea level in the Swiss Alps. The cold weather made out hard for the pianist to play, but Lang said that it was a very special moment for him. He enjoyed the beautiful scenery.\n\nPeople enjoyed Lang’s performance very much. He played three songs to interest people in Asian music. Lang said that he would like to support cultural exchange between China and Europe.",
+          "url": "https://www.newsinlevels.com/products/pianist-plays-in-the-mountains-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-28-2",
+      "category": "english",
+      "title": "corollary",
+      "summary": "something that naturally follows or results from another thing",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-26T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "word": {
+          "word": "corollary",
+          "phonetic": "\\KOR-uh-lair-ee\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "Corollary is a formal word that usually refers to something that naturally follows or results from another thing. It can also be applied to a thing that incidentally or naturally accompanies or parallels something else. In logic, corollary refers to a proposition inferred immediately from a proved proposition.",
+          "example_en": "Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/43ff5cde-9351-4f6a-bc36-1bd29d278da1.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26"
+        },
+        "article": {
+          "level": 2,
+          "title": "Clint Eastwood dies",
+          "text": "Famous Hollywood actor and film director Clint Eastwood died at 96. His representative said he died peacefully at his home in Carmel, California.\n\nEastwood was a huge movie star for over 70 years. He became famous in the 1960s for playing tough cowboys in movies like The Good, the Bad and the Ugly, and later played a strong police officer in Dirty Harry. He also became a very successful director and won Oscars for Unforgiven and Million Dollar Baby. Apart from movies, he was a soldier when he was young and even worked as the mayor of his town for two years. He had six wives and eight children.\n\nFamous friends like Steven Spielberg and Arnold Schwarzenegger shared sad messages online to remember him.",
+          "url": "https://www.newsinlevels.com/products/clint-eastwood-dies-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-28-3",
+      "category": "english",
+      "title": "genial",
+      "summary": "cheerful and pleasant",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-25T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Nature"
+      ],
+      "extra": {
+        "word": {
+          "word": "genial",
+          "phonetic": "\\JEEN-yul\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Someone or something described as genial is cheerful and pleasant.",
+          "example_en": "Their genial disposition was infectious even on a bad day.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/03e632e1-fce3-42f9-8169-1fde9fc7b590.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25"
+        },
+        "article": {
+          "level": 2,
+          "title": "Man gives food to dogs",
+          "text": "A man in Jordan spends around 1,400 dollars every month to feed and vaccinate street dogs.\n\nMorshed loves animals, and seven years ago, he decided to help street dogs. He started to give them food every day, and he made videos of them. Recently, he posted the videos on Tik Tok, as he believed that he could change people’s opinion on street dogs. Many street dogs are abandoned and sick, and people believe that the best idea is to get rid of them.\n\nMorshed’s videos show people that dogs are very friendly animals, and they love people. Some dogs eat each other when they are hungry, or they wait for other animals to die before they eat them. Morshed hopes that other people will follow him, and they will help street dogs live better lives.",
+          "url": "https://www.newsinlevels.com/products/man-gives-food-to-dogs-level-2/"
+        }
+      }
+    },
+    {
+      "id": "other-2026-12-28-1",
+      "category": "other",
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章",
+      "content": "",
+      "url": "https://sspai.com/post/121734",
+      "source": "少数派",
+      "published_at": "2026-12-28T07:21:09+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-28-2",
+      "category": "other",
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己",
+      "content": "",
+      "url": "https://sspai.com/post/121442",
+      "source": "少数派",
+      "published_at": "2026-12-27T15:30:07+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-28-3",
+      "category": "other",
+      "title": "99 元，给新的一年留一点惊喜",
+      "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。",
+      "content": "",
+      "url": "https://sspai.com/post/121563",
+      "source": "少数派",
+      "published_at": "2026-12-26T12:01:08+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    }
+  ]
+}

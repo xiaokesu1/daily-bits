@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "latest_date": "2026-12-27",
+  "latest_date": "2026-12-28",
   "days": [
+    {
+      "date": "2026-12-28",
+      "categories": [
+        "industry",
+        "english",
+        "other"
+      ],
+      "titles": {
+        "industry": "Apache Doris 4.2.0 Release",
+        "english": "The year is packing its bags, slowly and kindly.",
+        "other": "派早报：国补带动销售超 2.4 万亿，将优化实施机制"
+      }
+    },
     {
       "date": "2026-12-27",
       "categories": [
