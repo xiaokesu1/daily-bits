@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:13:51+08:00",
+  "items": [
+    {
+      "id": "industry-2026-12-29-1",
+      "category": "industry",
+      "title": "Cappy Agent 正式发布：让企业数据分析更简单、更智能",
+      "summary": "飞轮科技正式发布企业数据分析 Agent Cappy。通过 Markdown 自然语言语义层、历史 SQL 与报表复用，让 AI 更准确理解业务指标，支持智能问数、Dashboard、Web、IM、MCP 接入及企业私有化部署。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/cappy-agent-launch-natural-language-semantic-layer",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "产品动态"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-29-2",
+      "category": "industry",
+      "title": "荣获“创客北京 2026”企业组二等奖！飞轮科技以 SelectDB 创新实力赋能 AI 数据基础设施",
+      "summary": "飞轮科技荣获第十一届“创客中国”北京市中小企业创新创业大赛暨“创客北京2026”企业组二等奖。旗下产品 SelectDB 基于 Apache Doris 构建，聚焦极速实时分析、统一数据引擎、Agent Native 和 AI 可观测，助力企业打造面向 Agent 时代的新一代 AI 数据基础设施。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/selectdb-maker-beijing-2026-award",
+      "source": "SelectDB 博客",
+      "published_at": "2026-11-04T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "新闻动态"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-29-3",
+      "category": "industry",
+      "title": "以实时驱动智能：Apache Doris Summit 2026 盛大落幕，开启 Agentic AI 时代数据新范式",
+      "summary": "为期两天的 Apache Doris Summit 2026 已圆满落幕。从实时分析到实时智能，Apache Doris 正在重新定义 AI 时代的数据基础设施，以实时为基，拥抱 Agentic AI 未来。感谢所有讲师的倾情分享、生态伙伴的无私协作，以及全球开发者的一路同行！",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/apache-doris-summit-2026-agentic-ai-md",
+      "source": "SelectDB 博客",
+      "published_at": "2026-10-23T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "新闻动态"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "english-2026-12-29-1",
+      "category": "english",
+      "title": "Old calendars are stories waiting to be told again.",
+      "summary": "旧日历，是等着被再讲一遍的故事。",
+      "content": "每日一句 + 每日单词 + 分级短文",
+      "url": "https://www.iciba.com/",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-29T00:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "每日一句",
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "sentence": {
+          "en": "Old calendars are stories waiting to be told again.",
+          "zh": "旧日历，是等着被再讲一遍的故事。",
+          "tts_url": "https://staticedu-wps-cache.iciba.com/audio/779c72f9338f42196f46b428ad1d1330.mp3",
+          "picture": "https://staticedu-wps-cache.iciba.com/image/5ede707dbd919fac7f76570091d81c7d.png"
+        },
+        "word": {
+          "word": "umbra",
+          "phonetic": "\\UM-bruh\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "Umbra is used to refer to a conical shadow that excludes light from a given source or more specifically, the conical part of the shadow of a celestial body excluding all light from the primary source. Umbra can also refer to a shaded area.",
+          "example_en": "During a solar eclipse observers located within the umbra experience a complete blocking of the sun by the moon.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/c8b69cfa-537e-43f5-9714-ff47986e21f9.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28"
+        },
+        "article": {
+          "level": 2,
+          "title": "Search for extraterrestrial life",
+          "text": "Francis Drake was the first scientist who looked for life outside our planet.\n\nIn 1960, Drake started the research to find some signals after he pointed telescopes at two stars. His research wasn’t successful, but he wondered how many other civilizations were in the universe. He concluded that 10,000 civilizations could have the kind of technology that people could detect.\n\nIn the 1970s, scientists detected a signal, but it never repeated after that time. Now, scientists focus on exoplanets, which are planets outside our solar system. Some of them are in the right distance from a sun, just like our planet. One of them is Kepler-186f, and scientists hope to find water there.\n\nMany people believe that aliens exist, and they visit our planet. People see UFOs sometimes, and they believe that they could be aliens.",
+          "url": "https://www.newsinlevels.com/products/search-for-extraterrestrial-life-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-29-2",
+      "category": "english",
+      "title": "enhance",
+      "summary": "to increase or improve something",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-27T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "word": {
+          "word": "enhance",
+          "phonetic": "\\in-HANSS\\",
+          "part_of_speech": "verb",
+          "definition_zh": null,
+          "definition_en": "To enhance something is to increase or improve it.",
+          "example_en": "You can enhance the flavor of the dish by using fresh herbs.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/ecc4e990-3ac1-4228-a88d-eacc1a11dace.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27"
+        },
+        "article": {
+          "level": 2,
+          "title": "Emily in Paris ends",
+          "text": "The Netflix series Emily in Paris is ending after six seasons, and it is leaving a big mark on France.\n\nSince 2020, many tourists visited the square and bakery shown on TV to take photos and buy pastries. Local workers enjoy more business and visibility, although some neighbors miss the quiet streets. Emily’s bright clothes often make locals laugh because real French style looks more relaxed, yet the show helped smaller fashion brands reach millions of viewers. An American writer who lives in Paris even shared real stories which inspired parts of the plot, though everyday life there involves much more paperwork.\n\nStudies show the series brought millions of euros and helped attract visitors to the city. France’s president and officials praised the creators and actors, and fans will remember the show long after it finishes.",
+          "url": "https://www.newsinlevels.com/products/emily-in-paris-ends-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-29-3",
+      "category": "english",
+      "title": "corollary",
+      "summary": "something that naturally follows or results from another thing",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-26T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "word": {
+          "word": "corollary",
+          "phonetic": "\\KOR-uh-lair-ee\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "Corollary is a formal word that usually refers to something that naturally follows or results from another thing. It can also be applied to a thing that incidentally or naturally accompanies or parallels something else. In logic, corollary refers to a proposition inferred immediately from a proved proposition.",
+          "example_en": "Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/43ff5cde-9351-4f6a-bc36-1bd29d278da1.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26"
+        },
+        "article": {
+          "level": 2,
+          "title": "Pianist plays in the mountains",
+          "text": "Chinese pianist Lang Lang played at Jungfraujoch, the highest railway station in Europe.\n\nThe performance happened 4,158 meters above the sea level in the Swiss Alps. The cold weather made out hard for the pianist to play, but Lang said that it was a very special moment for him. He enjoyed the beautiful scenery.\n\nPeople enjoyed Lang’s performance very much. He played three songs to interest people in Asian music. Lang said that he would like to support cultural exchange between China and Europe.",
+          "url": "https://www.newsinlevels.com/products/pianist-plays-in-the-mountains-level-2/"
+        }
+      }
+    },
+    {
+      "id": "other-2026-12-29-1",
+      "category": "other",
+      "title": "A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak",
+      "summary": "The court record sheds new light on the Bard’s early career in London. Found in the archives with the help of A.I. tools, it had been hiding in plain sight for years",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-28T21:00:00+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-29-2",
+      "category": "other",
+      "title": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery",
+      "summary": "The magazine's most-read articles of the year included a feature about a French couple's failed plot to steal Cambodian antiquities, a book excerpt that reveals new truths about a founding father and…",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-28T20:45:00+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-29-3",
+      "category": "other",
+      "title": "A New Exhibition Explores How Two Colorado Kids Created a Global Pop Culture Phenomenon With ‘South Park’",
+      "summary": "The long-running Comedy Central series, created by Trey Parker and Matt Stone, is the focus of a new exhibition at the Colorado History Museum in Denver, which also examines the duo's other creative…",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/a-new-exhibition-explores-how-two-colorado-kids-created-a-global-pop-culture-phenomenon-with-south-park-180990115/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-28T20:30:00+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    }
+  ]
+}
