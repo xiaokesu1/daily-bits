@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T12:13:51+08:00",
+  "generated_at": "2026-12-29T16:15:01+08:00",
   "items": [
     {
       "id": "industry-2026-12-29-1",
@@ -72,6 +72,41 @@
           "picture": "https://staticedu-wps-cache.iciba.com/image/5ede707dbd919fac7f76570091d81c7d.png"
         },
         "word": {
+          "word": "stoic",
+          "phonetic": "\\STOH-ik\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Stoic describes someone who shows very little emotion especially in response to a painful or distressing situation.",
+          "example_en": "He remained stoic even as his manager reprimanded him in front of his colleagues.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/89720230-bda3-4d08-b01d-74ecfec865b7.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/stoic-2026-12-29"
+        },
+        "article": {
+          "level": 2,
+          "title": "Old mill still makes paper",
+          "text": "The Moulin Richard de Bas is an old paper mill in central France which still makes paper by hand.\n\nNothing changed much since the Middle Ages, and no computers or AI are used there. Over the years, this mill made paper for very famous people and books, including the French Constitution of 1958, Diderot’s Encyclopaedia, and famous artists like Picasso and Dalí. Workers use a river stream and a wheel to power the mill. They take old clothes and beat them with heavy wooden hammers for 36 hours to make a soft mixture called pulp. Every day, they make a few hundred sheets of paper and hang them up to dry.\n\nWorkers learn this job by practicing with older masters, not in a school. Today, they sometimes add pretty flower petals to the paper.",
+          "url": "https://www.newsinlevels.com/products/old-mill-still-makes-paper-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-29-2",
+      "category": "english",
+      "title": "umbra",
+      "summary": "a conical shadow from a celestial body",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-28T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "word": {
           "word": "umbra",
           "phonetic": "\\UM-bruh\\",
           "part_of_speech": "noun",
@@ -91,7 +126,7 @@
       }
     },
     {
-      "id": "english-2026-12-29-2",
+      "id": "english-2026-12-29-3",
       "category": "english",
       "title": "enhance",
       "summary": "to increase or improve something",
@@ -122,41 +157,6 @@
           "title": "Emily in Paris ends",
           "text": "The Netflix series Emily in Paris is ending after six seasons, and it is leaving a big mark on France.\n\nSince 2020, many tourists visited the square and bakery shown on TV to take photos and buy pastries. Local workers enjoy more business and visibility, although some neighbors miss the quiet streets. Emily’s bright clothes often make locals laugh because real French style looks more relaxed, yet the show helped smaller fashion brands reach millions of viewers. An American writer who lives in Paris even shared real stories which inspired parts of the plot, though everyday life there involves much more paperwork.\n\nStudies show the series brought millions of euros and helped attract visitors to the city. France’s president and officials praised the creators and actors, and fans will remember the show long after it finishes.",
           "url": "https://www.newsinlevels.com/products/emily-in-paris-ends-level-2/"
-        }
-      }
-    },
-    {
-      "id": "english-2026-12-29-3",
-      "category": "english",
-      "title": "corollary",
-      "summary": "something that naturally follows or results from another thing",
-      "content": "每日单词 + 分级短文",
-      "url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26",
-      "source": "Merriam-Webster Word of the Day + News in Levels",
-      "published_at": "2026-12-26T13:00:01+08:00",
-      "language": "en",
-      "tags": [
-        "每日单词",
-        "分级短文",
-        "Interesting"
-      ],
-      "extra": {
-        "word": {
-          "word": "corollary",
-          "phonetic": "\\KOR-uh-lair-ee\\",
-          "part_of_speech": "noun",
-          "definition_zh": null,
-          "definition_en": "Corollary is a formal word that usually refers to something that naturally follows or results from another thing. It can also be applied to a thing that incidentally or naturally accompanies or parallels something else. In logic, corollary refers to a proposition inferred immediately from a proved proposition.",
-          "example_en": "Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities.",
-          "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/43ff5cde-9351-4f6a-bc36-1bd29d278da1.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26"
-        },
-        "article": {
-          "level": 2,
-          "title": "Pianist plays in the mountains",
-          "text": "Chinese pianist Lang Lang played at Jungfraujoch, the highest railway station in Europe.\n\nThe performance happened 4,158 meters above the sea level in the Swiss Alps. The cold weather made out hard for the pianist to play, but Lang said that it was a very special moment for him. He enjoyed the beautiful scenery.\n\nPeople enjoyed Lang’s performance very much. He played three songs to interest people in Asian music. Lang said that he would like to support cultural exchange between China and Europe.",
-          "url": "https://www.newsinlevels.com/products/pianist-plays-in-the-mountains-level-2/"
         }
       }
     },
