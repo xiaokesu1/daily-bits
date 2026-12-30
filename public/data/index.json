@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "latest_date": "2026-12-29",
+  "latest_date": "2026-12-30",
   "days": [
+    {
+      "date": "2026-12-30",
+      "categories": [
+        "industry",
+        "english",
+        "other"
+      ],
+      "titles": {
+        "industry": "Apache Doris 4.2 正式发布：全面增强 AI 搜索、Agent 可观测性与湖仓分析能力",
+        "english": "Tomorrow is a blank page with better weather.",
+        "other": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等"
+      }
+    },
     {
       "date": "2026-12-29",
       "categories": [
