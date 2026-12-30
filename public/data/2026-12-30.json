@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T11:43:45+08:00",
+  "generated_at": "2026-12-30T15:51:02+08:00",
   "items": [
     {
       "id": "industry-2026-12-30-1",
@@ -72,6 +72,41 @@
           "picture": "https://staticedu-wps-cache.iciba.com/image/60a19f7218749a2a3355909eef49ba93.png"
         },
         "word": {
+          "word": "babel",
+          "phonetic": "\\BAY-bul\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "The word babel (sometimes capitalized Babel) refers to a confused mixture of sounds or voices.",
+          "example_en": "The sound of morning in the city is often a babel of truck engines, birdsong, sirens, barking dogs, and street conversation.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/b73ee5b9-41ac-457c-8d49-17bfd3509e72.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30"
+        },
+        "article": {
+          "level": 2,
+          "title": "The US attacks Cuba",
+          "text": "US President Donald Trump said on Monday that the US military attacked Cuba. The strike began at 2 AM and hit four buildings near the port of Havana.\n\nTrump wrote on social media that the attack destroyed a military base and shipyard. He said Cuba was building dangerous attack drones there which could hurt the United States. The president called the mission a total success and warned Cuba not to fight back. He said the next attack would be much stronger.\n\nSome people in the US government didn’t agree with the plan. After losing seats in last month’s elections during the long war with Iran, many Americans and Trump supporters are unhappy about starting another military fight.",
+          "url": "https://www.newsinlevels.com/products/the-us-attacks-cuba-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-30-2",
+      "category": "english",
+      "title": "stoic",
+      "summary": "showing no emotion especially in response to pain or distress",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/stoic-2026-12-29",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-29T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "word": {
           "word": "stoic",
           "phonetic": "\\STOH-ik\\",
           "part_of_speech": "adjective",
@@ -91,7 +126,7 @@
       }
     },
     {
-      "id": "english-2026-12-30-2",
+      "id": "english-2026-12-30-3",
       "category": "english",
       "title": "umbra",
       "summary": "a conical shadow from a celestial body",
@@ -126,42 +161,20 @@
       }
     },
     {
-      "id": "english-2026-12-30-3",
-      "category": "english",
-      "title": "enhance",
-      "summary": "to increase or improve something",
-      "content": "每日单词 + 分级短文",
-      "url": "https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27",
-      "source": "Merriam-Webster Word of the Day + News in Levels",
-      "published_at": "2026-12-27T13:00:01+08:00",
-      "language": "en",
-      "tags": [
-        "每日单词",
-        "分级短文",
-        "Interesting"
-      ],
-      "extra": {
-        "word": {
-          "word": "enhance",
-          "phonetic": "\\in-HANSS\\",
-          "part_of_speech": "verb",
-          "definition_zh": null,
-          "definition_en": "To enhance something is to increase or improve it.",
-          "example_en": "You can enhance the flavor of the dish by using fresh herbs.",
-          "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/ecc4e990-3ac1-4228-a88d-eacc1a11dace.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27"
-        },
-        "article": {
-          "level": 2,
-          "title": "Search for extraterrestrial life",
-          "text": "Francis Drake was the first scientist who looked for life outside our planet.\n\nIn 1960, Drake started the research to find some signals after he pointed telescopes at two stars. His research wasn’t successful, but he wondered how many other civilizations were in the universe. He concluded that 10,000 civilizations could have the kind of technology that people could detect.\n\nIn the 1970s, scientists detected a signal, but it never repeated after that time. Now, scientists focus on exoplanets, which are planets outside our solar system. Some of them are in the right distance from a sun, just like our planet. One of them is Kepler-186f, and scientists hope to find water there.\n\nMany people believe that aliens exist, and they visit our planet. People see UFOs sometimes, and they believe that they could be aliens.",
-          "url": "https://www.newsinlevels.com/products/search-for-extraterrestrial-life-level-2/"
-        }
-      }
+      "id": "other-2026-12-30-1",
+      "category": "other",
+      "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+      "summary": "少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。",
+      "content": "",
+      "url": "https://sspai.com/post/121876",
+      "source": "少数派",
+      "published_at": "2026-12-30T13:51:14+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
     },
     {
-      "id": "other-2026-12-30-1",
+      "id": "other-2026-12-30-2",
       "category": "other",
       "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
       "summary": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。",
@@ -174,7 +187,7 @@
       "extra": {}
     },
     {
-      "id": "other-2026-12-30-2",
+      "id": "other-2026-12-30-3",
       "category": "other",
       "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
       "summary": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。",
@@ -182,19 +195,6 @@
       "url": "https://sspai.com/post/121914",
       "source": "少数派",
       "published_at": "2026-12-30T07:54:14+08:00",
-      "language": "zh",
-      "tags": [],
-      "extra": {}
-    },
-    {
-      "id": "other-2026-12-30-3",
-      "category": "other",
-      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...",
-      "content": "",
-      "url": "https://sspai.com/post/121846",
-      "source": "少数派",
-      "published_at": "2026-12-29T17:03:00+08:00",
       "language": "zh",
       "tags": [],
       "extra": {}
