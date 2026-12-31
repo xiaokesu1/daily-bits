@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T10:38:00+08:00",
+  "generated_at": "2026-12-31T15:54:40+08:00",
   "items": [
     {
       "id": "industry-2026-12-31-1",
@@ -62,7 +62,7 @@
         "每日一句",
         "每日单词",
         "分级短文",
-        "Interesting"
+        "Nature"
       ],
       "extra": {
         "sentence": {
@@ -71,6 +71,41 @@
           "tts_url": "https://staticedu-wps-cache.iciba.com/audio/40d2f5e037e1d8918d5e32c8b024c576.mp3",
           "picture": "https://staticedu-wps-cache.iciba.com/image/b1a4bcbd4a7d55a49758af9f9458d01d.png"
         },
+        "word": {
+          "word": "auspicious",
+          "phonetic": "\\aw-SPISH-us\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Something described as auspicious is full of promise, showing or suggesting that future success or good results are likely. Auspicious can also mean “attended by good fortune.”",
+          "example_en": "The young musician’s auspicious debut album reveals her songwriting as already more accomplished than that of artists twice her age and stature.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/3cc65d2c-1baf-4f7c-8d1d-bb95eac61292.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31"
+        },
+        "article": {
+          "level": 2,
+          "title": "Good news in December",
+          "text": "This video shares several big good news stories about nature, energy, and health. First, 149 countries are working together to repair 2.5 million square kilometers of damaged forests, rivers, and oceans. This creates over a million jobs.\n\nIn Australia, a court stopped a huge coal mine from growing because burning coal harms the global climate. In Brazil, tree cutting fell by 24 percent in the Cerrado area last year. Clean solar power now makes up 10 percent of the world’s electricity, which is more than nuclear power. At the same time, Finland is ready to open a safe underground home for nuclear waste.\n\nDoctors also have better 3D models to test cancer drugs and a new hepatitis B medicine that lets some patients stop taking daily pills. Lastly, thanks to protection and DNA science, green sea turtles are no longer endangered.",
+          "url": "https://www.newsinlevels.com/products/good-news-in-december-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-31-2",
+      "category": "english",
+      "title": "babel",
+      "summary": "a confused mixture of sounds or voices",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-30T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
         "word": {
           "word": "babel",
           "phonetic": "\\BAY-bul\\",
@@ -91,7 +126,7 @@
       }
     },
     {
-      "id": "english-2026-12-31-2",
+      "id": "english-2026-12-31-3",
       "category": "english",
       "title": "stoic",
       "summary": "showing no emotion especially in response to pain or distress",
@@ -122,41 +157,6 @@
           "title": "The US attacks Cuba",
           "text": "US President Donald Trump said on Monday that the US military attacked Cuba. The strike began at 2 AM and hit four buildings near the port of Havana.\n\nTrump wrote on social media that the attack destroyed a military base and shipyard. He said Cuba was building dangerous attack drones there which could hurt the United States. The president called the mission a total success and warned Cuba not to fight back. He said the next attack would be much stronger.\n\nSome people in the US government didn’t agree with the plan. After losing seats in last month’s elections during the long war with Iran, many Americans and Trump supporters are unhappy about starting another military fight.",
           "url": "https://www.newsinlevels.com/products/the-us-attacks-cuba-level-2/"
-        }
-      }
-    },
-    {
-      "id": "english-2026-12-31-3",
-      "category": "english",
-      "title": "umbra",
-      "summary": "a conical shadow from a celestial body",
-      "content": "每日单词 + 分级短文",
-      "url": "https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28",
-      "source": "Merriam-Webster Word of the Day + News in Levels",
-      "published_at": "2026-12-28T13:00:01+08:00",
-      "language": "en",
-      "tags": [
-        "每日单词",
-        "分级短文",
-        "News"
-      ],
-      "extra": {
-        "word": {
-          "word": "umbra",
-          "phonetic": "\\UM-bruh\\",
-          "part_of_speech": "noun",
-          "definition_zh": null,
-          "definition_en": "Umbra is used to refer to a conical shadow that excludes light from a given source or more specifically, the conical part of the shadow of a celestial body excluding all light from the primary source. Umbra can also refer to a shaded area.",
-          "example_en": "During a solar eclipse observers located within the umbra experience a complete blocking of the sun by the moon.",
-          "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/c8b69cfa-537e-43f5-9714-ff47986e21f9.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28"
-        },
-        "article": {
-          "level": 2,
-          "title": "Why people stutter",
-          "text": "Reports say that 70 million people worldwide stutter. This is about one percent of the whole population.\n\nPeople who stutter have problems when they speak. Usually, they make a pause before they say a difficult word, or they repeat the same word several times. Scientists found that these people have different brains, so you cannot always stop a stutter.\n\nMore people in one family often stutter, so the condition is genetic, too. Interestingly, men stutter three times more than women, but scientists don’t really know why.\n\nPeople can learn some techniques, which make their stutter less obvious, but these techniques don’t change the brain. They learn to understand that what we speak is more important rather than how we say.",
-          "url": "https://www.newsinlevels.com/products/why-people-stutter-level-2/"
         }
       }
     },
