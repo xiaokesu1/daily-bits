@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "latest_date": "2026-12-30",
+  "latest_date": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-31",
+      "categories": [
+        "industry",
+        "english",
+        "other"
+      ],
+      "titles": {
+        "industry": "面向 AI Agent 的千亿级数据底座：青藤云安全基于 Apache Doris 的架构演进实践",
+        "english": "Whatever happens tomorrow, we have had today.",
+        "other": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew"
+      }
+    },
     {
       "date": "2026-12-30",
       "categories": [

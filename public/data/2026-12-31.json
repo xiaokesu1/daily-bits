@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T10:38:00+08:00",
+  "items": [
+    {
+      "id": "industry-2026-12-31-1",
+      "category": "industry",
+      "title": "面向 AI Agent 的千亿级数据底座：青藤云安全基于 Apache Doris 的架构演进实践",
+      "summary": "青藤云安全以 Apache Doris 为核心分析引擎，构建面向 AI Agent 的千亿级安全数据底座。本文解析三段式 Schema、元数据驱动与统一查询引擎；某大型银行客户集群由 45 台缩减至 9 台，CPU 与内存配置总量下降 60%。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/apache-doris-qingteng-ai-agent-security-data-foundation",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-30T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-31-2",
+      "category": "industry",
+      "title": "华安基金基于 SelectDB 的 TA 数仓架构升级实践，支撑亿级账户实时稽核与监管报送",
+      "summary": "华安基金基于 OceanBase 与 SelectDB 构建 TA 实时数仓，支撑亿级账户、百亿级流水分析，实现分钟级稽核、监管报送数据加工耗时缩短 80%、综合 IT 成本下降约 50%，完成核心数据组件 100% 信创替代。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/huaan-fund-selectdb-ta-data-warehouse",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2026-12-31-3",
+      "category": "industry",
+      "title": "日峰值近 500 万次查询：中通快递基于 SelectDB 的湖仓加速与实时分析实践",
+      "summary": "中通快递基于 SelectDB 优化湖仓查询与实时分析架构，通过 Hive 外表查询、文件缓存、主动预热及主键表等技术，实现高频查询超 2000 QPS、90% 以上大宽表分析任务在 1 分钟内完成，并降低集群资源投入。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/zto-express-lakehouse-acceleration-real-time-analytics",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "english-2026-12-31-1",
+      "category": "english",
+      "title": "Whatever happens tomorrow, we have had today.",
+      "summary": "无论明天如何，我们已经拥有了今天。",
+      "content": "每日一句 + 每日单词 + 分级短文",
+      "url": "https://www.iciba.com/",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-31T00:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "每日一句",
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "sentence": {
+          "en": "Whatever happens tomorrow, we have had today.",
+          "zh": "无论明天如何，我们已经拥有了今天。",
+          "tts_url": "https://staticedu-wps-cache.iciba.com/audio/40d2f5e037e1d8918d5e32c8b024c576.mp3",
+          "picture": "https://staticedu-wps-cache.iciba.com/image/b1a4bcbd4a7d55a49758af9f9458d01d.png"
+        },
+        "word": {
+          "word": "babel",
+          "phonetic": "\\BAY-bul\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "The word babel (sometimes capitalized Babel) refers to a confused mixture of sounds or voices.",
+          "example_en": "The sound of morning in the city is often a babel of truck engines, birdsong, sirens, barking dogs, and street conversation.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/b73ee5b9-41ac-457c-8d49-17bfd3509e72.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30"
+        },
+        "article": {
+          "level": 2,
+          "title": "Robot fixes railway wires",
+          "text": "Japanese engineers are using a giant robot to repair railway wires.\n\nJR West and two other companies developed the robot to make workers’ lives safer and easier. The robot can do things which are too dangerous for people. It lowers the risk of electrocution and falls, and it also saves people’s work.\n\nThe robot is on a crane, and a worker controls it virtually. The robot can lift an object of up to 40 kilograms as high as ten meters.\n\nWorkers use the robot in difficult areas to reach. By 2024, JR West expects that these robots will help in many places in addition to Japan.",
+          "url": "https://www.newsinlevels.com/products/robot-fixes-railway-wires-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-31-2",
+      "category": "english",
+      "title": "stoic",
+      "summary": "showing no emotion especially in response to pain or distress",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/stoic-2026-12-29",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-29T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "word": {
+          "word": "stoic",
+          "phonetic": "\\STOH-ik\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Stoic describes someone who shows very little emotion especially in response to a painful or distressing situation.",
+          "example_en": "He remained stoic even as his manager reprimanded him in front of his colleagues.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/89720230-bda3-4d08-b01d-74ecfec865b7.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/stoic-2026-12-29"
+        },
+        "article": {
+          "level": 2,
+          "title": "The US attacks Cuba",
+          "text": "US President Donald Trump said on Monday that the US military attacked Cuba. The strike began at 2 AM and hit four buildings near the port of Havana.\n\nTrump wrote on social media that the attack destroyed a military base and shipyard. He said Cuba was building dangerous attack drones there which could hurt the United States. The president called the mission a total success and warned Cuba not to fight back. He said the next attack would be much stronger.\n\nSome people in the US government didn’t agree with the plan. After losing seats in last month’s elections during the long war with Iran, many Americans and Trump supporters are unhappy about starting another military fight.",
+          "url": "https://www.newsinlevels.com/products/the-us-attacks-cuba-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2026-12-31-3",
+      "category": "english",
+      "title": "umbra",
+      "summary": "a conical shadow from a celestial body",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-28T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "word": {
+          "word": "umbra",
+          "phonetic": "\\UM-bruh\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "Umbra is used to refer to a conical shadow that excludes light from a given source or more specifically, the conical part of the shadow of a celestial body excluding all light from the primary source. Umbra can also refer to a shaded area.",
+          "example_en": "During a solar eclipse observers located within the umbra experience a complete blocking of the sun by the moon.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/c8b69cfa-537e-43f5-9714-ff47986e21f9.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28"
+        },
+        "article": {
+          "level": 2,
+          "title": "Why people stutter",
+          "text": "Reports say that 70 million people worldwide stutter. This is about one percent of the whole population.\n\nPeople who stutter have problems when they speak. Usually, they make a pause before they say a difficult word, or they repeat the same word several times. Scientists found that these people have different brains, so you cannot always stop a stutter.\n\nMore people in one family often stutter, so the condition is genetic, too. Interestingly, men stutter three times more than women, but scientists don’t really know why.\n\nPeople can learn some techniques, which make their stutter less obvious, but these techniques don’t change the brain. They learn to understand that what we speak is more important rather than how we say.",
+          "url": "https://www.newsinlevels.com/products/why-people-stutter-level-2/"
+        }
+      }
+    },
+    {
+      "id": "other-2026-12-31-1",
+      "category": "other",
+      "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+      "summary": "The crewed spacecraft was the first to carry humans around the moon, and on its way back to our planet, a camera affixed to it snapped a series of photos showing a flash of light over western China.…",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-31T04:58:49+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-31-2",
+      "category": "other",
+      "title": "For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill",
+      "summary": "After decades as a closed storage space for salvaged artifacts, the Grottoni del Campidoglio now welcomes small guided groups into seven subterranean chambers beneath Villa Caffarelli’s garden",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-31T03:45:10+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2026-12-31-3",
+      "category": "other",
+      "title": "You Could One Day Light Up a Room by Wearing Wooden Jewelry That Glows Thanks to a Bioluminescent Fungus",
+      "summary": "When certain species of fungi break down decaying wood, a light-producing chemical reaction can occur, generating what's known as \"foxfire.\" Researchers figured out a way to recreate the ghostly gree…",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-31T00:58:30+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    }
+  ]
+}
