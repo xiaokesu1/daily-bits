@@ -1,10 +1,25 @@
 {
   "schema_version": 1,
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T10:43:31+08:00",
+  "generated_at": "2027-01-01T11:59:50+08:00",
   "items": [
     {
       "id": "industry-2027-01-01-1",
+      "category": "industry",
+      "title": "面向 AI Agent 的千亿级数据底座：青藤云安全基于 Apache Doris 的架构演进实践",
+      "summary": "青藤云安全以 Apache Doris 为核心分析引擎，构建面向 AI Agent 的千亿级安全数据底座。本文解析三段式 Schema、元数据驱动与统一查询引擎；某大型银行客户集群由 45 台缩减至 9 台，CPU 与内存配置总量下降 60%。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/apache-doris-qingteng-ai-agent-security-data-foundation",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-30T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2027-01-01-2",
       "category": "industry",
       "title": "Apache Doris 2026 Year in Review",
       "summary": "Explore Apache Doris 4.1 and 4.2, hybrid search, real-time ingestion, Iceberg and Paimon updates, and stories from the Doris community in 23 cities.",
@@ -19,7 +34,7 @@
       "extra": {}
     },
     {
-      "id": "industry-2027-01-01-2",
+      "id": "industry-2027-01-01-3",
       "category": "industry",
       "title": "92% 准确率，Cappy Agent 在零售 Benchmark 的测试实践",
       "summary": "Cappy Agent 在 Contoso 零售数据集 100 道分析题上的测试：仅提供表结构时准确率 75%，加入自然语言业务上下文后达 92%；以 100 组问题与 SQL 为示例，20 道新题由 14/20 提升至 20/20。文中公开测试方法、修订过程与开源代码，并讨论 Data Agent 评估的常见陷阱。",
@@ -30,21 +45,6 @@
       "language": "zh",
       "tags": [
         "产品动态"
-      ],
-      "extra": {}
-    },
-    {
-      "id": "industry-2027-01-01-3",
-      "category": "industry",
-      "title": "面向 AI Agent 的千亿级数据底座：青藤云安全基于 Apache Doris 的架构演进实践",
-      "summary": "青藤云安全以 Apache Doris 为核心分析引擎，构建面向 AI Agent 的千亿级安全数据底座。本文解析三段式 Schema、元数据驱动与统一查询引擎；某大型银行客户集群由 45 台缩减至 9 台，CPU 与内存配置总量下降 60%。",
-      "content": "",
-      "url": "https://www.selectdb.com/blog/apache-doris-qingteng-ai-agent-security-data-foundation",
-      "source": "SelectDB 博客",
-      "published_at": "2026-12-30T00:00:00+08:00",
-      "language": "zh",
-      "tags": [
-        "用户案例"
       ],
       "extra": {}
     },
