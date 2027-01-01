@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "latest_date": "2026-12-31",
+  "latest_date": "2027-01-01",
   "days": [
+    {
+      "date": "2027-01-01",
+      "categories": [
+        "industry",
+        "english",
+        "other"
+      ],
+      "titles": {
+        "industry": "Apache Doris 2026 Year in Review",
+        "english": "Cheers! The new year just unlocked.",
+        "other": "新玩意 258｜少数派的编辑们最近买了啥？"
+      }
+    },
     {
       "date": "2026-12-31",
       "categories": [

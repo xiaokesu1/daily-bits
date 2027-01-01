@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T10:43:31+08:00",
+  "items": [
+    {
+      "id": "industry-2027-01-01-1",
+      "category": "industry",
+      "title": "Apache Doris 2026 Year in Review",
+      "summary": "Explore Apache Doris 4.1 and 4.2, hybrid search, real-time ingestion, Iceberg and Paimon updates, and stories from the Doris community in 23 cities.",
+      "content": "",
+      "url": "https://doris.apache.org/blog/apache-doris-2026-year-in-review/",
+      "source": "Apache Doris Blog",
+      "published_at": "2027-01-01T08:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "Top News"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2027-01-01-2",
+      "category": "industry",
+      "title": "92% 准确率，Cappy Agent 在零售 Benchmark 的测试实践",
+      "summary": "Cappy Agent 在 Contoso 零售数据集 100 道分析题上的测试：仅提供表结构时准确率 75%，加入自然语言业务上下文后达 92%；以 100 组问题与 SQL 为示例，20 道新题由 14/20 提升至 20/20。文中公开测试方法、修订过程与开源代码，并讨论 Data Agent 评估的常见陷阱。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/cappy-agent-retail-benchmark-semantic-layer",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-31T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "产品动态"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2027-01-01-3",
+      "category": "industry",
+      "title": "面向 AI Agent 的千亿级数据底座：青藤云安全基于 Apache Doris 的架构演进实践",
+      "summary": "青藤云安全以 Apache Doris 为核心分析引擎，构建面向 AI Agent 的千亿级安全数据底座。本文解析三段式 Schema、元数据驱动与统一查询引擎；某大型银行客户集群由 45 台缩减至 9 台，CPU 与内存配置总量下降 60%。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/apache-doris-qingteng-ai-agent-security-data-foundation",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-30T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "english-2027-01-01-1",
+      "category": "english",
+      "title": "Cheers! The new year just unlocked.",
+      "summary": "干杯！新的一年刚刚解锁。",
+      "content": "每日一句 + 每日单词 + 分级短文",
+      "url": "https://www.iciba.com/",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2027-01-01T00:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "每日一句",
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "sentence": {
+          "en": "Cheers! The new year just unlocked.",
+          "zh": "干杯！新的一年刚刚解锁。",
+          "tts_url": "https://staticedu-wps-cache.iciba.com/audio/f2904925a61fad3dc78f8fc75056e686.mp3",
+          "picture": "https://staticedu-wps-cache.iciba.com/image/b28bff0a7ca3a1778c4ac4fdc4e4a194.png"
+        },
+        "word": {
+          "word": "auspicious",
+          "phonetic": "\\aw-SPISH-us\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Something described as auspicious is full of promise, showing or suggesting that future success or good results are likely. Auspicious can also mean “attended by good fortune.”",
+          "example_en": "The young musician’s auspicious debut album reveals her songwriting as already more accomplished than that of artists twice her age and stature.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/3cc65d2c-1baf-4f7c-8d1d-bb95eac61292.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31"
+        },
+        "article": {
+          "level": 2,
+          "title": "Problems with bottled water",
+          "text": "Around 800 million of people around the world have no access to safe water to drink. For many others, it is a normal thing.\n\nBottled water is the most popular drink in the US, but many problems come with the drink. Some cities have only bottled water, as the pipes for tap water are too old. Bottled water is much more expensive than tap water. At the same time, tap water is safer, and bottled water has a very bad impact on the natural world.\n\nA factory usually needs three liters of water to make one liter of bottled water. Also, to make bottles, it is necessary to burn oil. To make bottled water requires 2,000 times more energy than tap water requires.",
+          "url": "https://www.newsinlevels.com/products/problems-with-bottled-water-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2027-01-01-2",
+      "category": "english",
+      "title": "babel",
+      "summary": "a confused mixture of sounds or voices",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-30T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Nature"
+      ],
+      "extra": {
+        "word": {
+          "word": "babel",
+          "phonetic": "\\BAY-bul\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "The word babel (sometimes capitalized Babel) refers to a confused mixture of sounds or voices.",
+          "example_en": "The sound of morning in the city is often a babel of truck engines, birdsong, sirens, barking dogs, and street conversation.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/b73ee5b9-41ac-457c-8d49-17bfd3509e72.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30"
+        },
+        "article": {
+          "level": 2,
+          "title": "Good news in December",
+          "text": "This video shares several big good news stories about nature, energy, and health. First, 149 countries are working together to repair 2.5 million square kilometers of damaged forests, rivers, and oceans. This creates over a million jobs.\n\nIn Australia, a court stopped a huge coal mine from growing because burning coal harms the global climate. In Brazil, tree cutting fell by 24 percent in the Cerrado area last year. Clean solar power now makes up 10 percent of the world’s electricity, which is more than nuclear power. At the same time, Finland is ready to open a safe underground home for nuclear waste.\n\nDoctors also have better 3D models to test cancer drugs and a new hepatitis B medicine that lets some patients stop taking daily pills. Lastly, thanks to protection and DNA science, green sea turtles are no longer endangered.",
+          "url": "https://www.newsinlevels.com/products/good-news-in-december-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2027-01-01-3",
+      "category": "english",
+      "title": "stoic",
+      "summary": "showing no emotion especially in response to pain or distress",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/stoic-2026-12-29",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-29T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "word": {
+          "word": "stoic",
+          "phonetic": "\\STOH-ik\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Stoic describes someone who shows very little emotion especially in response to a painful or distressing situation.",
+          "example_en": "He remained stoic even as his manager reprimanded him in front of his colleagues.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/89720230-bda3-4d08-b01d-74ecfec865b7.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/stoic-2026-12-29"
+        },
+        "article": {
+          "level": 2,
+          "title": "Robot fixes railway wires",
+          "text": "Japanese engineers are using a giant robot to repair railway wires.\n\nJR West and two other companies developed the robot to make workers’ lives safer and easier. The robot can do things which are too dangerous for people. It lowers the risk of electrocution and falls, and it also saves people’s work.\n\nThe robot is on a crane, and a worker controls it virtually. The robot can lift an object of up to 40 kilograms as high as ten meters.\n\nWorkers use the robot in difficult areas to reach. By 2024, JR West expects that these robots will help in many places in addition to Japan.",
+          "url": "https://www.newsinlevels.com/products/robot-fixes-railway-wires-level-2/"
+        }
+      }
+    },
+    {
+      "id": "other-2027-01-01-1",
+      "category": "other",
+      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...",
+      "content": "",
+      "url": "https://sspai.com/post/122084",
+      "source": "少数派",
+      "published_at": "2026-12-31T18:29:45+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2027-01-01-2",
+      "category": "other",
+      "title": "告别 2026，用这些数据回顾这一年",
+      "summary": "一起来看看你在这些数字载体上留下的痕迹吧。",
+      "content": "",
+      "url": "https://sspai.com/post/121840",
+      "source": "少数派",
+      "published_at": "2026-12-31T15:58:46+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2027-01-01-3",
+      "category": "other",
+      "title": "城市漫游指南：在神户、在山与海之间散步",
+      "summary": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...",
+      "content": "",
+      "url": "https://sspai.com/post/121822",
+      "source": "少数派",
+      "published_at": "2026-12-31T11:04:55+08:00",
+      "language": "zh",
+      "tags": [],
+      "extra": {}
+    }
+  ]
+}

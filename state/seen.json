@@ -1,7 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T10:38:00+08:00",
+  "updated_at": "2027-01-01T10:43:31+08:00",
   "items": {
+    "https://doris.apache.org/blog/apache-doris-2026-year-in-review": {
+      "source_id": "doris_blog",
+      "category": "industry",
+      "date": "2027-01-01",
+      "title": "Apache Doris 2026 Year in Review"
+    },
     "https://doris.apache.org/blog/apache-doris-5-cdc-changelog": {
       "source_id": "doris_blog",
       "category": "industry",
@@ -89,7 +95,7 @@
     "https://www.selectdb.com/blog/apache-doris-qingteng-ai-agent-security-data-foundation": {
       "source_id": "selectdb_blog",
       "category": "industry",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "面向 AI Agent 的千亿级数据底座：青藤云安全基于 Apache Doris 的架构演进实践"
     },
     "https://www.selectdb.com/blog/apache-doris-snii-s3-native-inverted-index": {
@@ -115,6 +121,12 @@
       "category": "industry",
       "date": "2026-12-29",
       "title": "Cappy Agent 正式发布：让企业数据分析更简单、更智能"
+    },
+    "https://www.selectdb.com/blog/cappy-agent-retail-benchmark-semantic-layer": {
+      "source_id": "selectdb_blog",
+      "category": "industry",
+      "date": "2027-01-01",
+      "title": "92% 准确率，Cappy Agent 在零售 Benchmark 的测试实践"
     },
     "https://www.selectdb.com/blog/cappy-mcp-server-agent-analytics-infrastructure": {
       "source_id": "selectdb_blog",
