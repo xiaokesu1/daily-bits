@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:41:33+08:00",
+  "items": [
+    {
+      "id": "industry-2027-01-02-1",
+      "category": "industry",
+      "title": "面向 AI Agent 的千亿级数据底座：青藤云安全基于 Apache Doris 的架构演进实践",
+      "summary": "青藤云安全以 Apache Doris 为核心分析引擎，构建面向 AI Agent 的千亿级安全数据底座。本文解析三段式 Schema、元数据驱动与统一查询引擎；某大型银行客户集群由 45 台缩减至 9 台，CPU 与内存配置总量下降 60%。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/apache-doris-qingteng-ai-agent-security-data-foundation",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-30T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2027-01-02-2",
+      "category": "industry",
+      "title": "华安基金基于 SelectDB 的 TA 数仓架构升级实践，支撑亿级账户实时稽核与监管报送",
+      "summary": "华安基金基于 OceanBase 与 SelectDB 构建 TA 实时数仓，支撑亿级账户、百亿级流水分析，实现分钟级稽核、监管报送数据加工耗时缩短 80%、综合 IT 成本下降约 50%，完成核心数据组件 100% 信创替代。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/huaan-fund-selectdb-ta-data-warehouse",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "industry-2027-01-02-3",
+      "category": "industry",
+      "title": "日峰值近 500 万次查询：中通快递基于 SelectDB 的湖仓加速与实时分析实践",
+      "summary": "中通快递基于 SelectDB 优化湖仓查询与实时分析架构，通过 Hive 外表查询、文件缓存、主动预热及主键表等技术，实现高频查询超 2000 QPS、90% 以上大宽表分析任务在 1 分钟内完成，并降低集群资源投入。",
+      "content": "",
+      "url": "https://www.selectdb.com/blog/zto-express-lakehouse-acceleration-real-time-analytics",
+      "source": "SelectDB 博客",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "language": "zh",
+      "tags": [
+        "用户案例"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "english-2027-01-02-1",
+      "category": "english",
+      "title": "January light is thin, but it is honest.",
+      "summary": "一月的光很薄，却很诚实。",
+      "content": "每日一句 + 每日单词 + 分级短文",
+      "url": "https://www.iciba.com/",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2027-01-02T00:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "每日一句",
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "sentence": {
+          "en": "January light is thin, but it is honest.",
+          "zh": "一月的光很薄，却很诚实。",
+          "tts_url": "https://staticedu-wps-cache.iciba.com/audio/dd248145a6f2c198d161dafe8a5fdddf.mp3",
+          "picture": "https://staticedu-wps-cache.iciba.com/image/38e7b80fd3f1e6756a584bb0d3cc0503.png"
+        },
+        "word": {
+          "word": "redux",
+          "phonetic": "\\ree-DUKS\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Redux is an adjective that means \"brought back,\" and it is usually used to describe an event or situation that closely resembles something from the past. Redux is always used postpositively, that is, after the word or phrase it describes.",
+          "example_en": "Following a spell of unseasonably warm weather in late December, early January felt like winter redux as the region experienced a series of frigid, snowy days.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/79a7dd84-a489-4c3d-b2cc-dbad3963bc76.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/redux-2027-01-01"
+        },
+        "article": {
+          "level": 2,
+          "title": "Man collects old Apple devices",
+          "text": "Jimmy Grewal lives in Dubai, and for all his life, Apple computers and devices have interested him.\n\nGrewal has a collection of about 200 Apple computers and accessories. Some of them are his own, and some of them are the ones which he wanted to have. Grewal said that the collection was special because when he looked at the old computers, he felt like looking at his own childhood. Grewal said that some of the computers weren’t very good, and not many people bought them. Yet for Grewal, they were a sign that if you work hard, you’ll be successful one day.\n\nHe wants to sell some of his computers to make enough money to organize an exhibition.",
+          "url": "https://www.newsinlevels.com/products/man-collects-old-apple-devices-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2027-01-02-2",
+      "category": "english",
+      "title": "auspicious",
+      "summary": "showing or suggesting that future success is likely",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-31T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "word": {
+          "word": "auspicious",
+          "phonetic": "\\aw-SPISH-us\\",
+          "part_of_speech": "adjective",
+          "definition_zh": null,
+          "definition_en": "Something described as auspicious is full of promise, showing or suggesting that future success or good results are likely. Auspicious can also mean “attended by good fortune.”",
+          "example_en": "The young musician’s auspicious debut album reveals her songwriting as already more accomplished than that of artists twice her age and stature.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/3cc65d2c-1baf-4f7c-8d1d-bb95eac61292.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31"
+        },
+        "article": {
+          "level": 2,
+          "title": "Mongolia has a new Buddhist leader",
+          "text": "An 11-year-old boy was officially made the highest Buddhist leader in Mongolia during a special ceremony in the capital city, Ulaanbaatar.\n\nThe boy was born in the United States and is one of two twin brothers. In 2023, the Dalai Lama, the famous Tibetan spiritual leader, chose him as the new spiritual master. Buddhists believe that great masters are born again after they die, so choosing this boy is very important for their religion. Now, the boy’s life will change a lot. He will live a quiet life in a monastery, and spend years studying and meditating with older monks. He is the first leader like this to grow up with the internet.\n\nChina is unhappy about this news. The Chinese government told Mongolia to be careful and not listen to the Dalai Lama, whom China calls a separatist.",
+          "url": "https://www.newsinlevels.com/products/mongolia-has-a-new-buddhist-leader-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2027-01-02-3",
+      "category": "english",
+      "title": "babel",
+      "summary": "a confused mixture of sounds or voices",
+      "content": "每日单词 + 分级短文",
+      "url": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30",
+      "source": "Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2026-12-30T13:00:01+08:00",
+      "language": "en",
+      "tags": [
+        "每日单词",
+        "分级短文",
+        "News"
+      ],
+      "extra": {
+        "word": {
+          "word": "babel",
+          "phonetic": "\\BAY-bul\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "The word babel (sometimes capitalized Babel) refers to a confused mixture of sounds or voices.",
+          "example_en": "The sound of morning in the city is often a babel of truck engines, birdsong, sirens, barking dogs, and street conversation.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/b73ee5b9-41ac-457c-8d49-17bfd3509e72.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30"
+        },
+        "article": {
+          "level": 2,
+          "title": "Problems with bottled water",
+          "text": "Around 800 million of people around the world have no access to safe water to drink. For many others, it is a normal thing.\n\nBottled water is the most popular drink in the US, but many problems come with the drink. Some cities have only bottled water, as the pipes for tap water are too old. Bottled water is much more expensive than tap water. At the same time, tap water is safer, and bottled water has a very bad impact on the natural world.\n\nA factory usually needs three liters of water to make one liter of bottled water. Also, to make bottles, it is necessary to burn oil. To make bottled water requires 2,000 times more energy than tap water requires.",
+          "url": "https://www.newsinlevels.com/products/problems-with-bottled-water-level-2/"
+        }
+      }
+    },
+    {
+      "id": "other-2027-01-02-1",
+      "category": "other",
+      "title": "America's Wild Horses Embody the Spirit of the West. These Incredible Photographs Bring Their Beauty and Ways of Life to Light",
+      "summary": "Most Americans likely won't get to directly observe a wild horse. The artists who take pictures of the equines reveal the splendor of these animals to the world and document the challenges they face",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/science-nature/americas-wild-horses-embody-the-spirit-of-the-west-these-incredible-photographs-bring-their-beauty-and-ways-of-life-to-light-180990131/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2027-01-01T04:25:07+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2027-01-02-2",
+      "category": "other",
+      "title": "Meet Max, the Fluffy White Puppy Who Recently Joined the Pope's Household",
+      "summary": "The Vatican emphasized that the 6-month-old chow chow is not the Pope's personal pet and is being cared for by the entire papal team",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/meet-max-the-fluffy-white-puppy-who-recently-joined-the-popes-household-180990130/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2027-01-01T00:08:15+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    },
+    {
+      "id": "other-2027-01-02-3",
+      "category": "other",
+      "title": "A 200-Year-Old Crucifix Painting Was Found Hidden Behind a Portrait of Spanish Conquistador Hernán Cortés",
+      "summary": "Conservators made the discovery while preparing for the reopening of the Gilcrease Museum in Tulsa, Oklahoma",
+      "content": "",
+      "url": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
+      "source": "Smithsonian Magazine",
+      "published_at": "2026-12-31T23:40:01+08:00",
+      "language": "en",
+      "tags": [],
+      "extra": {}
+    }
+  ]
+}

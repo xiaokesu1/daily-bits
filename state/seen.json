@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T10:43:31+08:00",
+  "updated_at": "2027-01-02T10:41:33+08:00",
   "items": {
     "https://doris.apache.org/blog/apache-doris-2026-year-in-review": {
       "source_id": "doris_blog",
@@ -95,7 +95,7 @@
     "https://www.selectdb.com/blog/apache-doris-qingteng-ai-agent-security-data-foundation": {
       "source_id": "selectdb_blog",
       "category": "industry",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "面向 AI Agent 的千亿级数据底座：青藤云安全基于 Apache Doris 的架构演进实践"
     },
     "https://www.selectdb.com/blog/apache-doris-snii-s3-native-inverted-index": {
@@ -143,7 +143,7 @@
     "https://www.selectdb.com/blog/huaan-fund-selectdb-ta-data-warehouse": {
       "source_id": "selectdb_blog",
       "category": "industry",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "title": "华安基金基于 SelectDB 的 TA 数仓架构升级实践，支撑亿级账户实时稽核与监管报送"
     },
     "https://www.selectdb.com/blog/jd-apache-doris-lakehouse-query-optimization": {
@@ -185,7 +185,7 @@
     "https://www.selectdb.com/blog/zto-express-lakehouse-acceleration-real-time-analytics": {
       "source_id": "selectdb_blog",
       "category": "industry",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "title": "日峰值近 500 万次查询：中通快递基于 SelectDB 的湖仓加速与实时分析实践"
     }
   }
