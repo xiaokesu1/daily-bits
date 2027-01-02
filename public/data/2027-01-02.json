@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T11:41:16+08:00",
+  "generated_at": "2027-01-02T15:41:15+08:00",
   "items": [
     {
       "id": "industry-2027-01-02-1",
@@ -51,6 +51,48 @@
     {
       "id": "english-2027-01-02-1",
       "category": "english",
+      "title": "January light is thin, but it is honest.",
+      "summary": "一月的光很薄，却很诚实。",
+      "content": "每日一句 + 每日单词 + 分级短文",
+      "url": "https://www.iciba.com/",
+      "source": "金山词霸每日一句 + Merriam-Webster Word of the Day + News in Levels",
+      "published_at": "2027-01-02T00:00:00+08:00",
+      "language": "en",
+      "tags": [
+        "每日一句",
+        "每日单词",
+        "分级短文",
+        "Interesting"
+      ],
+      "extra": {
+        "sentence": {
+          "en": "January light is thin, but it is honest.",
+          "zh": "一月的光很薄，却很诚实。",
+          "tts_url": "https://staticedu-wps-cache.iciba.com/audio/dd248145a6f2c198d161dafe8a5fdddf.mp3",
+          "picture": "https://staticedu-wps-cache.iciba.com/image/38e7b80fd3f1e6756a584bb0d3cc0503.png"
+        },
+        "word": {
+          "word": "polymath",
+          "phonetic": "\\PAH-lee-math\\",
+          "part_of_speech": "noun",
+          "definition_zh": null,
+          "definition_en": "A polymath is a person of encyclopedic learning, or in other words someone who knows a lot about many different things.",
+          "example_en": "Having a polymath on our trivia team helps us keep our winning streak.",
+          "example_zh": null,
+          "audio_url": "https://rss.art19.com/episodes/a4a395e1-0c71-4ebc-838a-c1bd3b28d2ec.mp3",
+          "source_url": "https://www.merriam-webster.com/word-of-the-day/polymath-2027-01-02"
+        },
+        "article": {
+          "level": 2,
+          "title": "Man collects old Apple devices",
+          "text": "Jimmy Grewal lives in Dubai, and for all his life, Apple computers and devices have interested him.\n\nGrewal has a collection of about 200 Apple computers and accessories. Some of them are his own, and some of them are the ones which he wanted to have. Grewal said that the collection was special because when he looked at the old computers, he felt like looking at his own childhood. Grewal said that some of the computers weren’t very good, and not many people bought them. Yet for Grewal, they were a sign that if you work hard, you’ll be successful one day.\n\nHe wants to sell some of his computers to make enough money to organize an exhibition.",
+          "url": "https://www.newsinlevels.com/products/man-collects-old-apple-devices-level-2/"
+        }
+      }
+    },
+    {
+      "id": "english-2027-01-02-2",
+      "category": "english",
       "title": "redux",
       "summary": "brought back",
       "content": "每日单词 + 分级短文",
@@ -61,7 +103,7 @@
       "tags": [
         "每日单词",
         "分级短文",
-        "Interesting"
+        "News"
       ],
       "extra": {
         "word": {
@@ -77,14 +119,14 @@
         },
         "article": {
           "level": 2,
-          "title": "Man collects old Apple devices",
-          "text": "Jimmy Grewal lives in Dubai, and for all his life, Apple computers and devices have interested him.\n\nGrewal has a collection of about 200 Apple computers and accessories. Some of them are his own, and some of them are the ones which he wanted to have. Grewal said that the collection was special because when he looked at the old computers, he felt like looking at his own childhood. Grewal said that some of the computers weren’t very good, and not many people bought them. Yet for Grewal, they were a sign that if you work hard, you’ll be successful one day.\n\nHe wants to sell some of his computers to make enough money to organize an exhibition.",
-          "url": "https://www.newsinlevels.com/products/man-collects-old-apple-devices-level-2/"
+          "title": "Mongolia has a new Buddhist leader",
+          "text": "An 11-year-old boy was officially made the highest Buddhist leader in Mongolia during a special ceremony in the capital city, Ulaanbaatar.\n\nThe boy was born in the United States and is one of two twin brothers. In 2023, the Dalai Lama, the famous Tibetan spiritual leader, chose him as the new spiritual master. Buddhists believe that great masters are born again after they die, so choosing this boy is very important for their religion. Now, the boy’s life will change a lot. He will live a quiet life in a monastery, and spend years studying and meditating with older monks. He is the first leader like this to grow up with the internet.\n\nChina is unhappy about this news. The Chinese government told Mongolia to be careful and not listen to the Dalai Lama, whom China calls a separatist.",
+          "url": "https://www.newsinlevels.com/products/mongolia-has-a-new-buddhist-leader-level-2/"
         }
       }
     },
     {
-      "id": "english-2027-01-02-2",
+      "id": "english-2027-01-02-3",
       "category": "english",
       "title": "auspicious",
       "summary": "showing or suggesting that future success is likely",
@@ -109,41 +151,6 @@
           "example_zh": null,
           "audio_url": "https://rss.art19.com/episodes/3cc65d2c-1baf-4f7c-8d1d-bb95eac61292.mp3",
           "source_url": "https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31"
-        },
-        "article": {
-          "level": 2,
-          "title": "Mongolia has a new Buddhist leader",
-          "text": "An 11-year-old boy was officially made the highest Buddhist leader in Mongolia during a special ceremony in the capital city, Ulaanbaatar.\n\nThe boy was born in the United States and is one of two twin brothers. In 2023, the Dalai Lama, the famous Tibetan spiritual leader, chose him as the new spiritual master. Buddhists believe that great masters are born again after they die, so choosing this boy is very important for their religion. Now, the boy’s life will change a lot. He will live a quiet life in a monastery, and spend years studying and meditating with older monks. He is the first leader like this to grow up with the internet.\n\nChina is unhappy about this news. The Chinese government told Mongolia to be careful and not listen to the Dalai Lama, whom China calls a separatist.",
-          "url": "https://www.newsinlevels.com/products/mongolia-has-a-new-buddhist-leader-level-2/"
-        }
-      }
-    },
-    {
-      "id": "english-2027-01-02-3",
-      "category": "english",
-      "title": "babel",
-      "summary": "a confused mixture of sounds or voices",
-      "content": "每日单词 + 分级短文",
-      "url": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30",
-      "source": "Merriam-Webster Word of the Day + News in Levels",
-      "published_at": "2026-12-30T13:00:01+08:00",
-      "language": "en",
-      "tags": [
-        "每日单词",
-        "分级短文",
-        "News"
-      ],
-      "extra": {
-        "word": {
-          "word": "babel",
-          "phonetic": "\\BAY-bul\\",
-          "part_of_speech": "noun",
-          "definition_zh": null,
-          "definition_en": "The word babel (sometimes capitalized Babel) refers to a confused mixture of sounds or voices.",
-          "example_en": "The sound of morning in the city is often a babel of truck engines, birdsong, sirens, barking dogs, and street conversation.",
-          "example_zh": null,
-          "audio_url": "https://rss.art19.com/episodes/b73ee5b9-41ac-457c-8d49-17bfd3509e72.mp3",
-          "source_url": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30"
         },
         "article": {
           "level": 2,
